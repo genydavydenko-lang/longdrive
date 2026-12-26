@@ -1,0 +1,65 @@
+{
+ "unity_source": "Assets/prefabs/gibs/gibs/cactigib.prefab",
+ "format": 2,
+ "note": "Resolved from Unity export. Nodes inside a nested prefab are listed only where they differ from it (\"override\"). Nodes inside a nested model (glb) are listed in full.",
+ "nodes": [
+  {
+   "path": "cactigib",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    -0.7071068,
+    0,
+    0,
+    0.7071067
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Plant",
+   "mesh": {
+    "glb": "res://assets/items/gibs/_shared/cactigib.glb",
+    "node": "Cylinder",
+    "unity_name": "Cylinder",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/cacti.tres"
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0.0342620537,
+      0.005096607,
+      -0.0045098667
+     ],
+     "size": [
+      0.09295295,
+      0.1574725,
+      0.4822806
+     ]
+    }
+   ]
+  }
+ ],
+ "script_fields": [
+  {
+   "node": "cactigib",
+   "script": "pickupable.cs",
+   "field": "invImg",
+   "assets": [
+    "res://assets/items/gibs/gibs/cactigib/cactus.png"
+   ]
+  }
+ ],
+ "other_refs": []
+}

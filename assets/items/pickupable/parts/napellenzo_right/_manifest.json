@@ -1,0 +1,179 @@
+{
+ "unity_source": "Assets/prefabs/pickupable/parts/NapellenzoRight.prefab",
+ "format": 2,
+ "note": "Resolved from Unity export. Nodes inside a nested prefab are listed only where they differ from it (\"override\"). Nodes inside a nested model (glb) are listed in full.",
+ "nodes": [
+  {
+   "path": "NapellenzoRight",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "NapellenzoRight/GameObject",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "NapellenzoRight/GameObject/napellenzocso",
+   "pos": [
+    0,
+    -0.0141,
+    0
+   ],
+   "rot": [
+    -0.7071068,
+    0,
+    0,
+    0.7071068
+   ],
+   "scale": [
+    100.000092,
+    100.000305,
+    100.000305
+   ],
+   "mesh": {
+    "glb": "res://assets/shared/meshes/oldcar01.glb",
+    "node": "napellenzocso",
+    "unity_name": "napellenzocso",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/fem2.tres"
+   ]
+  },
+  {
+   "path": "NapellenzoRight/GameObject/napellenzocso/GameObject",
+   "pos": [
+    0.000142669669,
+    0,
+    -0.000310053118
+   ],
+   "rot": [
+    0.258819163,
+    0,
+    0,
+    -0.9659258
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "layer": "ray"
+  },
+  {
+   "path": "NapellenzoRight/GameObject/napellenzocso/GameObject/napellenzo",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    -0.7071068,
+    0,
+    0,
+    0.7071068
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "ContainsMetal",
+   "mesh": {
+    "glb": "res://assets/shared/meshes/oldcar01.glb",
+    "node": "napellenzo",
+    "unity_name": "napellenzo",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/fekete.tres"
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0.001511561,
+      3.0559022e-10,
+      -0.000434821035
+     ],
+     "size": [
+      0.00362043479,
+      0.000273950922,
+      0.00111164642
+     ]
+    }
+   ]
+  },
+  {
+   "path": "NapellenzoRight/PartConditionMetalChild",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  }
+ ],
+ "script_fields": [
+  {
+   "node": "NapellenzoRight",
+   "script": "pickupable.cs",
+   "field": "invImg",
+   "assets": [
+    "res://assets/items/pickupable/parts/napellenzo_right/sun_blocking_thing_r.png"
+   ]
+  },
+  {
+   "node": "NapellenzoRight",
+   "script": "pickupable.cs",
+   "field": "collideSound",
+   "assets": [
+    "res://assets/shared/sounds/collide06.ogg"
+   ]
+  }
+ ],
+ "other_refs": []
+}

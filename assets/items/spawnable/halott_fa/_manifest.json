@@ -1,0 +1,165 @@
+{
+ "unity_source": "Assets/prefabs/spawnable/HalottFa.prefab",
+ "format": 2,
+ "note": "Resolved from Unity export. Nodes inside a nested prefab are listed only where they differ from it (\"override\"). Nodes inside a nested model (glb) are listed in full.",
+ "nodes": [
+  {
+   "path": "HalottFa",
+   "pos": [
+    -3.21941566,
+    2.23637962,
+    -9.215673
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    2,
+    2,
+    2
+   ],
+   "tag": "Wood"
+  },
+  {
+   "path": "HalottFa/halottfa",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    -0.7071068,
+    0,
+    0,
+    0.7071067
+   ],
+   "scale": [
+    100,
+    100,
+    100
+   ],
+   "tag": "Wood",
+   "instance_of": "res://assets/items/spawnable/halott_fa/halottfa.glb",
+   "mesh": {
+    "glb": "res://assets/items/spawnable/halott_fa/halottfa.glb",
+    "node": "Cylinder",
+    "unity_name": "Cylinder",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/halottfa.tres"
+   ]
+  },
+  {
+   "path": "HalottFa/Collider",
+   "pos": [
+    0,
+    1.171,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Wood",
+   "colliders": [
+    {
+     "type": "CapsuleCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "radius": 0.3,
+     "height": 3,
+     "direction": 1
+    }
+   ]
+  },
+  {
+   "path": "HalottFa/Collider (1)",
+   "pos": [
+    -0.085,
+    1.667,
+    -0.713
+   ],
+   "rot": [
+    -0.475070745,
+    0.0277476255,
+    0.05128246,
+    0.87801373
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Wood",
+   "colliders": [
+    {
+     "type": "CapsuleCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "radius": 0.06,
+     "height": 1,
+     "direction": 1
+    }
+   ]
+  },
+  {
+   "path": "HalottFa/Impostor",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "mesh": {
+    "unity": "Assets/Impostors/HalottFa_Impostor.asset",
+    "unity_name": "HalottFa_Impostor"
+   },
+   "materials": [
+    "unity:Assets/Impostors/HalottFa_Impostor.asset"
+   ]
+  }
+ ],
+ "script_fields": [],
+ "other_refs": [
+  {
+   "node": "HalottFa",
+   "component": "AmplifyImpostor.cs",
+   "field": "m_data",
+   "assets": [
+    "unity:Assets/Impostors/HalottFa_Impostor.asset"
+   ]
+  }
+ ]
+}

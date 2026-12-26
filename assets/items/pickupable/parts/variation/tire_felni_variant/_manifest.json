@@ -1,0 +1,50 @@
+{
+ "unity_source": "Assets/prefabs/pickupable/parts/variation/TireFelni Variant.prefab",
+ "format": 2,
+ "note": "Resolved from Unity export. Nodes inside a nested prefab are listed only where they differ from it (\"override\"). Nodes inside a nested model (glb) are listed in full.",
+ "nodes": [
+  {
+   "path": "TireFelni Variant",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "instance_of": "res://assets/items/pickupable/parts/tire_felni/"
+  },
+  {
+   "path": "TireFelni Variant/GumiSlot/TireGumi",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "instance_of": "res://assets/items/pickupable/parts/tire_gumi/",
+   "inside_instance": "TireFelni Variant"
+  }
+ ],
+ "script_fields": [],
+ "other_refs": []
+}

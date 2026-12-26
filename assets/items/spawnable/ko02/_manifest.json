@@ -1,0 +1,200 @@
+{
+ "unity_source": "Assets/prefabs/spawnable/KO02.prefab",
+ "format": 2,
+ "note": "Resolved from Unity export. Nodes inside a nested prefab are listed only where they differ from it (\"override\"). Nodes inside a nested model (glb) are listed in full.",
+ "nodes": [
+  {
+   "path": "KO02",
+   "pos": [
+    281.01413,
+    -4.9,
+    300.4992
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "KO02/ko02",
+   "pos": [
+    0,
+    0.262884617,
+    0
+   ],
+   "rot": [
+    -0.7071068,
+    0,
+    0,
+    0.7071067
+   ],
+   "scale": [
+    48.569,
+    77.5759048,
+    56.8509521
+   ],
+   "mesh": {
+    "glb": "res://assets/items/spawnable/ko02/ko02.glb",
+    "node": "Sphere",
+    "unity_name": "Sphere",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/rock_cliff_granite4_1k_albedo.tres"
+   ],
+   "colliders": [
+    {
+     "type": "MeshCollider",
+     "enabled": true,
+     "trigger": false,
+     "convex": true,
+     "mesh": {
+      "glb": "res://assets/items/spawnable/ko02/ko02.glb",
+      "node": "Sphere",
+      "unity_name": "Sphere",
+      "match": "exact",
+      "submeshes": 1
+     }
+    }
+   ]
+  },
+  {
+   "path": "KO02/Seat",
+   "pos": [
+    0.071,
+    0.75,
+    -0.006
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "layer": "ray",
+   "instance_of": "res://assets/items/seat/"
+  },
+  {
+   "path": "KO02/Seat/SitPos",
+   "inside_instance": "KO02/Seat",
+   "override": {
+    "pos": [
+     0,
+     0.07,
+     0
+    ]
+   }
+  },
+  {
+   "path": "KO02/grassDisplacement",
+   "pos": [
+    0,
+    2.089,
+    0
+   ],
+   "rot": [
+    -0.7071068,
+    0,
+    0,
+    0.7071067
+   ],
+   "scale": [
+    48.569,
+    77.5759048,
+    56.8509521
+   ],
+   "layer": "displacement",
+   "mesh": {
+    "glb": "res://assets/items/spawnable/ko02/ko02.glb",
+    "node": "Sphere",
+    "unity_name": "Sphere",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/grass_displacement_red.tres"
+   ],
+   "cast_shadows": "Off"
+  },
+  {
+   "path": "KO02/Impostor",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "mesh": {
+    "unity": "Assets/Impostors/KO02_Impostor.asset",
+    "unity_name": "KO02_Impostor"
+   },
+   "materials": [
+    "unity:Assets/Impostors/KO02_Impostor.asset"
+   ]
+  }
+ ],
+ "script_fields": [
+  {
+   "node": "KO02",
+   "script": "soundplayscript.cs",
+   "field": "clipsReggel",
+   "assets": [
+    "res://assets/shared/sounds/rockheat01.ogg",
+    "res://assets/shared/sounds/rockheat02.ogg",
+    "res://assets/shared/sounds/rockheat03.ogg",
+    "res://assets/shared/sounds/rockheat04.ogg"
+   ]
+  },
+  {
+   "node": "KO02",
+   "script": "randomRock.cs",
+   "field": "materials",
+   "assets": [
+    "res://assets/shared/materials/rock_cliff_granite4_1k_albedo.tres",
+    "res://assets/shared/materials/big_rock06.tres",
+    "res://assets/shared/materials/big_rock05.tres"
+   ]
+  }
+ ],
+ "other_refs": [
+  {
+   "node": "KO02/ko02",
+   "component": "MeshCollider",
+   "field": "m_Mesh",
+   "assets": [
+    "res://assets/items/spawnable/ko02/ko02.glb"
+   ]
+  },
+  {
+   "node": "KO02",
+   "component": "AmplifyImpostor.cs",
+   "field": "m_data",
+   "assets": [
+    "unity:Assets/Impostors/KO02_Impostor.asset"
+   ]
+  }
+ ]
+}

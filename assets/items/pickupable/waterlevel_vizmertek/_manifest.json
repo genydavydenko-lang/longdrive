@@ -1,0 +1,471 @@
+{
+ "unity_source": "Assets/prefabs/pickupable/waterlevel_vizmertek.prefab",
+ "format": 2,
+ "note": "Resolved from Unity export. Nodes inside a nested prefab are listed only where they differ from it (\"override\"). Nodes inside a nested model (glb) are listed in full.",
+ "nodes": [
+  {
+   "path": "waterlevel_vizmertek",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "waterlevel_vizmertek/Collider",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Wood",
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      0.0318918079,
+      0.0917400345,
+      0.598663032
+     ]
+    }
+   ]
+  },
+  {
+   "path": "waterlevel_vizmertek/t1",
+   "pos": [
+    0,
+    0.0294755735,
+    0.048
+   ],
+   "rot": [
+    4.16200123e-07,
+    1,
+    -3.56697321e-08,
+    4.023313e-07
+   ],
+   "scale": [
+    100.000015,
+    100,
+    100
+   ]
+  },
+  {
+   "path": "waterlevel_vizmertek/t2",
+   "pos": [
+    0,
+    0.0294755735,
+    -0.048
+   ],
+   "rot": [
+    -0.50000006,
+    0.49999997,
+    0.50000006,
+    0.49999997
+   ],
+   "scale": [
+    100.000015,
+    100,
+    100
+   ]
+  },
+  {
+   "path": "waterlevel_vizmertek/waterlevel",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0.7071068,
+    0,
+    0.7071068
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "instance_of": "res://assets/items/pickupable/waterlevel_vizmertek/waterlevel.glb"
+  },
+  {
+   "path": "waterlevel_vizmertek/waterlevel/black",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    -0.7071068,
+    0,
+    0,
+    0.7071067
+   ],
+   "scale": [
+    100,
+    100,
+    100
+   ],
+   "inside_instance": "waterlevel_vizmertek/waterlevel",
+   "mesh": {
+    "glb": "res://assets/items/pickupable/waterlevel_vizmertek/waterlevel.glb",
+    "node": "black",
+    "unity_name": "black",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/darkmetal1_used.tres"
+   ],
+   "cast_shadows": "Off"
+  },
+  {
+   "path": "waterlevel_vizmertek/waterlevel/bubble",
+   "pos": [
+    -1.3038516e-08,
+    0.0294755735,
+    -4.6566126e-11
+   ],
+   "rot": [
+    -0.499999881,
+    -0.5000001,
+    0.500000358,
+    0.499999672
+   ],
+   "scale": [
+    100,
+    100,
+    100
+   ],
+   "inside_instance": "waterlevel_vizmertek/waterlevel",
+   "mesh": {
+    "glb": "res://assets/items/pickupable/waterlevel_vizmertek/waterlevel.glb",
+    "node": "bubble",
+    "unity_name": "bubble",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/items/pickupable/waterlevel_vizmertek/waterlevelbubble.tres"
+   ]
+  },
+  {
+   "path": "waterlevel_vizmertek/waterlevel/plexi",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    -0.7071068,
+    0,
+    0,
+    0.7071067
+   ],
+   "scale": [
+    100,
+    100,
+    100
+   ],
+   "inside_instance": "waterlevel_vizmertek/waterlevel",
+   "mesh": {
+    "glb": "res://assets/items/pickupable/waterlevel_vizmertek/waterlevel.glb",
+    "node": "plexi",
+    "unity_name": "plexi",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/items/pickupable/waterlevel_vizmertek/koszospleximaterial.tres"
+   ],
+   "cast_shadows": "Off"
+  },
+  {
+   "path": "waterlevel_vizmertek/waterlevel/wood",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    -0.7071068,
+    0,
+    0,
+    0.7071067
+   ],
+   "scale": [
+    100,
+    100,
+    100
+   ],
+   "inside_instance": "waterlevel_vizmertek/waterlevel",
+   "mesh": {
+    "glb": "res://assets/items/pickupable/waterlevel_vizmertek/waterlevel.glb",
+    "node": "wood",
+    "unity_name": "wood",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/firearmwood3worn.tres"
+   ]
+  },
+  {
+   "path": "waterlevel_vizmertek/waterlevel/zyl",
+   "pos": [
+    -1.3038516e-08,
+    0.0294755735,
+    -4.6566126e-11
+   ],
+   "rot": [
+    -0.7071068,
+    0,
+    0,
+    0.7071067
+   ],
+   "scale": [
+    100,
+    100,
+    100
+   ],
+   "inside_instance": "waterlevel_vizmertek/waterlevel",
+   "mesh": {
+    "glb": "res://assets/items/pickupable/waterlevel_vizmertek/waterlevel.glb",
+    "node": "zyl",
+    "unity_name": "zyl",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/items/pickupable/waterlevel_vizmertek/waterleveltube.tres"
+   ],
+   "cast_shadows": "Off"
+  },
+  {
+   "path": "waterlevel_vizmertek/waterlevel/t1 (1)",
+   "pos": [
+    0.239405081,
+    0.0223000031,
+    0
+   ],
+   "rot": [
+    0.50000006,
+    0.5000001,
+    -0.5000002,
+    0.499999732
+   ],
+   "scale": [
+    100,
+    100.000031,
+    100
+   ],
+   "inside_instance": "waterlevel_vizmertek/waterlevel"
+  },
+  {
+   "path": "waterlevel_vizmertek/waterlevel/t2 (1)",
+   "pos": [
+    0.239405051,
+    -0.0223000031,
+    0
+   ],
+   "rot": [
+    -0.500000238,
+    0.4999998,
+    -0.5,
+    0.5
+   ],
+   "scale": [
+    100,
+    100.000031,
+    100
+   ],
+   "inside_instance": "waterlevel_vizmertek/waterlevel"
+  },
+  {
+   "path": "waterlevel_vizmertek/waterlevel/bubble (1)",
+   "pos": [
+    0.239405,
+    0,
+    0
+   ],
+   "rot": [
+    -0.707107,
+    2.68220873e-07,
+    -8.940696e-08,
+    0.70710665
+   ],
+   "scale": [
+    100,
+    100,
+    100
+   ],
+   "inside_instance": "waterlevel_vizmertek/waterlevel",
+   "mesh": {
+    "glb": "res://assets/items/pickupable/waterlevel_vizmertek/waterlevel.glb",
+    "node": "bubble",
+    "unity_name": "bubble",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/items/pickupable/waterlevel_vizmertek/waterlevelbubble.tres"
+   ]
+  },
+  {
+   "path": "waterlevel_vizmertek/waterlevel/t1 (1)",
+   "pos": [
+    -0.223636642,
+    -0.0157684181,
+    0
+   ],
+   "rot": [
+    -0.270597756,
+    -0.6532818,
+    -0.2705974,
+    0.6532817
+   ],
+   "scale": [
+    100.000023,
+    100.000031,
+    100.000031
+   ],
+   "inside_instance": "waterlevel_vizmertek/waterlevel"
+  },
+  {
+   "path": "waterlevel_vizmertek/waterlevel/t2 (1)",
+   "pos": [
+    -0.2551736,
+    0.01576854,
+    0
+   ],
+   "rot": [
+    -0.270597726,
+    -0.6532815,
+    0.6532816,
+    0.270597845
+   ],
+   "scale": [
+    100.000023,
+    100.000031,
+    100.000031
+   ],
+   "inside_instance": "waterlevel_vizmertek/waterlevel"
+  },
+  {
+   "path": "waterlevel_vizmertek/waterlevel/bubble (2)",
+   "pos": [
+    -0.239405,
+    0,
+    0
+   ],
+   "rot": [
+    -0.6532816,
+    -0.270597875,
+    0.270597845,
+    0.65328145
+   ],
+   "scale": [
+    100,
+    100,
+    100
+   ],
+   "inside_instance": "waterlevel_vizmertek/waterlevel",
+   "mesh": {
+    "glb": "res://assets/items/pickupable/waterlevel_vizmertek/waterlevel.glb",
+    "node": "bubble",
+    "unity_name": "bubble",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/items/pickupable/waterlevel_vizmertek/waterlevelbubble.tres"
+   ]
+  },
+  {
+   "path": "waterlevel_vizmertek/PartConDarkMetal",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "waterlevel_vizmertek/BubbleLevel",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  }
+ ],
+ "script_fields": [
+  {
+   "node": "waterlevel_vizmertek",
+   "script": "pickupable.cs",
+   "field": "invImg",
+   "assets": [
+    "res://assets/items/pickupable/_shared/szelveny.png"
+   ]
+  },
+  {
+   "node": "waterlevel_vizmertek",
+   "script": "pickupable.cs",
+   "field": "collideSound",
+   "assets": [
+    "res://assets/shared/sounds/collide06.ogg"
+   ]
+  }
+ ],
+ "other_refs": []
+}

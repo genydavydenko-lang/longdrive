@@ -1,0 +1,237 @@
+{
+ "unity_source": "Assets/prefabs/pickupable/hat.prefab",
+ "format": 2,
+ "note": "Resolved from Unity export. Nodes inside a nested prefab are listed only where they differ from it (\"override\"). Nodes inside a nested model (glb) are listed in full.",
+ "nodes": [
+  {
+   "path": "hat",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "hat/hat",
+   "pos": [
+    0.00310571282,
+    0.09306456,
+    -0.08226276
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "mesh": {
+    "glb": "res://assets/items/pickupable/hat/hat.glb",
+    "node": "hat",
+    "unity_name": "hat",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/items/pickupable/hat/hatmat.tres"
+   ],
+   "cast_shadows": "Off"
+  },
+  {
+   "path": "hat/hat.001",
+   "pos": [
+    0.00310571282,
+    0.09306456,
+    -0.08226276
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "mesh": {
+    "glb": "res://assets/items/pickupable/hat/hat.glb",
+    "node": "hat_001",
+    "unity_name": "hat.001",
+    "match": "normalized",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/darkmetal4_rusty.tres"
+   ],
+   "cast_shadows": "Off"
+  },
+  {
+   "path": "hat/Collider",
+   "pos": [
+    0,
+    0.026,
+    -0.085
+   ],
+   "rot": [
+    -0.08409976,
+    0,
+    0,
+    0.996457338
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      0.3259722,
+      0.0163292438,
+      0.4008029
+     ]
+    }
+   ]
+  },
+  {
+   "path": "hat/Collider (1)",
+   "pos": [
+    0,
+    0.089,
+    -0.095
+   ],
+   "rot": [
+    -0.08409976,
+    0,
+    0,
+    0.996457338
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      0.156027347,
+      0.119494155,
+      0.20754534
+     ]
+    }
+   ]
+  },
+  {
+   "path": "hat/hat (1)",
+   "pos": [
+    0.00310571282,
+    0.09306456,
+    -0.08226276
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "mesh": {
+    "glb": "res://assets/items/pickupable/hat/hat.glb",
+    "node": "hat",
+    "unity_name": "hat",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/items/pickupable/hat/hatmat.tres"
+   ],
+   "cast_shadows": "ShadowsOnly"
+  },
+  {
+   "path": "hat/hat.001 (1)",
+   "pos": [
+    0.00310571282,
+    0.09306456,
+    -0.08226276
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "mesh": {
+    "glb": "res://assets/items/pickupable/hat/hat.glb",
+    "node": "hat_001",
+    "unity_name": "hat.001",
+    "match": "normalized",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/darkmetal4_rusty.tres"
+   ],
+   "cast_shadows": "ShadowsOnly"
+  }
+ ],
+ "script_fields": [
+  {
+   "node": "hat",
+   "script": "pickupable.cs",
+   "field": "invImg",
+   "assets": [
+    "res://assets/items/pickupable/hat/hat.png"
+   ]
+  },
+  {
+   "node": "hat",
+   "script": "pickupable.cs",
+   "field": "collideSound",
+   "assets": [
+    "res://assets/shared/sounds/blood01.ogg"
+   ]
+  }
+ ],
+ "other_refs": []
+}

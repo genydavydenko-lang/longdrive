@@ -1,0 +1,551 @@
+{
+ "unity_source": "Assets/prefabs/pickupable/parts/Car01/Car01Coolant.prefab",
+ "format": 2,
+ "note": "Resolved from Unity export. Nodes inside a nested prefab are listed only where they differ from it (\"override\"). Nodes inside a nested model (glb) are listed in full.",
+ "nodes": [
+  {
+   "path": "Car01Coolant",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Car01Coolant/TankCap (1)",
+   "pos": [
+    -0.130200326,
+    0.1696999,
+    -0.0620003976
+   ],
+   "rot": [
+    -0.5,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "layer": "tankcap",
+   "instance_of": "res://assets/items/tank_cap/",
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      -0.0109314695,
+      0.004493177
+     ],
+     "size": [
+      0.09876533,
+      0.147017464,
+      0.0576773658
+     ]
+    }
+   ]
+  },
+  {
+   "path": "Car01Coolant/TankCap1Closed",
+   "pos": [
+    -0.129652917,
+    0.161077976,
+    -0.0622874536
+   ],
+   "rot": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Car01Coolant/TankCap1Open",
+   "pos": [
+    -0.0565003753,
+    0.161610126,
+    -0.06359964
+   ],
+   "rot": [
+    -0.0006037354,
+    -0.009125828,
+    0.06601049,
+    0.997777
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Car01Coolant/cooler cap1",
+   "pos": [
+    -0.129652917,
+    0.161077976,
+    -0.0622874536
+   ],
+   "rot": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "mesh": {
+    "glb": "res://assets/shared/meshes/car01_engine2.glb",
+    "node": "cooler cap",
+    "unity_name": "cooler cap",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/goldmetal.tres"
+   ]
+  },
+  {
+   "path": "Car01Coolant/TankCap2Closed",
+   "pos": [
+    -0.129652917,
+    -0.191050053,
+    -0.0622874536
+   ],
+   "rot": [
+    1,
+    0,
+    -5.96046448e-08,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Car01Coolant/TankCap2Open",
+   "pos": [
+    -0.0522002578,
+    -0.190400124,
+    -0.06410032
+   ],
+   "rot": [
+    0.583898962,
+    0.4997426,
+    -0.4326112,
+    0.471345872
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Car01Coolant/cooler cap2",
+   "pos": [
+    -0.129652917,
+    -0.191050053,
+    -0.0622874536
+   ],
+   "rot": [
+    1,
+    0,
+    -5.96046448e-08,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "mesh": {
+    "glb": "res://assets/shared/meshes/car01_engine2.glb",
+    "node": "cooler cap",
+    "unity_name": "cooler cap",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/goldmetal.tres"
+   ]
+  },
+  {
+   "path": "Car01Coolant/Collider",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0.7071068,
+    0,
+    0.7071068
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Metal",
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0.0431830361,
+      -0.0137712657,
+      -0.0124929845
+     ],
+     "size": [
+      0.0916014761,
+      0.3176257,
+      0.344500244
+     ]
+    }
+   ]
+  },
+  {
+   "path": "Car01Coolant/Collider/Collider (1)",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Metal",
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      -0.03861635,
+      -0.0137712657,
+      -0.0124929845
+     ],
+     "size": [
+      0.0767288953,
+      0.2354953,
+      0.238832682
+     ]
+    }
+   ]
+  },
+  {
+   "path": "Car01Coolant/TankCap (2)",
+   "pos": [
+    -0.131199777,
+    -0.198400021,
+    -0.0615998581
+   ],
+   "rot": [
+    0.5,
+    0.5,
+    -0.5,
+    0.5
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "layer": "tankcap",
+   "instance_of": "res://assets/items/tank_cap/",
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0.02056236,
+      -0.00100474432
+     ],
+     "size": [
+      0.08737661,
+      0.127031386,
+      0.0457995273
+     ]
+    }
+   ]
+  },
+  {
+   "path": "Car01Coolant/cooler",
+   "pos": [
+    -0.00753788976,
+    -0.0161848068,
+    0.05011844
+   ],
+   "rot": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "mesh": {
+    "glb": "res://assets/shared/meshes/car01_engine2.glb",
+    "node": "cooler",
+    "unity_name": "cooler",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/metal1_used.tres"
+   ]
+  },
+  {
+   "path": "Car01Coolant/cooler fan",
+   "pos": [
+    -0.0075379014,
+    -0.01597619,
+    0.06271934
+   ],
+   "rot": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "mesh": {
+    "glb": "res://assets/shared/meshes/car01_engine2.glb",
+    "node": "cooler fan",
+    "unity_name": "cooler fan",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/metal1_used.tres"
+   ]
+  },
+  {
+   "path": "Car01Coolant/cooler fan/tarcsa 1",
+   "pos": [
+    -0.000299684732,
+    0.000461339951,
+    -0.09976866
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "mesh": {
+    "glb": "res://assets/shared/meshes/car01_engine2.glb",
+    "node": "tarcsa 1",
+    "unity_name": "tarcsa 1",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/feketefem.tres"
+   ]
+  },
+  {
+   "path": "Car01Coolant/cooler frame",
+   "pos": [
+    -0.00753788976,
+    -0.0161848068,
+    0.05011844
+   ],
+   "rot": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "mesh": {
+    "glb": "res://assets/shared/meshes/car01_engine2.glb",
+    "node": "cooler frame",
+    "unity_name": "cooler frame",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/darkmetal0_new.tres"
+   ]
+  },
+  {
+   "path": "Car01Coolant/cooler hole object",
+   "pos": [
+    -0.00753788976,
+    -0.0161848068,
+    0.05011844
+   ],
+   "rot": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "mesh": {
+    "glb": "res://assets/shared/meshes/car01_engine2.glb",
+    "node": "cooler hole object",
+    "unity_name": "cooler hole object",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/black.tres"
+   ]
+  },
+  {
+   "path": "Car01Coolant/PartConDarkmetal",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0.7071068,
+    0,
+    0.7071068
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Car01Coolant/ekszijj 1",
+   "pos": [
+    0.0463331565,
+    -0.08619237,
+    0.162488028
+   ],
+   "rot": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "mesh": {
+    "glb": "res://assets/shared/meshes/car01_engine2.glb",
+    "node": "ekszijj 1",
+    "unity_name": "ekszijj 1",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/leather1_used_4.tres"
+   ]
+  },
+  {
+   "path": "Car01Coolant/PartConLeather",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0.7071068,
+    0,
+    0.7071068
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  }
+ ],
+ "script_fields": [
+  {
+   "node": "Car01Coolant",
+   "script": "pickupable.cs",
+   "field": "collideSound",
+   "assets": [
+    "res://assets/shared/sounds/collide06.ogg"
+   ]
+  },
+  {
+   "node": "?",
+   "script": "usablescript.cs",
+   "field": "turnButtons",
+   "assets": [
+    "res://assets/shared/sounds/close_can.ogg",
+    "res://assets/shared/sounds/open_can.ogg"
+   ]
+  },
+  {
+   "node": "?",
+   "script": "usablescript.cs",
+   "field": "turnButtons",
+   "assets": [
+    "res://assets/shared/sounds/close_can.ogg",
+    "res://assets/shared/sounds/open_can.ogg"
+   ]
+  }
+ ],
+ "other_refs": []
+}

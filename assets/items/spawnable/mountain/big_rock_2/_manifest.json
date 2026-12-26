@@ -1,0 +1,127 @@
+{
+ "unity_source": "Assets/prefabs/spawnable/mountain/BigRock 2.prefab",
+ "format": 2,
+ "note": "Resolved from Unity export. Nodes inside a nested prefab are listed only where they differ from it (\"override\"). Nodes inside a nested model (glb) are listed in full.",
+ "nodes": [
+  {
+   "path": "BigRock 2",
+   "pos": [
+    49,
+    0.85,
+    712
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "BigRock 2/Bigrock2",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    -0.7071068,
+    0,
+    0,
+    0.7071067
+   ],
+   "scale": [
+    100,
+    100,
+    100
+   ],
+   "mesh": {
+    "glb": "res://assets/items/spawnable/mountain/big_rock_2/bigrock2.glb",
+    "node": "Cube_001",
+    "unity_name": "Cube.001",
+    "match": "normalized",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/big_rock06.tres"
+   ],
+   "colliders": [
+    {
+     "type": "MeshCollider",
+     "enabled": true,
+     "trigger": false,
+     "convex": false,
+     "mesh": {
+      "glb": "res://assets/items/spawnable/mountain/big_rock_2/bigrock2.glb",
+      "node": "Cube_001",
+      "unity_name": "Cube.001",
+      "match": "normalized",
+      "submeshes": 1
+     }
+    }
+   ]
+  },
+  {
+   "path": "BigRock 2/Impostor",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "mesh": {
+    "unity": "Assets/Impostors/BigRock 2_Impostor.asset",
+    "unity_name": "BigRock 2_Impostor"
+   },
+   "materials": [
+    "unity:Assets/Impostors/BigRock 2_Impostor.asset"
+   ]
+  }
+ ],
+ "script_fields": [
+  {
+   "node": "BigRock 2",
+   "script": "randomRock.cs",
+   "field": "materials",
+   "assets": [
+    "res://assets/shared/materials/big_rock01.tres",
+    "res://assets/shared/materials/big_rock03.tres",
+    "res://assets/shared/materials/big_rock05.tres",
+    "res://assets/shared/materials/big_rock06.tres"
+   ]
+  }
+ ],
+ "other_refs": [
+  {
+   "node": "BigRock 2",
+   "component": "AmplifyImpostor.cs",
+   "field": "m_data",
+   "assets": [
+    "unity:Assets/Impostors/BigRock 2_Impostor.asset"
+   ]
+  },
+  {
+   "node": "BigRock 2/Bigrock2",
+   "component": "MeshCollider",
+   "field": "m_Mesh",
+   "assets": [
+    "res://assets/items/spawnable/mountain/big_rock_2/bigrock2.glb"
+   ]
+  }
+ ]
+}

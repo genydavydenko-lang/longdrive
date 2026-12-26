@@ -1,0 +1,1021 @@
+{
+ "unity_source": "Assets/prefabs/pickupable/bigger/Coffin.prefab",
+ "format": 2,
+ "note": "Resolved from Unity export. Nodes inside a nested prefab are listed only where they differ from it (\"override\"). Nodes inside a nested model (glb) are listed in full.",
+ "nodes": [
+  {
+   "path": "Coffin",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Coffin/PartConDarkMetal",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0.7071068,
+    0,
+    0.7071068
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Coffin/body",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0.7071068,
+    0,
+    0.7071068
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "mesh": {
+    "glb": "res://assets/items/pickupable/bigger/coffin/coffin.glb",
+    "node": "body",
+    "unity_name": "body",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/firearmwood0new.tres"
+   ]
+  },
+  {
+   "path": "Coffin/handle 01",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0.7071068,
+    0,
+    0.7071068
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "mesh": {
+    "glb": "res://assets/items/pickupable/bigger/coffin/coffin.glb",
+    "node": "handle 01",
+    "unity_name": "handle 01",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/goldmetal.tres"
+   ]
+  },
+  {
+   "path": "Coffin/MountCollider",
+   "pos": [
+    -0.100000046,
+    0.145,
+    -0.317
+   ],
+   "rot": [
+    0,
+    0.997793436,
+    0,
+    0.06639588
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Wood",
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": false,
+     "trigger": false,
+     "center": [
+      -6.856693e-11,
+      0,
+      -0.04880181
+     ],
+     "size": [
+      0.363130182,
+      0.279942125,
+      1.54895175
+     ]
+    }
+   ]
+  },
+  {
+   "path": "Coffin/MountCollider",
+   "pos": [
+    0.101000078,
+    0.145,
+    0.705000043
+   ],
+   "rot": [
+    0,
+    0.9928467,
+    0,
+    0.119396448
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Wood",
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": false,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      0.4547361,
+      0.2947425,
+      0.686709046
+     ]
+    }
+   ]
+  },
+  {
+   "path": "Coffin/MountCollider",
+   "pos": [
+    -0.102999955,
+    0.145,
+    0.705000043
+   ],
+   "rot": [
+    0,
+    -0.11944887,
+    0,
+    -0.9928404
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Wood",
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": false,
+     "trigger": false,
+     "center": [
+      -3.33724853e-10,
+      0,
+      0.0217289031
+     ],
+     "size": [
+      0.460590243,
+      0.291205347,
+      0.6349177
+     ]
+    }
+   ]
+  },
+  {
+   "path": "Coffin/MountCollider",
+   "pos": [
+    0.08599998,
+    0.144999981,
+    -0.328000069
+   ],
+   "rot": [
+    0,
+    0.997748137,
+    0,
+    -0.0670722649
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Wood",
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": false,
+     "trigger": false,
+     "center": [
+      6.104949e-10,
+      0,
+      -0.0432867147
+     ],
+     "size": [
+      0.389176,
+      0.2815647,
+      1.525846
+     ]
+    }
+   ]
+  },
+  {
+   "path": "Coffin/Cube",
+   "pos": [
+    0,
+    0.1593,
+    -0.00120000017
+   ],
+   "rot": [
+    0,
+    0.7071068,
+    0,
+    0.7071068
+   ],
+   "scale": [
+    2.21480465,
+    0.3441108,
+    0.773609936
+   ],
+   "layer": "displacement",
+   "mesh": {
+    "builtin": "Cube"
+   },
+   "materials": [
+    "res://assets/shared/materials/grass_displacement_red.tres"
+   ]
+  },
+  {
+   "path": "Coffin/DoorRot",
+   "pos": [
+    -0.33337912,
+    0.300015271,
+    -0.3006603
+   ],
+   "rot": [
+    0.705546558,
+    0.0469488725,
+    0.04694899,
+    -0.705546439
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Coffin/DoorRot/Door",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    -2.98023224e-08,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Coffin/DoorRot/Door/upper hinge",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    -0.49999997,
+    -0.50000006,
+    0.5,
+    0.5
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "mesh": {
+    "glb": "res://assets/items/pickupable/bigger/coffin/coffin.glb",
+    "node": "upper hinge",
+    "unity_name": "upper hinge",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/darkmetal0_new.tres"
+   ]
+  },
+  {
+   "path": "Coffin/DoorRot/Door/door",
+   "pos": [
+    0.06547978,
+    0.0110000391,
+    -0.000221662223
+   ],
+   "rot": [
+    5.08757481e-08,
+    -0.7071068,
+    -0.7071068,
+    -6.833354e-08
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "mesh": {
+    "glb": "res://assets/items/pickupable/bigger/coffin/coffin.glb",
+    "node": "door",
+    "unity_name": "door",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/firearmwood1used.tres"
+   ]
+  },
+  {
+   "path": "Coffin/DoorRot/Door/ColliderDoor",
+   "pos": [
+    0.3707651,
+    -0.26347968,
+    0.0219226182
+   ],
+   "rot": [
+    -0.465698749,
+    -0.532094538,
+    -0.5320947,
+    -0.465698749
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Wood",
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      2.198844,
+      0.0201244168,
+      0.3431135
+     ]
+    }
+   ]
+  },
+  {
+   "path": "Coffin/DoorRot/Door/ColliderDoor/ColliderDoor2",
+   "pos": [
+    0.30564788,
+    0,
+    -0.135698423
+   ],
+   "rot": [
+    2.98023188e-08,
+    0.652605534,
+    6.52256027e-16,
+    0.75769794
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Wood",
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      0.39111644,
+      0.02012442,
+      1.562316
+     ]
+    }
+   ]
+  },
+  {
+   "path": "Coffin/DoorRot/Door/ColliderDoor/ColliderDoor2",
+   "pos": [
+    0.305582434,
+    0,
+    0.1366947
+   ],
+   "rot": [
+    2.98023171e-08,
+    -0.65260756,
+    -1.77635663e-15,
+    0.757696033
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Wood",
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      0.391116381,
+      0.0201244168,
+      1.56231558
+     ]
+    }
+   ]
+  },
+  {
+   "path": "Coffin/DoorRot/Door/ColliderDoor/ColliderDoor2",
+   "pos": [
+    -0.725785851,
+    0,
+    -0.17067039
+   ],
+   "rot": [
+    -2.98023082e-08,
+    -0.6122173,
+    -2.98023224e-08,
+    0.7906896
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Wood",
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      0.3911164,
+      0.0201244168,
+      0.6865017
+     ]
+    }
+   ]
+  },
+  {
+   "path": "Coffin/DoorRot/Door/ColliderDoor/ColliderDoor2",
+   "pos": [
+    -0.725108445,
+    0,
+    0.171435714
+   ],
+   "rot": [
+    2.98023135e-08,
+    0.612217247,
+    -5.9604627e-08,
+    0.7906896
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Wood",
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      0.3911164,
+      0.02012442,
+      0.6865018
+     ]
+    }
+   ]
+  },
+  {
+   "path": "Coffin/hinge",
+   "pos": [
+    -0.306695163,
+    0.289937973,
+    0.230033979
+   ],
+   "rot": [
+    0.532094657,
+    0.4656987,
+    -0.465698749,
+    0.5320946
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "mesh": {
+    "glb": "res://assets/items/pickupable/bigger/coffin/coffin.glb",
+    "node": "hinge",
+    "unity_name": "hinge",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/darkmetal0_new.tres"
+   ]
+  },
+  {
+   "path": "Coffin/ColliderWall",
+   "pos": [
+    0,
+    0.14589,
+    -1.08270013
+   ],
+   "rot": [
+    0,
+    0.7071068,
+    0,
+    0.7071068
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Wood",
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      0.01703105,
+      0.329979241,
+      0.40822047
+     ]
+    }
+   ]
+  },
+  {
+   "path": "Coffin/ColliderWall",
+   "pos": [
+    0.334400147,
+    0.1474,
+    0.7787
+   ],
+   "rot": [
+    0,
+    0.99200505,
+    0,
+    0.126198947
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Wood",
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      0.021236008,
+      0.3270104,
+      0.682235539
+     ]
+    }
+   ]
+  },
+  {
+   "path": "Coffin/ColliderWall",
+   "pos": [
+    0.306,
+    0.1453,
+    -0.320000052
+   ],
+   "rot": [
+    0,
+    0.07280299,
+    0,
+    0.9973464
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Wood",
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      0.0216189474,
+      0.3312859,
+      1.561891
+     ]
+    }
+   ]
+  },
+  {
+   "path": "Coffin/ColliderWall",
+   "pos": [
+    0,
+    0.14589,
+    1.09910011
+   ],
+   "rot": [
+    0,
+    0.7071068,
+    0,
+    0.7071068
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Wood",
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      0.01703105,
+      0.329979241,
+      0.511932969
+     ]
+    }
+   ]
+  },
+  {
+   "path": "Coffin/ColliderWall",
+   "pos": [
+    -0.306000054,
+    0.1453,
+    -0.320000023
+   ],
+   "rot": [
+    0,
+    0.9973464,
+    0,
+    0.07280299
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Wood",
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      0.0216189474,
+      0.3312859,
+      1.561891
+     ]
+    }
+   ]
+  },
+  {
+   "path": "Coffin/ColliderWall",
+   "pos": [
+    -0.3343999,
+    0.1474,
+    0.7787001
+   ],
+   "rot": [
+    0,
+    0.126198947,
+    0,
+    0.99200505
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Wood",
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      0.021236008,
+      0.3270104,
+      0.682235539
+     ]
+    }
+   ]
+  },
+  {
+   "path": "Coffin/ColliderFloor",
+   "pos": [
+    -0.136300042,
+    -0.0089,
+    -0.296
+   ],
+   "rot": [
+    0,
+    0.99723506,
+    0,
+    0.074311696
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Wood",
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      0.39111647,
+      0.0201244224,
+      1.562316
+     ]
+    }
+   ]
+  },
+  {
+   "path": "Coffin/ColliderFloor (1)",
+   "pos": [
+    0.136299983,
+    -0.0089,
+    -0.296000063
+   ],
+   "rot": [
+    0,
+    0.07430872,
+    0,
+    0.9972353
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Wood",
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      0.39111647,
+      0.0201244224,
+      1.562316
+     ]
+    }
+   ]
+  },
+  {
+   "path": "Coffin/ColliderFloor (2)",
+   "pos": [
+    -0.171099961,
+    -0.0089,
+    0.7350001
+   ],
+   "rot": [
+    0,
+    0.126198947,
+    0,
+    0.99200505
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Wood",
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      0.39111647,
+      0.0201244224,
+      0.6865018
+     ]
+    }
+   ]
+  },
+  {
+   "path": "Coffin/ColliderFloor (3)",
+   "pos": [
+    0.17110008,
+    -0.0089,
+    0.7350001
+   ],
+   "rot": [
+    0,
+    0.99200505,
+    0,
+    0.126198947
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Wood",
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      0.39111647,
+      0.0201244224,
+      0.6865018
+     ]
+    }
+   ]
+  },
+  {
+   "path": "Coffin/ColliderFloor (4)",
+   "pos": [
+    -0.000599999155,
+    -0.0089,
+    0.009400001
+   ],
+   "rot": [
+    0,
+    0.7071068,
+    0,
+    0.7071068
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Wood",
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      2.198844,
+      0.0201244224,
+      0.3431136
+     ]
+    }
+   ]
+  }
+ ],
+ "script_fields": [
+  {
+   "node": "Coffin",
+   "script": "pickupable.cs",
+   "field": "invImg",
+   "assets": [
+    "res://assets/items/pickupable/_shared/biketaskaicon.png"
+   ]
+  },
+  {
+   "node": "Coffin",
+   "script": "pickupable.cs",
+   "field": "collideSound",
+   "assets": [
+    "res://assets/shared/sounds/collide06.ogg"
+   ]
+  },
+  {
+   "node": "Coffin/DoorRot/Door/ColliderDoor",
+   "script": "usablescript.cs",
+   "field": "endPosEnd",
+   "assets": [
+    "res://assets/shared/sounds/wood_hit03.ogg"
+   ]
+  }
+ ],
+ "other_refs": []
+}

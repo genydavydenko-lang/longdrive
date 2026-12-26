@@ -1,0 +1,596 @@
+{
+ "unity_source": "Assets/prefabs/buildings/towers/Viztorony.prefab",
+ "format": 2,
+ "note": "Resolved from Unity export. Nodes inside a nested prefab are listed only where they differ from it (\"override\"). Nodes inside a nested model (glb) are listed in full.",
+ "nodes": [
+  {
+   "path": "Viztorony",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Viztorony/ObjRemoveQuad",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    600,
+    100,
+    600
+   ],
+   "active": false,
+   "instance_of": "res://assets/items/obj_remove_quad/",
+   "mesh": {
+    "glb": "res://assets/shared/meshes/luk.glb",
+    "node": "Plane",
+    "unity_name": "Plane",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "unity:Resources/unity_builtin_extra"
+   ]
+  },
+  {
+   "path": "Viztorony/Point Light",
+   "pos": [
+    4.17599773,
+    2.68600035,
+    0.01
+   ],
+   "rot": [
+    -0.5,
+    0.5,
+    -0.5,
+    0.5
+   ],
+   "scale": [
+    0.10000024,
+    0.100000165,
+    0.100000255
+   ]
+  },
+  {
+   "path": "Viztorony/Point Light/Cube",
+   "pos": [
+    0,
+    0,
+    12.01
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "mesh": {
+    "builtin": "Cube"
+   },
+   "materials": [
+    "res://assets/shared/materials/izzo.tres"
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      1,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "path": "Viztorony/Csap",
+   "pos": [
+    5.3594,
+    2.5,
+    0.01
+   ],
+   "rot": [
+    0,
+    -0.7071068,
+    0,
+    0.7071068
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "instance_of": "res://assets/items/buildings/csap/"
+  },
+  {
+   "path": "Viztorony/0viztorony",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "instance_of": "res://assets/items/buildings/towers/viztorony/0viztorony.glb"
+  },
+  {
+   "path": "Viztorony/0viztorony/Viztorony",
+   "pos": [
+    -0.000126332045,
+    34.0762,
+    -0.000438392162
+   ],
+   "rot": [
+    -0.7071068,
+    0,
+    0,
+    0.7071067
+   ],
+   "scale": [
+    100,
+    100,
+    100
+   ],
+   "inside_instance": "Viztorony/0viztorony",
+   "mesh": {
+    "glb": "res://assets/items/buildings/towers/viztorony/0viztorony.glb",
+    "node": "Viztorony",
+    "unity_name": "Viztorony",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/house_wall.tres"
+   ],
+   "colliders": [
+    {
+     "type": "MeshCollider",
+     "enabled": true,
+     "trigger": false,
+     "convex": false,
+     "mesh": {
+      "glb": "res://assets/items/buildings/towers/viztorony/0viztorony.glb",
+      "node": "Viztorony",
+      "unity_name": "Viztorony",
+      "match": "exact",
+      "submeshes": 1
+     }
+    }
+   ]
+  },
+  {
+   "path": "Viztorony/0viztorony/Viztorony.001",
+   "pos": [
+    0.0331893228,
+    28.6262932,
+    0.00108015537
+   ],
+   "rot": [
+    -0.7071068,
+    0,
+    0,
+    0.7071067
+   ],
+   "scale": [
+    100,
+    100,
+    100
+   ],
+   "inside_instance": "Viztorony/0viztorony",
+   "mesh": {
+    "glb": "res://assets/items/buildings/towers/viztorony/0viztorony.glb",
+    "node": "Viztorony_001",
+    "unity_name": "Viztorony.001",
+    "match": "normalized",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/surfaces/csernobilfal/csernobilfal.tres"
+   ],
+   "colliders": [
+    {
+     "type": "MeshCollider",
+     "enabled": true,
+     "trigger": false,
+     "convex": false,
+     "mesh": {
+      "glb": "res://assets/items/buildings/towers/viztorony/0viztorony.glb",
+      "node": "Viztorony_001",
+      "unity_name": "Viztorony.001",
+      "match": "normalized",
+      "submeshes": 1
+     }
+    }
+   ]
+  },
+  {
+   "path": "Viztorony/0viztorony/Viztorony.002",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    -0.7071068,
+    0,
+    0,
+    0.7071067
+   ],
+   "scale": [
+    100,
+    100,
+    100
+   ],
+   "inside_instance": "Viztorony/0viztorony",
+   "mesh": {
+    "glb": "res://assets/items/buildings/towers/viztorony/0viztorony.glb",
+    "node": "Viztorony_002",
+    "unity_name": "Viztorony.002",
+    "match": "normalized",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/surfaces/house_brick/house_brick.tres"
+   ],
+   "colliders": [
+    {
+     "type": "MeshCollider",
+     "enabled": true,
+     "trigger": false,
+     "convex": false,
+     "mesh": {
+      "glb": "res://assets/items/buildings/towers/viztorony/0viztorony.glb",
+      "node": "Viztorony_002",
+      "unity_name": "Viztorony.002",
+      "match": "normalized",
+      "submeshes": 1
+     }
+    }
+   ]
+  },
+  {
+   "path": "Viztorony/0viztorony/Viztorony.003",
+   "pos": [
+    -0.03469512,
+    37.3662033,
+    0.00710237026
+   ],
+   "rot": [
+    -0.7071068,
+    0,
+    0,
+    0.7071067
+   ],
+   "scale": [
+    100,
+    100,
+    100
+   ],
+   "inside_instance": "Viztorony/0viztorony",
+   "mesh": {
+    "glb": "res://assets/items/buildings/towers/viztorony/0viztorony.glb",
+    "node": "Viztorony_003",
+    "unity_name": "Viztorony.003",
+    "match": "normalized",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/surfaces/house_brick/house_brick.tres"
+   ],
+   "colliders": [
+    {
+     "type": "MeshCollider",
+     "enabled": true,
+     "trigger": false,
+     "convex": false,
+     "mesh": {
+      "glb": "res://assets/items/buildings/towers/viztorony/0viztorony.glb",
+      "node": "Viztorony_003",
+      "unity_name": "Viztorony.003",
+      "match": "normalized",
+      "submeshes": 1
+     }
+    }
+   ]
+  },
+  {
+   "path": "Viztorony/0viztorony/Viztorony.004",
+   "pos": [
+    -0.03469512,
+    38.5745354,
+    0.00710231066
+   ],
+   "rot": [
+    -0.7071068,
+    0,
+    0,
+    0.7071067
+   ],
+   "scale": [
+    100,
+    100,
+    100
+   ],
+   "inside_instance": "Viztorony/0viztorony",
+   "mesh": {
+    "glb": "res://assets/items/buildings/towers/viztorony/0viztorony.glb",
+    "node": "Viztorony_004",
+    "unity_name": "Viztorony.004",
+    "match": "normalized",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/fem2.tres"
+   ],
+   "colliders": [
+    {
+     "type": "MeshCollider",
+     "enabled": true,
+     "trigger": false,
+     "convex": false,
+     "mesh": {
+      "glb": "res://assets/items/buildings/towers/viztorony/0viztorony.glb",
+      "node": "Viztorony_004",
+      "unity_name": "Viztorony.004",
+      "match": "normalized",
+      "submeshes": 1
+     }
+    }
+   ]
+  },
+  {
+   "path": "Viztorony/0viztorony/Viztorony.005",
+   "pos": [
+    -0.03469512,
+    35.6759033,
+    0.007104695
+   ],
+   "rot": [
+    -0.7071068,
+    0,
+    0,
+    0.7071067
+   ],
+   "scale": [
+    100,
+    100,
+    100
+   ],
+   "inside_instance": "Viztorony/0viztorony",
+   "mesh": {
+    "glb": "res://assets/items/buildings/towers/viztorony/0viztorony.glb",
+    "node": "Viztorony_005",
+    "unity_name": "Viztorony.005",
+    "match": "normalized",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/surfaces/csernobilfal/csernobilfal.tres"
+   ],
+   "colliders": [
+    {
+     "type": "MeshCollider",
+     "enabled": true,
+     "trigger": false,
+     "convex": false,
+     "mesh": {
+      "glb": "res://assets/items/buildings/towers/viztorony/0viztorony.glb",
+      "node": "Viztorony_005",
+      "unity_name": "Viztorony.005",
+      "match": "normalized",
+      "submeshes": 1
+     }
+    }
+   ]
+  },
+  {
+   "path": "Viztorony/0viztorony/GrassDisplacement",
+   "pos": [
+    0,
+    2.96,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    11.5,
+    1,
+    11.5
+   ],
+   "layer": "displacement",
+   "inside_instance": "Viztorony/0viztorony",
+   "mesh": {
+    "builtin": "Cylinder"
+   },
+   "materials": [
+    "res://assets/shared/materials/grass_displacement_red.tres"
+   ],
+   "cast_shadows": "Off"
+  },
+  {
+   "path": "Viztorony/Impostor",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "mesh": {
+    "unity": "Assets/Impostors/Viztorony_Impostor.asset",
+    "unity_name": "Viztorony_Impostor"
+   },
+   "materials": [
+    "unity:Assets/Impostors/Viztorony_Impostor.asset"
+   ]
+  },
+  {
+   "path": "Viztorony/Interior (2)",
+   "pos": [
+    0,
+    12.32,
+    0
+   ],
+   "rot": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "layer": "interior",
+   "colliders": [
+    {
+     "type": "CapsuleCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "radius": 5.43,
+     "height": 27.42,
+     "direction": 1
+    }
+   ]
+  },
+  {
+   "path": "Viztorony/1Underground",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "instance_of": "res://assets/items/buildings/buildings_road_desert/1_underground/"
+  }
+ ],
+ "script_fields": [],
+ "other_refs": [
+  {
+   "node": "Viztorony",
+   "component": "AmplifyImpostor.cs",
+   "field": "m_data",
+   "assets": [
+    "unity:Assets/Impostors/Viztorony_Impostor.asset"
+   ]
+  },
+  {
+   "node": "?",
+   "component": "MeshCollider",
+   "field": "m_Mesh",
+   "assets": [
+    "res://assets/items/buildings/towers/viztorony/0viztorony.glb"
+   ]
+  },
+  {
+   "node": "?",
+   "component": "MeshCollider",
+   "field": "m_Mesh",
+   "assets": [
+    "res://assets/items/buildings/towers/viztorony/0viztorony.glb"
+   ]
+  },
+  {
+   "node": "?",
+   "component": "MeshCollider",
+   "field": "m_Mesh",
+   "assets": [
+    "res://assets/items/buildings/towers/viztorony/0viztorony.glb"
+   ]
+  },
+  {
+   "node": "?",
+   "component": "MeshCollider",
+   "field": "m_Mesh",
+   "assets": [
+    "res://assets/items/buildings/towers/viztorony/0viztorony.glb"
+   ]
+  },
+  {
+   "node": "?",
+   "component": "MeshCollider",
+   "field": "m_Mesh",
+   "assets": [
+    "res://assets/items/buildings/towers/viztorony/0viztorony.glb"
+   ]
+  },
+  {
+   "node": "?",
+   "component": "MeshCollider",
+   "field": "m_Mesh",
+   "assets": [
+    "res://assets/items/buildings/towers/viztorony/0viztorony.glb"
+   ]
+  }
+ ]
+}

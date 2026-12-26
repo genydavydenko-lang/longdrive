@@ -1,0 +1,285 @@
+{
+ "unity_source": "Assets/prefabs/pickupable/Lights/PumpKin.prefab",
+ "format": 2,
+ "note": "Resolved from Unity export. Nodes inside a nested prefab are listed only where they differ from it (\"override\"). Nodes inside a nested model (glb) are listed in full.",
+ "nodes": [
+  {
+   "path": "PumpKin",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "PumpKin/pumpkin",
+   "pos": [
+    0,
+    0.189999938,
+    0
+   ],
+   "rot": [
+    0,
+    0.7072302,
+    0.7069834,
+    0
+   ],
+   "scale": [
+    100,
+    99.99997,
+    99.99997
+   ],
+   "instance_of": "res://assets/shared/meshes/pumpkin.glb",
+   "mesh": {
+    "glb": "res://assets/shared/meshes/pumpkin.glb",
+    "node": "Sphere",
+    "unity_name": "Sphere",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/pumpkin_on.tres"
+   ],
+   "cast_shadows": "Off"
+  },
+  {
+   "path": "PumpKin/PumpkinLight",
+   "pos": [
+    0,
+    0.189999938,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "PumpKin/Collider",
+   "pos": [
+    0,
+    0.189999938,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      -0.160036564,
+      -0.009033203
+     ],
+     "size": [
+      0.3,
+      0.06559229,
+      0.3004837
+     ]
+    }
+   ]
+  },
+  {
+   "path": "PumpKin/Collider (1)",
+   "pos": [
+    0,
+    0.389999926,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      0.05,
+      0.1,
+      0.05
+     ]
+    }
+   ]
+  },
+  {
+   "path": "PumpKin/Collider (2)",
+   "pos": [
+    0.006,
+    0.209,
+    -0.004
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliders": [
+    {
+     "type": "SphereCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "radius": 0.2
+    }
+   ]
+  },
+  {
+   "path": "PumpKin/pumpkin (1)",
+   "pos": [
+    0,
+    0.189999938,
+    0
+   ],
+   "rot": [
+    0,
+    0.7072302,
+    0.7069834,
+    0
+   ],
+   "scale": [
+    100,
+    99.99997,
+    99.99997
+   ],
+   "instance_of": "res://assets/shared/meshes/pumpkin.glb",
+   "mesh": {
+    "glb": "res://assets/shared/meshes/pumpkin.glb",
+    "node": "Sphere",
+    "unity_name": "Sphere",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/pumpkin_on.tres"
+   ],
+   "cast_shadows": "ShadowsOnly"
+  },
+  {
+   "path": "PumpKin/pumpkinEyes",
+   "pos": [
+    0,
+    0.189999938,
+    0
+   ],
+   "rot": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "instance_of": "res://assets/items/pickupable/lights/pump_kin/pumpkin_eyes.glb",
+   "mesh": {
+    "glb": "res://assets/items/pickupable/lights/pump_kin/pumpkin_eyes.glb",
+    "node": "PumpkinEyes",
+    "unity_name": "PumpkinEyes",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/items/pickupable/lights/pump_kin/pumpkin_eyes.tres"
+   ],
+   "cast_shadows": "Off"
+  }
+ ],
+ "script_fields": [
+  {
+   "node": "PumpKin",
+   "script": "pickupable.cs",
+   "field": "invImg",
+   "assets": [
+    "res://assets/items/pickupable/lights/pump_kin/hl_pumpkin.png"
+   ]
+  },
+  {
+   "node": "PumpKin",
+   "script": "pickupable.cs",
+   "field": "collideSound",
+   "assets": [
+    "res://assets/shared/sounds/blood01.ogg"
+   ]
+  },
+  {
+   "node": "PumpKin",
+   "script": "usablescript.cs",
+   "field": "turnClips",
+   "assets": [
+    "res://assets/shared/sounds/radiobutton.ogg"
+   ]
+  },
+  {
+   "node": "PumpKin",
+   "script": "headlightscript.cs",
+   "field": "MOFF",
+   "assets": [
+    "res://assets/items/pickupable/lights/pump_kin/pumpkin_off.tres"
+   ]
+  },
+  {
+   "node": "PumpKin",
+   "script": "headlightscript.cs",
+   "field": "states",
+   "assets": [
+    "res://assets/shared/materials/pumpkin_on.tres"
+   ]
+  }
+ ],
+ "other_refs": []
+}

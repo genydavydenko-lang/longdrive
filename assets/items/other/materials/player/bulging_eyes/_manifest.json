@@ -1,0 +1,110 @@
+{
+ "unity_source": "Assets/materials/Player/BulgingEyes.prefab",
+ "format": 2,
+ "note": "Resolved from Unity export. Nodes inside a nested prefab are listed only where they differ from it (\"override\"). Nodes inside a nested model (glb) are listed in full.",
+ "nodes": [
+  {
+   "path": "BulgingEyes",
+   "pos": [
+    0,
+    0.6635001,
+    0.03950119
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "BulgingEyes/eyes",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "instance_of": "res://assets/items/other/materials/player/bulging_eyes/eyes.glb"
+  },
+  {
+   "path": "BulgingEyes/eyes/EyeL",
+   "pos": [
+    -0.0300586428,
+    0,
+    0
+   ],
+   "rot": [
+    0.7419289,
+    1.06257338e-17,
+    3.01697461e-18,
+    0.670478642
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "inside_instance": "BulgingEyes/eyes",
+   "mesh": {
+    "glb": "res://assets/items/other/materials/player/bulging_eyes/eyes.glb",
+    "node": "EyeL",
+    "unity_name": "EyeL",
+    "match": "exact",
+    "submeshes": 2
+   },
+   "materials": [
+    "res://assets/items/other/materials/player/bulging_eyes/bulging_eye.tres",
+    "res://assets/shared/materials/player_eyes.tres"
+   ]
+  },
+  {
+   "path": "BulgingEyes/eyes/EyeR",
+   "pos": [
+    0.0300908368,
+    0,
+    0
+   ],
+   "rot": [
+    0.7419289,
+    1.06257338e-17,
+    3.01697461e-18,
+    0.670478642
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "inside_instance": "BulgingEyes/eyes",
+   "mesh": {
+    "glb": "res://assets/items/other/materials/player/bulging_eyes/eyes.glb",
+    "node": "EyeR",
+    "unity_name": "EyeR",
+    "match": "exact",
+    "submeshes": 2
+   },
+   "materials": [
+    "res://assets/shared/materials/player_eyes.tres",
+    "res://assets/items/other/materials/player/bulging_eyes/bulging_eye.tres"
+   ]
+  }
+ ],
+ "script_fields": [],
+ "other_refs": []
+}

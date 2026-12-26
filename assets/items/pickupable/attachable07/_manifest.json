@@ -1,0 +1,626 @@
+{
+ "unity_source": "Assets/prefabs/pickupable/Attachable07.prefab",
+ "format": 2,
+ "note": "Resolved from Unity export. Nodes inside a nested prefab are listed only where they differ from it (\"override\"). Nodes inside a nested model (glb) are listed in full.",
+ "nodes": [
+  {
+   "path": "Attachable07",
+   "pos": [
+    1.4279,
+    2.805,
+    -10.0467
+   ],
+   "rot": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Attachable07/Collider",
+   "pos": [
+    0,
+    -0.121,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0.0240242481,
+      0
+     ],
+     "size": [
+      0.16,
+      0.207047939,
+      0.02
+     ]
+    }
+   ]
+  },
+  {
+   "path": "Attachable07/BAT2",
+   "pos": [
+    0,
+    -0.1419,
+    0
+   ],
+   "rot": [
+    0,
+    0.7071068,
+    0.7071068,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "instance_of": "res://assets/shared/meshes/bat2.glb"
+  },
+  {
+   "path": "Attachable07/BAT2/Armature",
+   "pos": [
+    2.23095161e-18,
+    -0.0100473147,
+    0.000963441038
+   ],
+   "rot": [
+    -0.7071068,
+    0,
+    0,
+    0.7071067
+   ],
+   "scale": [
+    100,
+    100,
+    100
+   ],
+   "inside_instance": "Attachable07/BAT2"
+  },
+  {
+   "path": "Attachable07/BAT2/Armature/Bone",
+   "pos": [
+    -4.14407e-20,
+    -0.000186632315,
+    -8.25806e-06
+   ],
+   "rot": [
+    0.9994683,
+    6.860512e-17,
+    -6.956249e-17,
+    0.03260423
+   ],
+   "scale": [
+    1,
+    1.00000012,
+    0.9999711
+   ],
+   "inside_instance": "Attachable07/BAT2"
+  },
+  {
+   "path": "Attachable07/BAT2/Armature/Bone/Bone.001",
+   "pos": [
+    -4.756289e-27,
+    0.000304104527,
+    1.86264524e-12
+   ],
+   "rot": [
+    0.8596574,
+    -2.16677967e-10,
+    6.641276e-09,
+    0.510870934
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "inside_instance": "Attachable07/BAT2"
+  },
+  {
+   "path": "Attachable07/BAT2/Armature/Bone/Bone.001/Bone.002",
+   "pos": [
+    -2.22044615e-19,
+    0.0002029336,
+    0
+   ],
+   "rot": [
+    -0.119947486,
+    -9.789144e-14,
+    -9.459563e-10,
+    0.9927802
+   ],
+   "scale": [
+    1,
+    1,
+    0.9999999
+   ],
+   "inside_instance": "Attachable07/BAT2"
+  },
+  {
+   "path": "Attachable07/BAT2/Armature/Bone/Bone.001/Bone.002/Bone.002_end",
+   "pos": [
+    0,
+    9.24227061e-05,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "inside_instance": "Attachable07/BAT2"
+  },
+  {
+   "path": "Attachable07/BAT2/Armature/Bone/Bone.001/Bone.003",
+   "pos": [
+    -2.22044615e-19,
+    0.0002029336,
+    0
+   ],
+   "rot": [
+    -0.305210561,
+    -1.92852136e-13,
+    -2.40698572e-09,
+    0.952284932
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "inside_instance": "Attachable07/BAT2"
+  },
+  {
+   "path": "Attachable07/BAT2/Armature/Bone/Bone.001/Bone.003/Bone.003_end",
+   "pos": [
+    0,
+    9.513858e-05,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "inside_instance": "Attachable07/BAT2"
+  },
+  {
+   "path": "Attachable07/BAT2/Armature/Bone/L_Wing0",
+   "pos": [
+    -4.756289e-27,
+    0.000304104527,
+    1.86264524e-12
+   ],
+   "rot": [
+    0.743636,
+    -0.4174749,
+    -0.4456319,
+    -0.272272855
+   ],
+   "scale": [
+    1.00000012,
+    1.00000012,
+    1.00000012
+   ],
+   "inside_instance": "Attachable07/BAT2"
+  },
+  {
+   "path": "Attachable07/BAT2/Armature/Bone/L_Wing0/L_Wing1",
+   "pos": [
+    -5.5879355e-12,
+    0.000229283134,
+    -1.30385164e-11
+   ],
+   "rot": [
+    0.0225810725,
+    0.0509553552,
+    -0.139712319,
+    0.988622367
+   ],
+   "scale": [
+    0.99999994,
+    1,
+    0.99999994
+   ],
+   "inside_instance": "Attachable07/BAT2"
+  },
+  {
+   "path": "Attachable07/BAT2/Armature/Bone/L_Wing0/L_Wing1/L_Wing2",
+   "pos": [
+    7.450581e-12,
+    0.000392317161,
+    7.450581e-12
+   ],
+   "rot": [
+    0.4600455,
+    -0.3657189,
+    0.179223433,
+    0.788978338
+   ],
+   "scale": [
+    0.99999994,
+    0.9999998,
+    0.9999999
+   ],
+   "inside_instance": "Attachable07/BAT2"
+  },
+  {
+   "path": "Attachable07/BAT2/Armature/Bone/L_Wing0/L_Wing1/L_Wing2/L_Wing3",
+   "pos": [
+    -7.450581e-12,
+    0.00050075195,
+    1.1175871e-11
+   ],
+   "rot": [
+    -0.0855364054,
+    0.09559763,
+    0.043998912,
+    0.9907617
+   ],
+   "scale": [
+    1,
+    0.9999998,
+    0.9999999
+   ],
+   "inside_instance": "Attachable07/BAT2"
+  },
+  {
+   "path": "Attachable07/BAT2/Armature/Bone/L_Wing0/L_Wing1/L_Wing2/L_Wing3/L_Wing3_end",
+   "pos": [
+    0,
+    0.0008361196,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "inside_instance": "Attachable07/BAT2"
+  },
+  {
+   "path": "Attachable07/BAT2/Armature/Bone/R_Wing0",
+   "pos": [
+    -4.756289e-27,
+    0.000304104527,
+    1.86264524e-12
+   ],
+   "rot": [
+    0.74480027,
+    0.416836083,
+    0.444950074,
+    -0.271181971
+   ],
+   "scale": [
+    1.00000024,
+    1.00000012,
+    0.99999994
+   ],
+   "inside_instance": "Attachable07/BAT2"
+  },
+  {
+   "path": "Attachable07/BAT2/Armature/Bone/R_Wing0/R_Wing1",
+   "pos": [
+    6.51925822e-12,
+    0.000228261619,
+    -4.656613e-12
+   ],
+   "rot": [
+    0.0238453019,
+    -0.0498351455,
+    0.13897185,
+    0.988754153
+   ],
+   "scale": [
+    1,
+    1.00000024,
+    1
+   ],
+   "inside_instance": "Attachable07/BAT2"
+  },
+  {
+   "path": "Attachable07/BAT2/Armature/Bone/R_Wing0/R_Wing1/R_Wing2",
+   "pos": [
+    -7.450581e-12,
+    0.000392317248,
+    7.450581e-12
+   ],
+   "rot": [
+    0.460045576,
+    0.365718871,
+    -0.17922321,
+    0.788978338
+   ],
+   "scale": [
+    0.9999999,
+    0.9999999,
+    1
+   ],
+   "inside_instance": "Attachable07/BAT2"
+  },
+  {
+   "path": "Attachable07/BAT2/Armature/Bone/R_Wing0/R_Wing1/R_Wing2/R_Wing3",
+   "pos": [
+    0,
+    0.0005007519,
+    1.49011619e-11
+   ],
+   "rot": [
+    -0.08553646,
+    -0.09559775,
+    -0.0439989977,
+    0.9907617
+   ],
+   "scale": [
+    1,
+    0.99999994,
+    1
+   ],
+   "inside_instance": "Attachable07/BAT2"
+  },
+  {
+   "path": "Attachable07/BAT2/Armature/Bone/R_Wing0/R_Wing1/R_Wing2/R_Wing3/R_Wing3_end",
+   "pos": [
+    0,
+    0.0008361196,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "inside_instance": "Attachable07/BAT2"
+  },
+  {
+   "path": "Attachable07/BAT2/Armature/L_Leg0",
+   "pos": [
+    5.815307e-15,
+    -0.000186632315,
+    -8.25806e-06
+   ],
+   "rot": [
+    0.008219548,
+    -0.09028789,
+    0.09028788,
+    0.9917806
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "inside_instance": "Attachable07/BAT2"
+  },
+  {
+   "path": "Attachable07/BAT2/Armature/L_Leg0/L_Leg1",
+   "pos": [
+    -1.28056864e-12,
+    0.000358233054,
+    4.656613e-13
+   ],
+   "rot": [
+    -0.00821946,
+    0.090287894,
+    -0.0902878642,
+    0.9917806
+   ],
+   "scale": [
+    1.00000012,
+    1.00000012,
+    1
+   ],
+   "inside_instance": "Attachable07/BAT2"
+  },
+  {
+   "path": "Attachable07/BAT2/Armature/L_Leg0/L_Leg1/L_Leg1_end",
+   "pos": [
+    0,
+    0.0004018925,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "inside_instance": "Attachable07/BAT2"
+  },
+  {
+   "path": "Attachable07/BAT2/Armature/R_Leg0",
+   "pos": [
+    -2.634853e-19,
+    -0.000186632315,
+    -8.25806e-06
+   ],
+   "rot": [
+    0.006389386,
+    0.07967729,
+    -0.0796773359,
+    0.99361074
+   ],
+   "scale": [
+    1,
+    0.99999994,
+    1
+   ],
+   "inside_instance": "Attachable07/BAT2"
+  },
+  {
+   "path": "Attachable07/BAT2/Armature/R_Leg0/R_Leg1",
+   "pos": [
+    5.5879355e-12,
+    0.000354116521,
+    0
+   ],
+   "rot": [
+    -0.00600021239,
+    -0.0601458326,
+    0.059955854,
+    0.9963693
+   ],
+   "scale": [
+    0.9999999,
+    0.99999994,
+    1
+   ],
+   "inside_instance": "Attachable07/BAT2"
+  },
+  {
+   "path": "Attachable07/BAT2/Armature/R_Leg0/R_Leg1/R_Leg1_end",
+   "pos": [
+    0,
+    0.0004187345,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "inside_instance": "Attachable07/BAT2"
+  },
+  {
+   "path": "Attachable07/BAT2/Cube",
+   "pos": [
+    0,
+    -0.00908387452,
+    0.0110107558
+   ],
+   "rot": [
+    8.14603354e-08,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    100,
+    100,
+    100
+   ],
+   "inside_instance": "Attachable07/BAT2",
+   "mesh": {
+    "glb": "res://assets/shared/meshes/bat2.glb",
+    "node": "Cube",
+    "unity_name": "Cube",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/surfaces/batext/batext.tres"
+   ],
+   "skinned": true
+  },
+  {
+   "path": "Attachable07/Cube",
+   "pos": [
+    0,
+    -0.0494,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    0.002,
+    0.1,
+    0.002
+   ],
+   "mesh": {
+    "builtin": "Cube"
+   },
+   "materials": [
+    "res://assets/shared/materials/darkrubber.tres"
+   ]
+  }
+ ],
+ "script_fields": [
+  {
+   "node": "Attachable07",
+   "script": "pickupable.cs",
+   "field": "invImg",
+   "assets": [
+    "res://assets/items/pickupable/attachable07/bat_freshener.png"
+   ]
+  },
+  {
+   "node": "Attachable07",
+   "script": "pickupable.cs",
+   "field": "collideSound",
+   "assets": [
+    "res://assets/shared/sounds/blood01.ogg"
+   ]
+  }
+ ],
+ "other_refs": [
+  {
+   "node": "Attachable07",
+   "component": "AudioSource",
+   "field": "OutputAudioMixerGroup",
+   "assets": [
+    "unity:Assets/Mixer.mixer"
+   ]
+  }
+ ]
+}

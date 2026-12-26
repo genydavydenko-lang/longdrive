@@ -1,0 +1,139 @@
+{
+ "unity_source": "Assets/prefabs/pickupable/parts/TowingHook.prefab",
+ "format": 2,
+ "note": "Resolved from Unity export. Nodes inside a nested prefab are listed only where they differ from it (\"override\"). Nodes inside a nested model (glb) are listed in full.",
+ "nodes": [
+  {
+   "path": "TowingHook",
+   "pos": [
+    42.01,
+    2.624,
+    45.87
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "TowingHook/towinghook",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    -0.7071068,
+    0,
+    0,
+    0.7071067
+   ],
+   "scale": [
+    100,
+    99.99997,
+    99.99997
+   ],
+   "instance_of": "res://assets/items/pickupable/parts/towing_hook/towinghook.glb",
+   "mesh": {
+    "glb": "res://assets/items/pickupable/parts/towing_hook/towinghook.glb",
+    "node": "Torus_001",
+    "unity_name": "Torus.001",
+    "match": "normalized",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/metal1_used.tres"
+   ]
+  },
+  {
+   "path": "TowingHook/Collider",
+   "pos": [
+    0,
+    0,
+    0.2475
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Metal",
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      -0.0643115938
+     ],
+     "size": [
+      0.1,
+      0.05,
+      0.4786232
+     ]
+    }
+   ]
+  },
+  {
+   "path": "TowingHook/Pos",
+   "pos": [
+    0,
+    0,
+    0.495
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  }
+ ],
+ "script_fields": [
+  {
+   "node": "TowingHook",
+   "script": "pickupable.cs",
+   "field": "invImg",
+   "assets": [
+    "res://assets/items/pickupable/parts/towing_hook/towinghook.png"
+   ]
+  },
+  {
+   "node": "TowingHook",
+   "script": "pickupable.cs",
+   "field": "collideSound",
+   "assets": [
+    "res://assets/shared/sounds/collide06.ogg"
+   ]
+  },
+  {
+   "node": "TowingHook",
+   "script": "attachgripscript.cs",
+   "field": "GripPrefab",
+   "assets": [
+    "res://assets/items/cars/hook_grip/"
+   ]
+  }
+ ],
+ "other_refs": []
+}

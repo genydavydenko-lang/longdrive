@@ -1,0 +1,84 @@
+{
+ "unity_source": "Assets/prefabs/pickupable/radiator.prefab",
+ "format": 2,
+ "note": "Resolved from Unity export. Nodes inside a nested prefab are listed only where they differ from it (\"override\"). Nodes inside a nested model (glb) are listed in full.",
+ "nodes": [
+  {
+   "path": "radiator",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "mesh": {
+    "glb": "res://assets/items/pickupable/radiator/radiator_02.glb",
+    "node": "low_005",
+    "unity_name": "low.005",
+    "match": "normalized",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/karpit1_used_3.tres"
+   ]
+  },
+  {
+   "path": "radiator/Collider",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Metal",
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0.282096684,
+      -0.306515634
+     ],
+     "size": [
+      0.143869147,
+      0.750460744,
+      0.688097954
+     ]
+    }
+   ]
+  }
+ ],
+ "script_fields": [
+  {
+   "node": "radiator",
+   "script": "pickupable.cs",
+   "field": "collideSound",
+   "assets": [
+    "res://assets/shared/sounds/collide06.ogg"
+   ]
+  }
+ ],
+ "other_refs": []
+}

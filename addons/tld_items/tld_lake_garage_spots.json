@@ -1,0 +1,1032 @@
+{
+	"Spawn/BedSpawn (1)": {
+		"chance": 0.4,
+		"entries": [
+			[
+				1.0,
+				"c",
+				"beds",
+				[]
+			]
+		]
+	},
+	"Spawn/BeerSpawn (45)": {
+		"chance": 0.2,
+		"entries": [
+			[
+				1.0,
+				"s",
+				"res://assets/items/pickupable/cans/beer/beer.tscn",
+				[]
+			]
+		]
+	},
+	"Spawn/BeerSpawn (46)": {
+		"chance": 0.2,
+		"entries": [
+			[
+				1.0,
+				"s",
+				"res://assets/items/pickupable/cans/beer/beer.tscn",
+				[]
+			]
+		]
+	},
+	"Spawn/BeerSpawn (47)": {
+		"chance": 0.2,
+		"entries": [
+			[
+				1.0,
+				"s",
+				"res://assets/items/pickupable/cans/beer/beer.tscn",
+				[]
+			]
+		]
+	},
+	"Spawn/BonusAttachableSpawn (10)": {
+		"chance": 0.2,
+		"entries": [
+			[
+				1.0,
+				"c",
+				"attachable",
+				[]
+			]
+		]
+	},
+	"Spawn/BonusAttachableSpawn (7)": {
+		"chance": 0.2,
+		"entries": [
+			[
+				1.0,
+				"c",
+				"attachable",
+				[]
+			]
+		]
+	},
+	"Spawn/BonusAttachableSpawn (8)": {
+		"chance": 0.2,
+		"entries": [
+			[
+				1.0,
+				"c",
+				"attachable",
+				[]
+			]
+		]
+	},
+	"Spawn/BonusAttachableSpawn (9)": {
+		"chance": 0.2,
+		"entries": [
+			[
+				1.0,
+				"c",
+				"attachable",
+				[]
+			]
+		]
+	},
+	"Spawn/BonusOilGasSpawn": {
+		"chance": 0.5,
+		"entries": [
+			[
+				1.0,
+				"s",
+				"res://assets/items/pickupable/cans/oil_can/oil_can.tscn",
+				[
+					[
+						"Spawn/BonusOilGasSpawn/OilCan (8)",
+						1.0
+					]
+				],
+				{
+					"kinds": [
+						[
+							0.0,
+							1.0
+						],
+						[
+							1.0,
+							1.0
+						]
+					],
+					"max": 2.0,
+					"min": 1.0
+				}
+			]
+		]
+	},
+	"Spawn/BumperSpawn (1)": {
+		"chance": 0.4,
+		"entries": [
+			[
+				1.0,
+				"c",
+				"bumper",
+				[]
+			]
+		]
+	},
+	"Spawn/BumperSpawn (11)": {
+		"chance": 0.4,
+		"entries": [
+			[
+				1.0,
+				"c",
+				"bumper",
+				[]
+			]
+		]
+	},
+	"Spawn/BumperSpawn (5)": {
+		"chance": 0.4,
+		"entries": [
+			[
+				1.0,
+				"c",
+				"bumper",
+				[]
+			]
+		]
+	},
+	"Spawn/CoolantSpawn": {
+		"chance": 0.5,
+		"entries": [
+			[
+				1.0,
+				"c",
+				"coolant",
+				[
+					[
+						"Spawn/CoolantSpawn/Car01Coolant",
+						1.0
+					],
+					[
+						"Spawn/CoolantSpawn/Car01Coolant (1)",
+						1.0
+					],
+					[
+						"Spawn/CoolantSpawn/Car01Coolant (2)",
+						1.0
+					],
+					[
+						"Spawn/CoolantSpawn/Car01Coolant (3)",
+						1.0
+					]
+				]
+			]
+		]
+	},
+	"Spawn/EngineSpawn": {
+		"chance": 0.5,
+		"entries": [
+			[
+				1.0,
+				"c",
+				"engine",
+				[
+					[
+						"Spawn/EngineSpawn/Car01Engine",
+						1.0
+					],
+					[
+						"Spawn/EngineSpawn/Car01Engine (1)",
+						1.0
+					],
+					[
+						"Spawn/EngineSpawn/Car01Engine (2)",
+						1.0
+					]
+				]
+			]
+		]
+	},
+	"Spawn/GasSpawn": {
+		"chance": 1.0,
+		"entries": [
+			[
+				1.0,
+				"s",
+				"res://assets/items/pickupable/cans/benzineskanna/benzineskanna.tscn",
+				[
+					[
+						"Spawn/GasSpawn/benzineskanna",
+						1.0
+					],
+					[
+						"Spawn/GasSpawn/benzineskanna (1)",
+						1.0
+					],
+					[
+						"Spawn/GasSpawn/benzineskanna (2)",
+						1.0
+					],
+					[
+						"Spawn/GasSpawn/benzineskanna (3)",
+						1.0
+					],
+					[
+						"Spawn/GasSpawn/benzineskanna (4)",
+						1.0
+					]
+				],
+				{
+					"kinds": [
+						[
+							0.0,
+							1.0
+						]
+					],
+					"max": 2.0,
+					"min": 1.0,
+					"nomix": true
+				}
+			]
+		]
+	},
+	"Spawn/GasSpawn (1)": {
+		"chance": 1.0,
+		"entries": [
+			[
+				1.0,
+				"s",
+				"res://assets/items/pickupable/cans/benzineskanna/benzineskanna.tscn",
+				[
+					[
+						"Spawn/GasSpawn (1)/benzineskanna (3)",
+						1.0
+					],
+					[
+						"Spawn/GasSpawn (1)/benzineskanna (4)",
+						1.0
+					]
+				],
+				{
+					"kinds": [
+						[
+							0.0,
+							1.0
+						]
+					],
+					"max": 2.0,
+					"min": 1.0,
+					"nomix": true
+				}
+			]
+		]
+	},
+	"Spawn/Gep01Spawn (3)": {
+		"chance": 0.4,
+		"entries": [
+			[
+				1.0,
+				"s",
+				"res://assets/items/pickupable/gep01/gep01.tscn",
+				[]
+			]
+		]
+	},
+	"Spawn/HandSpawn (1)": {
+		"chance": 0.6,
+		"entries": [
+			[
+				1.0,
+				"c",
+				"bodypart",
+				[
+					[
+						"Spawn/HandSpawn (1)/GameObject (3)",
+						1.0
+					]
+				]
+			]
+		]
+	},
+	"Spawn/HoodSpawn (2)": {
+		"chance": 0.4,
+		"entries": [
+			[
+				1.0,
+				"c",
+				"hoodtrunk",
+				[]
+			]
+		]
+	},
+	"Spawn/MiscSpawn (11)": {
+		"chance": 0.4,
+		"entries": [
+			[
+				7.0,
+				"c",
+				"misc4",
+				[]
+			]
+		]
+	},
+	"Spawn/MiscSpawn (12)": {
+		"chance": 0.4,
+		"entries": [
+			[
+				7.0,
+				"c",
+				"misc4",
+				[]
+			]
+		]
+	},
+	"Spawn/MiscSpawn (13)": {
+		"chance": 0.4,
+		"entries": [
+			[
+				7.0,
+				"c",
+				"misc4",
+				[]
+			]
+		]
+	},
+	"Spawn/MiscSpawn (14)": {
+		"chance": 0.4,
+		"entries": [
+			[
+				7.0,
+				"c",
+				"misc4",
+				[]
+			]
+		]
+	},
+	"Spawn/MiscSpawn (15)": {
+		"chance": 0.4,
+		"entries": [
+			[
+				7.0,
+				"c",
+				"misc4",
+				[]
+			]
+		]
+	},
+	"Spawn/MiscSpawn (16)": {
+		"chance": 0.4,
+		"entries": [
+			[
+				7.0,
+				"c",
+				"misc4",
+				[]
+			]
+		]
+	},
+	"Spawn/MiscSpawn (17)": {
+		"chance": 0.4,
+		"entries": [
+			[
+				7.0,
+				"c",
+				"misc4",
+				[]
+			]
+		]
+	},
+	"Spawn/MiscSpawn (18)": {
+		"chance": 0.4,
+		"entries": [
+			[
+				7.0,
+				"c",
+				"misc4",
+				[]
+			]
+		]
+	},
+	"Spawn/MiscSpawn (19)": {
+		"chance": 0.4,
+		"entries": [
+			[
+				7.0,
+				"c",
+				"misc4",
+				[]
+			]
+		]
+	},
+	"Spawn/MiscSpawn (20)": {
+		"chance": 0.4,
+		"entries": [
+			[
+				7.0,
+				"c",
+				"misc4",
+				[]
+			]
+		]
+	},
+	"Spawn/MiscSpawn (21)": {
+		"chance": 0.4,
+		"entries": [
+			[
+				7.0,
+				"c",
+				"misc4",
+				[]
+			]
+		]
+	},
+	"Spawn/MiscSpawn (22)": {
+		"chance": 0.4,
+		"entries": [
+			[
+				7.0,
+				"c",
+				"misc4",
+				[]
+			]
+		]
+	},
+	"Spawn/MiscSpawn (27)": {
+		"chance": 0.4,
+		"entries": [
+			[
+				7.0,
+				"c",
+				"misc4",
+				[]
+			]
+		]
+	},
+	"Spawn/MiscSpawn (28)": {
+		"chance": 0.4,
+		"entries": [
+			[
+				7.0,
+				"c",
+				"misc4",
+				[]
+			]
+		]
+	},
+	"Spawn/MiscSpawn (29)": {
+		"chance": 0.4,
+		"entries": [
+			[
+				7.0,
+				"c",
+				"misc4",
+				[]
+			]
+		]
+	},
+	"Spawn/OilSpawn1": {
+		"chance": 1.0,
+		"entries": [
+			[
+				1.0,
+				"s",
+				"res://assets/items/pickupable/cans/oil_can/oil_can.tscn",
+				[
+					[
+						"Spawn/OilSpawn1/OilCan (3)",
+						1.0
+					],
+					[
+						"Spawn/OilSpawn1/OilCan (5)",
+						1.0
+					],
+					[
+						"Spawn/OilSpawn1/OilCan (6)",
+						1.0
+					],
+					[
+						"Spawn/OilSpawn1/OilCan (7)",
+						1.0
+					],
+					[
+						"Spawn/OilSpawn1/OilCan (8)",
+						1.0
+					]
+				],
+				{
+					"kinds": [
+						[
+							1.0,
+							1.0
+						]
+					],
+					"max": 2.0,
+					"min": 1.0
+				}
+			]
+		]
+	},
+	"Spawn/RaklapSpawn (2)": {
+		"chance": 0.5,
+		"entries": [
+			[
+				1.0,
+				"s",
+				"res://assets/items/pickupable/raklap/raklap.tscn",
+				[]
+			]
+		]
+	},
+	"Spawn/RubberWomanSpawn": {
+		"chance": 0.5,
+		"entries": [
+			[
+				1.0,
+				"s",
+				"res://assets/items/pickupable/rubber_woman/rubber_woman.tscn",
+				[
+					[
+						"Spawn/RubberWomanSpawn/RubberWoman (3)",
+						1.0
+					]
+				]
+			]
+		]
+	},
+	"Spawn/RubberWomanSpawn (1)": {
+		"chance": 0.5,
+		"entries": [
+			[
+				1.0,
+				"s",
+				"res://assets/items/pickupable/rubber_woman/rubber_woman.tscn",
+				[
+					[
+						"Spawn/RubberWomanSpawn (1)/RubberWoman (3)",
+						1.0
+					]
+				]
+			]
+		]
+	},
+	"Spawn/RubberWomanSpawn (2)": {
+		"chance": 0.5,
+		"entries": [
+			[
+				1.0,
+				"s",
+				"res://assets/items/pickupable/rubber_woman/rubber_woman.tscn",
+				[
+					[
+						"Spawn/RubberWomanSpawn (2)/RubberWoman (3)",
+						1.0
+					]
+				]
+			]
+		]
+	},
+	"Spawn/SpawnCleaning": {
+		"chance": 0.5,
+		"entries": [
+			[
+				1.0,
+				"c",
+				"washtools",
+				[]
+			]
+		]
+	},
+	"Spawn/SpawnCleaning (1)": {
+		"chance": 0.5,
+		"entries": [
+			[
+				1.0,
+				"c",
+				"washtools",
+				[]
+			]
+		]
+	},
+	"Spawn/SpawnCleaning (2)": {
+		"chance": 0.5,
+		"entries": [
+			[
+				1.0,
+				"c",
+				"washtools",
+				[]
+			]
+		]
+	},
+	"Spawn/SpawnCleaning (3)": {
+		"chance": 0.5,
+		"entries": [
+			[
+				1.0,
+				"c",
+				"washtools",
+				[]
+			]
+		]
+	},
+	"Spawn/SpawnCleaning (4)": {
+		"chance": 0.5,
+		"entries": [
+			[
+				1.0,
+				"c",
+				"washtools",
+				[]
+			]
+		]
+	},
+	"Spawn/SpawnCleaning (5)": {
+		"chance": 0.5,
+		"entries": [
+			[
+				1.0,
+				"c",
+				"washtools",
+				[]
+			]
+		]
+	},
+	"Spawn/SpawnCleaning (6)": {
+		"chance": 0.5,
+		"entries": [
+			[
+				1.0,
+				"c",
+				"washtools",
+				[]
+			]
+		]
+	},
+	"Spawn/SpawnCleaning (7)": {
+		"chance": 0.5,
+		"entries": [
+			[
+				1.0,
+				"c",
+				"washtools",
+				[]
+			]
+		]
+	},
+	"Spawn/SpawnFridge (1)": {
+		"chance": 0.6,
+		"entries": [
+			[
+				1.0,
+				"s",
+				"res://assets/items/pickupable/bigger/fridge/fridge.tscn",
+				[
+					[
+						"Spawn/SpawnFridge (1)/FridgePos",
+						1.0
+					],
+					[
+						"Spawn/SpawnFridge (1)/FridgePos (1)",
+						1.0
+					]
+				]
+			]
+		]
+	},
+	"Spawn/SpawnPaint": {
+		"chance": 0.5,
+		"entries": [
+			[
+				1.0,
+				"c",
+				"paints",
+				[]
+			]
+		]
+	},
+	"Spawn/SpawnPaint (1)": {
+		"chance": 0.5,
+		"entries": [
+			[
+				1.0,
+				"c",
+				"paints",
+				[]
+			]
+		]
+	},
+	"Spawn/SpawnPaint (10)": {
+		"chance": 0.5,
+		"entries": [
+			[
+				1.0,
+				"c",
+				"paints",
+				[]
+			]
+		]
+	},
+	"Spawn/SpawnPaint (2)": {
+		"chance": 0.5,
+		"entries": [
+			[
+				1.0,
+				"c",
+				"paints",
+				[]
+			]
+		]
+	},
+	"Spawn/SpawnPaint (3)": {
+		"chance": 0.5,
+		"entries": [
+			[
+				1.0,
+				"c",
+				"paints",
+				[]
+			]
+		]
+	},
+	"Spawn/SpawnPaint (4)": {
+		"chance": 0.5,
+		"entries": [
+			[
+				1.0,
+				"c",
+				"paints",
+				[]
+			]
+		]
+	},
+	"Spawn/SpawnPaint (5)": {
+		"chance": 0.5,
+		"entries": [
+			[
+				1.0,
+				"c",
+				"paints",
+				[]
+			]
+		]
+	},
+	"Spawn/SpawnPaint (6)": {
+		"chance": 0.5,
+		"entries": [
+			[
+				1.0,
+				"c",
+				"paints",
+				[]
+			]
+		]
+	},
+	"Spawn/SpawnPaint (7)": {
+		"chance": 0.5,
+		"entries": [
+			[
+				1.0,
+				"c",
+				"paints",
+				[]
+			]
+		]
+	},
+	"Spawn/SpawnTV (1)": {
+		"chance": 0.5,
+		"entries": [
+			[
+				1.0,
+				"s",
+				"res://assets/items/pickupable/lights/ujtv/ujtv.tscn",
+				[
+					[
+						"Spawn/SpawnTV (1)/GameObject (3)",
+						1.0
+					]
+				]
+			]
+		]
+	},
+	"Spawn/SzankoSpawn": {
+		"chance": 0.25,
+		"entries": [
+			[
+				1.0,
+				"s",
+				"res://assets/items/pickupable/bigger/szanko/szanko.tscn",
+				[
+					[
+						"Spawn/SzankoSpawn/Szanko (7)",
+						1.0
+					]
+				]
+			]
+		]
+	},
+	"Spawn/SzelvenySpawn (3)": {
+		"chance": 0.3,
+		"entries": [
+			[
+				1.0,
+				"c",
+				"rodthings",
+				[
+					[
+						"Spawn/SzelvenySpawn (3)/GameObject",
+						1.0
+					],
+					[
+						"Spawn/SzelvenySpawn (3)/GameObject (1)",
+						1.0
+					],
+					[
+						"Spawn/SzelvenySpawn (3)/GameObject (2)",
+						1.0
+					],
+					[
+						"Spawn/SzelvenySpawn (3)/GameObject (3)",
+						1.0
+					]
+				]
+			]
+		]
+	},
+	"Spawn/WaterSpawn": {
+		"chance": 0.5,
+		"entries": [
+			[
+				1.0,
+				"s",
+				"res://assets/items/pickupable/cans/vodor/vodor.tscn",
+				[
+					[
+						"Spawn/WaterSpawn/Vodor (7)",
+						1.0
+					]
+				]
+			]
+		]
+	},
+	"Spawn/WheelSpawn (18)": {
+		"chance": 0.3,
+		"entries": [
+			[
+				1.0,
+				"c",
+				"wheelstuff",
+				[]
+			]
+		]
+	},
+	"Spawn/WheelSpawn (3)": {
+		"chance": 0.3,
+		"entries": [
+			[
+				1.0,
+				"c",
+				"wheelstuff",
+				[]
+			]
+		]
+	},
+	"Spawn/WheelSpawn (4)": {
+		"chance": 0.3,
+		"entries": [
+			[
+				1.0,
+				"c",
+				"wheelstuff",
+				[]
+			]
+		]
+	},
+	"Spawn/WheelSpawn (5)": {
+		"chance": 0.3,
+		"entries": [
+			[
+				1.0,
+				"c",
+				"wheelstuff",
+				[]
+			]
+		]
+	},
+	"Spawn/WheelSpawn (6)": {
+		"chance": 0.3,
+		"entries": [
+			[
+				1.0,
+				"c",
+				"wheelstuff",
+				[]
+			]
+		]
+	},
+	"Spawn/WheelSpawn (7)": {
+		"chance": 0.3,
+		"entries": [
+			[
+				1.0,
+				"c",
+				"wheelstuff",
+				[]
+			]
+		]
+	},
+	"Spawn/WheelSpawn (8)": {
+		"chance": 0.3,
+		"entries": [
+			[
+				1.0,
+				"c",
+				"wheelstuff",
+				[]
+			]
+		]
+	},
+	"Spawn/WheelSpawn (9)": {
+		"chance": 0.3,
+		"entries": [
+			[
+				1.0,
+				"c",
+				"wheelstuff",
+				[]
+			]
+		]
+	},
+	"Spawn/bigDoorSpawn": {
+		"chance": 0.45,
+		"entries": [
+			[
+				1.0,
+				"c",
+				"bigdoors",
+				[
+					[
+						"Spawn/bigDoorSpawn/fedelPos",
+						1.0
+					],
+					[
+						"Spawn/bigDoorSpawn/fedelPos (1)",
+						1.0
+					],
+					[
+						"Spawn/bigDoorSpawn/fedelPos (2)",
+						1.0
+					]
+				]
+			]
+		]
+	},
+	"Spawn/leszivospawn": {
+		"chance": 0.4,
+		"entries": [
+			[
+				1.0,
+				"s",
+				"res://assets/items/pickupable/leszivocso/leszivocso.tscn",
+				[]
+			]
+		]
+	},
+	"Spawn/leszivospawn (1)": {
+		"chance": 0.4,
+		"entries": [
+			[
+				1.0,
+				"s",
+				"res://assets/items/pickupable/leszivocso/leszivocso.tscn",
+				[]
+			]
+		]
+	},
+	"Spawn/smallDoorSpawn": {
+		"chance": 0.3,
+		"entries": [
+			[
+				1.0,
+				"c",
+				"smalldoors",
+				[
+					[
+						"Spawn/smallDoorSpawn/fedelPos (1)",
+						1.0
+					],
+					[
+						"Spawn/smallDoorSpawn/fedelPos (2)",
+						1.0
+					],
+					[
+						"Spawn/smallDoorSpawn/fedelPos (3)",
+						1.0
+					],
+					[
+						"Spawn/smallDoorSpawn/fedelPos (4)",
+						1.0
+					],
+					[
+						"Spawn/smallDoorSpawn/fedelPos (5)",
+						1.0
+					]
+				]
+			]
+		]
+	}
+}

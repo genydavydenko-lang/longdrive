@@ -1,0 +1,70 @@
+{
+ "unity_source": "Assets/prefabs/spawnable/Fucsomo.prefab",
+ "format": 2,
+ "note": "Resolved from Unity export. Nodes inside a nested prefab are listed only where they differ from it (\"override\"). Nodes inside a nested model (glb) are listed in full.",
+ "nodes": [
+  {
+   "path": "Fucsomo",
+   "pos": [
+    39.1,
+    0.981,
+    38.6
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Fucsomo/fucsomo01",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    -0.7071068,
+    0,
+    0,
+    0.7071067
+   ],
+   "scale": [
+    100,
+    100,
+    30
+   ],
+   "instance_of": "res://assets/items/spawnable/fucsomo/fucsomo01.glb",
+   "mesh": {
+    "glb": "res://assets/items/spawnable/fucsomo/fucsomo01.glb",
+    "node": "Cube",
+    "unity_name": "Cube",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/fucsomo.tres"
+   ],
+   "cast_shadows": "Off"
+  }
+ ],
+ "script_fields": [
+  {
+   "node": "Fucsomo",
+   "script": "randomRock.cs",
+   "field": "materials",
+   "assets": [
+    "res://assets/shared/materials/fucsomo.tres",
+    "res://assets/shared/materials/fucsomo2.tres",
+    "res://assets/shared/materials/fucsomo3.tres"
+   ]
+  }
+ ],
+ "other_refs": []
+}

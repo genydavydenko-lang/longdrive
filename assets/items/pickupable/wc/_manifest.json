@@ -1,0 +1,870 @@
+{
+ "unity_source": "Assets/prefabs/pickupable/wc.prefab",
+ "format": 2,
+ "note": "Resolved from Unity export. Nodes inside a nested prefab are listed only where they differ from it (\"override\"). Nodes inside a nested model (glb) are listed in full.",
+ "nodes": [
+  {
+   "path": "wc",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "wc/budoar",
+   "pos": [
+    0,
+    0.033,
+    0.174
+   ],
+   "rot": [
+    0,
+    0.7071068,
+    0.7071068,
+    0
+   ],
+   "scale": [
+    99.9999847,
+    100,
+    100
+   ],
+   "mesh": {
+    "glb": "res://assets/items/pickupable/wc/budoar.glb",
+    "node": "budoar",
+    "unity_name": "budoar",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/surfaces/budoar/budoar.tres"
+   ]
+  },
+  {
+   "path": "wc/Collider",
+   "pos": [
+    -0.204966053,
+    -0.209248662,
+    -0.0362774134
+   ],
+   "rot": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      -0.204966083,
+      -0.07560151,
+      -0.144330129
+     ],
+     "size": [
+      0.2935024,
+      0.0758289248,
+      0.5156923
+     ]
+    }
+   ]
+  },
+  {
+   "path": "wc/Collider",
+   "pos": [
+    -0.204966053,
+    -0.183469534,
+    0.157434285
+   ],
+   "rot": [
+    -1.32769754e-16,
+    0.80153954,
+    0.5979418,
+    -9.554535e-24
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      -0.204966053,
+      -0.2001937,
+      0.0360437
+     ],
+     "size": [
+      0.103306457,
+      0.177285582,
+      0.154944658
+     ]
+    }
+   ]
+  },
+  {
+   "path": "wc/Collider",
+   "pos": [
+    0,
+    -0.209150642,
+    0.123605251
+   ],
+   "rot": [
+    2.01347831e-16,
+    -0.421582639,
+    -0.90679,
+    3.21314e-23
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      -6.76607925e-09,
+      -1.35321656e-08,
+      5.220891e-16
+     ],
+     "size": [
+      0.10330648,
+      0.177285686,
+      0.10029383
+     ]
+    }
+   ]
+  },
+  {
+   "path": "wc/Collider",
+   "pos": [
+    0,
+    -0.2386125,
+    0.227949381
+   ],
+   "rot": [
+    -1.45258779e-16,
+    0.7563324,
+    0.6541875,
+    -1.14230767e-23
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      -6.76607925e-09,
+      -1.35321612e-08,
+      0
+     ],
+     "size": [
+      0.10330648,
+      0.177285627,
+      0.100293741
+     ]
+    }
+   ]
+  },
+  {
+   "path": "wc/Collider",
+   "pos": [
+    0,
+    -0.1618889,
+    0.0462678671
+   ],
+   "rot": [
+    -1.64603251e-16,
+    0.671165943,
+    0.741307139,
+    -8.414012e-24
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      -6.76607925e-09,
+      -5.539879e-09,
+      -0.02065923
+     ],
+     "size": [
+      0.10330648,
+      0.07257828,
+      0.146072671
+     ]
+    }
+   ]
+  },
+  {
+   "path": "wc/Collider",
+   "pos": [
+    0.186243579,
+    0.188678741,
+    0.139387608
+   ],
+   "rot": [
+    0.104504637,
+    0.6993417,
+    -0.104504645,
+    0.699341655
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      -2.25554171e-08,
+      -0.123401016,
+      -0.000657411758
+     ],
+     "size": [
+      0.400868684,
+      0.373229563,
+      0.07799939
+     ]
+    }
+   ]
+  },
+  {
+   "path": "wc/Collider",
+   "pos": [
+    0,
+    -0.0600000024,
+    -0.117000014
+   ],
+   "rot": [
+    2.140124e-16,
+    0.266532034,
+    -0.96382606,
+    2.36778746e-23
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      -1.69151981e-08,
+      -0.07090956,
+      -0.007667237
+     ],
+     "size": [
+      0.184758976,
+      0.147341222,
+      0.0654488355
+     ]
+    }
+   ]
+  },
+  {
+   "path": "wc/Collider",
+   "pos": [
+    -0.212859735,
+    0.207475364,
+    -0.102600813
+   ],
+   "rot": [
+    -0.0149539085,
+    0.982903,
+    -0.158290178,
+    -0.09285631
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      -0.09977818,
+      -0.07123141,
+      -0.0388905369
+     ],
+     "size": [
+      0.164807037,
+      0.187448412,
+      0.116766326
+     ]
+    }
+   ]
+  },
+  {
+   "path": "wc/Collider",
+   "pos": [
+    0.06423827,
+    -0.08779241,
+    0.130825579
+   ],
+   "rot": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      -2.49171261e-09,
+      -0.06700928,
+      0.0351855531
+     ],
+     "size": [
+      0.0475047939,
+      0.279731572,
+      0.487561464
+     ]
+    }
+   ]
+  },
+  {
+   "path": "wc/Collider",
+   "pos": [
+    -0.06423827,
+    -0.08779241,
+    0.130825579
+   ],
+   "rot": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      -2.49168086e-09,
+      -0.06700928,
+      0.0351855531
+     ],
+     "size": [
+      0.04750419,
+      0.279731572,
+      0.487561464
+     ]
+    }
+   ]
+  },
+  {
+   "path": "wc/Collider",
+   "pos": [
+    -0.173756391,
+    0.188678741,
+    0.139387608
+   ],
+   "rot": [
+    -0.104504831,
+    0.6993417,
+    0.104504839,
+    0.699341655
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      -1.73486612e-08,
+      -0.123401031,
+      -0.0006574077
+     ],
+     "size": [
+      0.400868833,
+      0.3732296,
+      0.07799944
+     ]
+    }
+   ]
+  },
+  {
+   "path": "wc/Collider",
+   "pos": [
+    0,
+    0.2530107,
+    -0.116999984
+   ],
+   "rot": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      -2.7064317e-08,
+      -0.0120838648,
+      -0.0382086933
+     ],
+     "size": [
+      0.4031075,
+      0.0403458923,
+      0.14348489
+     ]
+    }
+   ]
+  },
+  {
+   "path": "wc/Collider",
+   "pos": [
+    0.0164497383,
+    0.207475364,
+    -0.140631676
+   ],
+   "rot": [
+    0.0149538685,
+    0.982903063,
+    -0.158290178,
+    0.09285607
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      -0.09977817,
+      -0.071231395,
+      -0.0388905481
+     ],
+     "size": [
+      0.164807022,
+      0.187448412,
+      0.116766378
+     ]
+    }
+   ]
+  },
+  {
+   "path": "wc/Collider",
+   "pos": [
+    0.125824779,
+    0.188678741,
+    0.3840474
+   ],
+   "rot": [
+    -0.18348597,
+    -0.382372975,
+    0.0154076032,
+    -0.905475855
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      -1.05169242e-08,
+      -0.123401038,
+      -0.0006574217
+     ],
+     "size": [
+      0.200506374,
+      0.373229653,
+      0.07799953
+     ]
+    }
+   ]
+  },
+  {
+   "path": "wc/Collider",
+   "pos": [
+    0.00538144261,
+    0.152054831,
+    -0.07230747
+   ],
+   "rot": [
+    0,
+    0.9999864,
+    -0.005210927,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0.006496351,
+      3.73020725e-09
+     ],
+     "size": [
+      0.164807037,
+      0.180588186,
+      0.116766356
+     ]
+    }
+   ]
+  },
+  {
+   "path": "wc/Collider",
+   "pos": [
+    -0.004238274,
+    -0.0611016154,
+    0.3457377
+   ],
+   "rot": [
+    0.108339891,
+    0.698757768,
+    0.108339891,
+    0.6987578
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      -2.24147279e-08,
+      -0.0670092851,
+      0.009583129
+     ],
+     "size": [
+      0.04750417,
+      0.2797316,
+      0.13279213
+     ]
+    }
+   ]
+  },
+  {
+   "path": "wc/Collider",
+   "pos": [
+    0.0696274638,
+    0.0356356949,
+    0.07213187
+   ],
+   "rot": [
+    0.7001111,
+    0.7001111,
+    0.0992193744,
+    -0.09921937
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      2.52751375e-09,
+      -0.06064977,
+      0.0211057831
+     ],
+     "size": [
+      0.0584027767,
+      0.2531837,
+      0.292459965
+     ]
+    }
+   ]
+  },
+  {
+   "path": "wc/Collider",
+   "pos": [
+    -0.107316986,
+    0.188678741,
+    0.3952558
+   ],
+   "rot": [
+    -0.183486328,
+    0.382370681,
+    -0.0154072335,
+    -0.905476749
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      -1.05774127e-08,
+      -0.123401016,
+      -0.00065741234
+     ],
+     "size": [
+      0.200506255,
+      0.373229653,
+      0.07799947
+     ]
+    }
+   ]
+  },
+  {
+   "path": "wc/Collider",
+   "pos": [
+    0.0105713326,
+    0.188678741,
+    0.456143022
+   ],
+   "rot": [
+    -0.175872728,
+    7.432111e-08,
+    -1.32780222e-08,
+    -0.9844129
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      -8.518782e-09,
+      -0.123401061,
+      -0.00065740943
+     ],
+     "size": [
+      0.162411585,
+      0.3732297,
+      0.0779993758
+     ]
+    }
+   ]
+  },
+  {
+   "path": "wc/Seat",
+   "pos": [
+    0,
+    0.26,
+    0.174
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    -1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "layer": "ray",
+   "instance_of": "res://assets/items/seat/",
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      -0.0253308937,
+      -0.0176214576
+     ],
+     "size": [
+      0.3503885,
+      0.0436804146,
+      0.431983
+     ]
+    }
+   ]
+  },
+  {
+   "path": "wc/Seat/SitPos",
+   "inside_instance": "wc/Seat",
+   "override": {
+    "pos": [
+     0,
+     0.03,
+     0.05
+    ]
+   }
+  },
+  {
+   "path": "wc/CenterOfMass",
+   "pos": [
+    0,
+    -0.198000014,
+    0.100999996
+   ],
+   "rot": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "wc/Cube",
+   "pos": [
+    0,
+    -0.0316,
+    0.1637
+   ],
+   "rot": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "scale": [
+    0.4305,
+    0.5655553,
+    0.597837
+   ],
+   "layer": "displacement",
+   "mesh": {
+    "builtin": "Cube"
+   },
+   "materials": [
+    "res://assets/shared/materials/grass_displacement_red.tres"
+   ]
+  }
+ ],
+ "script_fields": [
+  {
+   "node": "wc",
+   "script": "pickupable.cs",
+   "field": "collideSound",
+   "assets": [
+    "res://assets/shared/sounds/wccollide.ogg"
+   ]
+  },
+  {
+   "node": "wc",
+   "script": "breakablescript.cs",
+   "field": "Gib",
+   "assets": [
+    "res://assets/items/gibs/wcgib/"
+   ]
+  },
+  {
+   "node": "wc",
+   "script": "breakablescript.cs",
+   "field": "reducedGib",
+   "assets": [
+    "res://assets/items/gibs/r_wcgib/"
+   ]
+  },
+  {
+   "node": "wc",
+   "script": "breakablescript.cs",
+   "field": "clips",
+   "assets": [
+    "res://assets/items/pickupable/_shared/wctores01.ogg",
+    "res://assets/items/pickupable/_shared/wctores02.ogg",
+    "res://assets/items/pickupable/_shared/wctores03.ogg"
+   ]
+  }
+ ],
+ "other_refs": []
+}

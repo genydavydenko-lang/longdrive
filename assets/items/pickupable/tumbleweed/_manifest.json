@@ -1,0 +1,135 @@
+{
+ "unity_source": "Assets/prefabs/pickupable/tumbleweed.prefab",
+ "format": 2,
+ "note": "Resolved from Unity export. Nodes inside a nested prefab are listed only where they differ from it (\"override\"). Nodes inside a nested model (glb) are listed in full.",
+ "nodes": [
+  {
+   "path": "tumbleweed",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "tumbleweed/Collider",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Wood",
+   "colliders": [
+    {
+     "type": "SphereCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "radius": 0.66,
+     "physics_material": "unity:Assets/Soccer Ball/Ball.physicMaterial"
+    }
+   ]
+  },
+  {
+   "path": "tumbleweed/Collider/thumbleweed",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "instance_of": "res://assets/items/pickupable/tumbleweed/thumbleweed.glb",
+   "mesh": {
+    "glb": "res://assets/items/pickupable/tumbleweed/thumbleweed.glb",
+    "node": "Circle",
+    "unity_name": "Circle",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/items/pickupable/tumbleweed/thumbleweed.tres"
+   ]
+  }
+ ],
+ "script_fields": [
+  {
+   "node": "tumbleweed",
+   "script": "pickupable.cs",
+   "field": "invImg",
+   "assets": [
+    "res://assets/items/pickupable/_shared/zsirafimg.png"
+   ]
+  },
+  {
+   "node": "tumbleweed",
+   "script": "pickupable.cs",
+   "field": "collideSound",
+   "assets": [
+    "res://assets/shared/sounds/collide06.ogg"
+   ]
+  },
+  {
+   "node": "tumbleweed",
+   "script": "breakablescript.cs",
+   "field": "Gib",
+   "assets": [
+    "res://assets/items/gibs/thumbleweed_gib/"
+   ]
+  },
+  {
+   "node": "tumbleweed",
+   "script": "breakablescript.cs",
+   "field": "clips",
+   "assets": [
+    "res://assets/shared/sounds/wood_hit02.ogg",
+    "res://assets/shared/sounds/wood_hit03.ogg"
+   ]
+  }
+ ],
+ "other_refs": [
+  {
+   "node": "tumbleweed/Collider",
+   "component": "class 135",
+   "field": "m_Material",
+   "assets": [
+    "unity:Assets/Soccer Ball/Ball.physicMaterial"
+   ]
+  }
+ ]
+}

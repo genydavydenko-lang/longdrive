@@ -1,0 +1,1885 @@
+{
+ "unity_source": "Assets/prefabs/pickupable/bigger/Fridge.prefab",
+ "format": 2,
+ "note": "Resolved from Unity export. Nodes inside a nested prefab are listed only where they differ from it (\"override\"). Nodes inside a nested model (glb) are listed in full.",
+ "nodes": [
+  {
+   "path": "Fridge",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Wood"
+  },
+  {
+   "path": "Fridge/FridgeDoor",
+   "pos": [
+    0.3486,
+    0,
+    -0.3859
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Fridge/FridgeDoor/also ajto",
+   "pos": [
+    0.004550725,
+    -0.158723921,
+    -0.0154460967
+   ],
+   "rot": [
+    0,
+    -0.7071068,
+    0,
+    0.7071068
+   ],
+   "scale": [
+    0.350000262,
+    0.350000024,
+    0.350000262
+   ],
+   "mesh": {
+    "glb": "res://assets/items/pickupable/bigger/fridge/huto.glb",
+    "node": "also ajto",
+    "unity_name": "also ajto",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/metal1_used.tres"
+   ]
+  },
+  {
+   "path": "Fridge/FridgeDoor/also ajto gumi",
+   "pos": [
+    0.004550725,
+    -0.158723921,
+    -0.0154460967
+   ],
+   "rot": [
+    0,
+    -0.7071068,
+    0,
+    0.7071068
+   ],
+   "scale": [
+    0.350000262,
+    0.350000024,
+    0.350000262
+   ],
+   "mesh": {
+    "glb": "res://assets/items/pickupable/bigger/fridge/huto.glb",
+    "node": "also ajto gumi",
+    "unity_name": "also ajto gumi",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/darkmetal0_new.tres"
+   ]
+  },
+  {
+   "path": "Fridge/FridgeDoor/Collider",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Metal",
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      -0.339373052,
+      -0.196608245,
+      -0.0276130736
+     ],
+     "size": [
+      0.688239932,
+      1.15866649,
+      0.07184625
+     ]
+    }
+   ]
+  },
+  {
+   "path": "Fridge/alul valami",
+   "pos": [
+    0.00564357638,
+    -0.809,
+    -0.392899036
+   ],
+   "rot": [
+    0,
+    -0.7071068,
+    0,
+    0.7071068
+   ],
+   "scale": [
+    0.350000143,
+    0.350000024,
+    0.350000143
+   ],
+   "mesh": {
+    "glb": "res://assets/items/pickupable/bigger/fridge/huto.glb",
+    "node": "alul valami",
+    "unity_name": "alul valami",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/darkmetal0_new.tres"
+   ]
+  },
+  {
+   "path": "Fridge/huto",
+   "pos": [
+    0.005643517,
+    -0.004733771,
+    0.0241699219
+   ],
+   "rot": [
+    0,
+    -0.7071068,
+    0,
+    0.7071068
+   ],
+   "scale": [
+    0.350000143,
+    0.350000024,
+    0.350000143
+   ],
+   "mesh": {
+    "glb": "res://assets/items/pickupable/bigger/fridge/huto.glb",
+    "node": "huto",
+    "unity_name": "huto",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/metal1_used.tres"
+   ]
+  },
+  {
+   "path": "Fridge/uveg",
+   "pos": [
+    0.005643517,
+    -0.7714034,
+    0.0241699219
+   ],
+   "rot": [
+    0,
+    -0.7071068,
+    0,
+    0.7071068
+   ],
+   "scale": [
+    0.350000143,
+    0.350000024,
+    0.350000143
+   ],
+   "mesh": {
+    "glb": "res://assets/items/pickupable/bigger/fridge/huto.glb",
+    "node": "uveg",
+    "unity_name": "uveg",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/glass.tres"
+   ]
+  },
+  {
+   "path": "Fridge/Collider",
+   "pos": [
+    -0.323,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Metal",
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      -0.0062059015,
+      -0.00467056036,
+      0.03586173
+     ],
+     "size": [
+      0.0349384844,
+      1.74578917,
+      0.823712
+     ]
+    }
+   ]
+  },
+  {
+   "path": "Fridge/Collider (1)",
+   "pos": [
+    0.335,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Metal",
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0.006205902,
+      -0.00467056036,
+      0.03586173
+     ],
+     "size": [
+      0.0349384844,
+      1.74578917,
+      0.823712
+     ]
+    }
+   ]
+  },
+  {
+   "path": "Fridge/Collider (2)",
+   "pos": [
+    -0.032,
+    0,
+    0.439
+   ],
+   "rot": [
+    0,
+    0.7071068,
+    0,
+    0.7071068
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Metal",
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0.04537152,
+      -0.00467056036,
+      0.03586173
+     ],
+     "size": [
+      0.113269694,
+      1.74578917,
+      0.6642551
+     ]
+    }
+   ]
+  },
+  {
+   "path": "Fridge/Collider (3)",
+   "pos": [
+    -0.032,
+    -0.862,
+    0.044
+   ],
+   "rot": [
+    0,
+    0.7071068,
+    0,
+    0.7071068
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Metal",
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0.009410113,
+      0.00175862014,
+      0.03586173
+     ],
+     "size": [
+      0.821367145,
+      0.03364584,
+      0.6820844
+     ]
+    }
+   ]
+  },
+  {
+   "path": "Fridge/Collider (4)",
+   "pos": [
+    -0.032,
+    -0.826,
+    -0.361
+   ],
+   "rot": [
+    0,
+    0.7071068,
+    0,
+    0.7071068
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Metal",
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0.005927154,
+      0.0102279484,
+      0.03586173
+     ],
+     "size": [
+      0.0209158435,
+      0.07499999,
+      0.6820844
+     ]
+    }
+   ]
+  },
+  {
+   "path": "Fridge/Collider (5)",
+   "pos": [
+    -0.032,
+    0.848,
+    0.044
+   ],
+   "rot": [
+    0,
+    0.7071068,
+    0,
+    0.7071068
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Metal",
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0.009410113,
+      0.000533297658,
+      0.03586173
+     ],
+     "size": [
+      0.821367145,
+      0.0360964835,
+      0.6820844
+     ]
+    }
+   ]
+  },
+  {
+   "path": "Fridge/Collider (6)",
+   "pos": [
+    -0.032,
+    0.3768,
+    0.044
+   ],
+   "rot": [
+    0,
+    0.7071068,
+    0,
+    0.7071068
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Metal",
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0.009410113,
+      0.00175862014,
+      0.03586173
+     ],
+     "size": [
+      0.821367145,
+      0.03364584,
+      0.6820844
+     ]
+    }
+   ]
+  },
+  {
+   "path": "Fridge/Collider (7)",
+   "pos": [
+    -0.032,
+    0.012,
+    0.044
+   ],
+   "rot": [
+    0,
+    0.7071068,
+    0,
+    0.7071068
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "layer": "Glass",
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      -0.0544346124,
+      0.00175862014,
+      0.03586173
+     ],
+     "size": [
+      0.6936777,
+      0.03364584,
+      0.6820844
+     ]
+    }
+   ]
+  },
+  {
+   "path": "Fridge/Collider (8)",
+   "pos": [
+    -0.032,
+    -0.3925,
+    0.044
+   ],
+   "rot": [
+    0,
+    0.7071068,
+    0,
+    0.7071068
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "layer": "Glass",
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      -0.0544346124,
+      0.00175862014,
+      0.03586173
+     ],
+     "size": [
+      0.6936777,
+      0.03364584,
+      0.6820844
+     ]
+    }
+   ]
+  },
+  {
+   "path": "Fridge/FreezerDoor",
+   "pos": [
+    0.3486,
+    0.628,
+    -0.3859
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Fridge/FreezerDoor/Collider",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Metal",
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      -0.339373052,
+      0.001162678,
+      -0.0276130736
+     ],
+     "size": [
+      0.688239932,
+      0.481486261,
+      0.07184625
+     ]
+    }
+   ]
+  },
+  {
+   "path": "Fridge/FreezerDoor/felso ajto",
+   "pos": [
+    0.0174798667,
+    -0.0113410354,
+    -0.00529035926
+   ],
+   "rot": [
+    0,
+    -0.7071068,
+    0,
+    0.7071068
+   ],
+   "scale": [
+    0.350000262,
+    0.350000024,
+    0.350000262
+   ],
+   "mesh": {
+    "glb": "res://assets/items/pickupable/bigger/fridge/huto.glb",
+    "node": "felso ajto",
+    "unity_name": "felso ajto",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/metal1_used.tres"
+   ]
+  },
+  {
+   "path": "Fridge/FreezerDoor/felso ajto gumi",
+   "pos": [
+    0.0174798667,
+    -0.0113410354,
+    -0.00529035926
+   ],
+   "rot": [
+    0,
+    -0.7071068,
+    0,
+    0.7071068
+   ],
+   "scale": [
+    0.350000262,
+    0.350000024,
+    0.350000262
+   ],
+   "mesh": {
+    "glb": "res://assets/items/pickupable/bigger/fridge/huto.glb",
+    "node": "felso ajto gumi",
+    "unity_name": "felso ajto gumi",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/darkmetal0_new.tres"
+   ]
+  },
+  {
+   "path": "Fridge/Mount",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": false,
+     "trigger": false,
+     "center": [
+      0,
+      0.00101095438,
+      0.0247042775
+     ],
+     "size": [
+      0.667513132,
+      1.70107067,
+      0.7881179
+     ]
+    }
+   ]
+  },
+  {
+   "path": "Fridge/PartConLeather",
+   "pos": [
+    -0.00634765625,
+    0.177506492,
+    -0.0003710916
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Fridge/FoodSpawn",
+   "pos": [
+    -0.0595676638,
+    0.191683963,
+    0.197998047
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Fridge/FoodSpawn/GameObject",
+   "pos": [
+    -0.061,
+    0.266,
+    -0.064
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Fridge/FoodSpawn/GameObject (1)",
+   "pos": [
+    -0.065,
+    -0.098,
+    -0.093
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Fridge/FoodSpawn/GameObject (2)",
+   "pos": [
+    -0.052,
+    -0.501,
+    -0.118
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Fridge/FoodSpawn/GameObject (3)",
+   "pos": [
+    -0.063,
+    -0.978,
+    -0.064
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Fridge/FoodSpawn/GameObject (4)",
+   "pos": [
+    -0.053,
+    0.735,
+    -0.024
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Fridge/FoodSpawn (1)",
+   "pos": [
+    0.198,
+    0.191683963,
+    -0.168
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Fridge/FoodSpawn (1)/GameObject",
+   "pos": [
+    -0.061,
+    0.266,
+    -0.064
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Fridge/FoodSpawn (1)/GameObject (1)",
+   "pos": [
+    -0.065,
+    -0.098,
+    -0.093
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Fridge/FoodSpawn (1)/GameObject (2)",
+   "pos": [
+    -0.052,
+    -0.501,
+    -0.118
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Fridge/FoodSpawn (1)/GameObject (3)",
+   "pos": [
+    -0.063,
+    -0.978,
+    -0.064
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Fridge/FoodSpawn (1)/GameObject (4)",
+   "pos": [
+    -0.053,
+    0.735,
+    -0.024
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Fridge/FoodSpawn (2)",
+   "pos": [
+    0.184,
+    0.191683963,
+    0.211
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Fridge/FoodSpawn (2)/GameObject",
+   "pos": [
+    -0.061,
+    0.266,
+    -0.064
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Fridge/FoodSpawn (2)/GameObject (1)",
+   "pos": [
+    -0.065,
+    -0.098,
+    -0.093
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Fridge/FoodSpawn (2)/GameObject (2)",
+   "pos": [
+    -0.052,
+    -0.501,
+    -0.118
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Fridge/FoodSpawn (2)/GameObject (3)",
+   "pos": [
+    -0.063,
+    -0.978,
+    -0.064
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Fridge/FoodSpawn (2)/GameObject (4)",
+   "pos": [
+    -0.053,
+    0.735,
+    -0.024
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Fridge/FoodSpawn (3)",
+   "pos": [
+    -0.057,
+    0.191683963,
+    -0.168
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Fridge/FoodSpawn (3)/GameObject",
+   "pos": [
+    -0.061,
+    0.266,
+    -0.064
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Fridge/FoodSpawn (3)/GameObject (1)",
+   "pos": [
+    -0.065,
+    -0.098,
+    -0.093
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Fridge/FoodSpawn (3)/GameObject (2)",
+   "pos": [
+    -0.052,
+    -0.501,
+    -0.118
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Fridge/FoodSpawn (3)/GameObject (3)",
+   "pos": [
+    -0.063,
+    -0.978,
+    -0.064
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Fridge/FoodSpawn (3)/GameObject (4)",
+   "pos": [
+    -0.053,
+    0.735,
+    -0.024
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Fridge/FoodSpawn (4)",
+   "pos": [
+    0.04,
+    0.297,
+    0.031
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Fridge/FoodSpawn (4)/GameObject",
+   "pos": [
+    -0.061,
+    0.266,
+    -0.064
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Fridge/FoodSpawn (4)/GameObject (1)",
+   "pos": [
+    -0.065,
+    -0.098,
+    -0.093
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Fridge/FoodSpawn (4)/GameObject (2)",
+   "pos": [
+    -0.052,
+    -0.501,
+    -0.118
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Fridge/FoodSpawn (4)/GameObject (3)",
+   "pos": [
+    -0.063,
+    -0.978,
+    -0.064
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Fridge/FoodSpawn (4)/GameObject (4)",
+   "pos": [
+    -0.053,
+    0.735,
+    -0.024
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Fridge/HatSpawn",
+   "pos": [
+    0.04,
+    0.466,
+    0.031
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Fridge/HatSpawn/GameObject",
+   "pos": [
+    -0.061,
+    0.266,
+    -0.064
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Fridge/HatSpawn/GameObject (1)",
+   "pos": [
+    -0.065,
+    -0.098,
+    -0.093
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Fridge/HatSpawn/GameObject (2)",
+   "pos": [
+    -0.052,
+    -0.501,
+    -0.118
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Fridge/HatSpawn/GameObject (3)",
+   "pos": [
+    -0.063,
+    -0.978,
+    -0.064
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Fridge/HatSpawn/GameObject (4)",
+   "pos": [
+    -0.053,
+    0.735,
+    -0.024
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Fridge/Cube",
+   "pos": [
+    0,
+    -0.0018,
+    0.0091
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    0.695,
+    1.7008543,
+    0.8438584
+   ],
+   "layer": "displacement",
+   "mesh": {
+    "builtin": "Cube"
+   },
+   "materials": [
+    "res://assets/shared/materials/grass_displacement_red.tres"
+   ]
+  },
+  {
+   "path": "Fridge/Beerpawn",
+   "pos": [
+    0.04,
+    0.315,
+    0.031
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Fridge/Beerpawn/GameObject",
+   "pos": [
+    -0.061,
+    0.266,
+    -0.064
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Fridge/Beerpawn/GameObject (1)",
+   "pos": [
+    -0.065,
+    -0.098,
+    -0.093
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Fridge/Beerpawn/GameObject (2)",
+   "pos": [
+    -0.052,
+    -0.501,
+    -0.118
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Fridge/Beerpawn/GameObject (3)",
+   "pos": [
+    -0.063,
+    -0.978,
+    -0.064
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Fridge/Beerpawn/GameObject (4)",
+   "pos": [
+    -0.053,
+    0.735,
+    -0.024
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  }
+ ],
+ "script_fields": [
+  {
+   "node": "Fridge/FoodSpawn/GameObject",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/food/szalonna/"
+   ]
+  },
+  {
+   "node": "Fridge/Beerpawn/GameObject",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/food/szalonna/"
+   ]
+  },
+  {
+   "node": "Fridge/FoodSpawn (2)/GameObject (2)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/food/szalonna/"
+   ]
+  },
+  {
+   "node": "Fridge",
+   "script": "pickupable.cs",
+   "field": "collideSound",
+   "assets": [
+    "res://assets/shared/sounds/collide06.ogg"
+   ]
+  },
+  {
+   "node": "Fridge/FoodSpawn (1)/GameObject (3)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/food/szalonna/"
+   ]
+  },
+  {
+   "node": "Fridge/FoodSpawn (3)/GameObject",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/food/szalonna/"
+   ]
+  },
+  {
+   "node": "Fridge/FoodSpawn (3)/GameObject (3)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/food/szalonna/"
+   ]
+  },
+  {
+   "node": "Fridge/FoodSpawn/GameObject (1)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/food/szalonna/"
+   ]
+  },
+  {
+   "node": "Fridge/Beerpawn",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/beer/"
+   ]
+  },
+  {
+   "node": "Fridge/FoodSpawn (2)/GameObject (3)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/food/szalonna/"
+   ]
+  },
+  {
+   "node": "Fridge/FoodSpawn/GameObject (3)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/food/szalonna/"
+   ]
+  },
+  {
+   "node": "Fridge/FoodSpawn/GameObject (4)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/food/szalonna/"
+   ]
+  },
+  {
+   "node": "Fridge/Beerpawn/GameObject (3)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/food/szalonna/"
+   ]
+  },
+  {
+   "node": "Fridge/FoodSpawn (4)/GameObject (3)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/food/szalonna/"
+   ]
+  },
+  {
+   "node": "Fridge/FridgeDoor/Collider",
+   "script": "usablescript.cs",
+   "field": "endPosStart",
+   "assets": [
+    "res://assets/items/pickupable/bigger/fridge/fridge_door_open.ogg"
+   ]
+  },
+  {
+   "node": "Fridge/FridgeDoor/Collider",
+   "script": "usablescript.cs",
+   "field": "endPosEnd",
+   "assets": [
+    "res://assets/items/pickupable/bigger/fridge/fridge_door_close.ogg"
+   ]
+  },
+  {
+   "node": "Fridge/FreezerDoor/Collider",
+   "script": "usablescript.cs",
+   "field": "endPosStart",
+   "assets": [
+    "res://assets/items/pickupable/bigger/fridge/fridge_door_open.ogg"
+   ]
+  },
+  {
+   "node": "Fridge/FreezerDoor/Collider",
+   "script": "usablescript.cs",
+   "field": "endPosEnd",
+   "assets": [
+    "res://assets/items/pickupable/bigger/fridge/fridge_door_close.ogg"
+   ]
+  },
+  {
+   "node": "Fridge/FoodSpawn/GameObject (2)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/food/szalonna/"
+   ]
+  },
+  {
+   "node": "Fridge/HatSpawn/GameObject (1)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/food/szalonna/"
+   ]
+  },
+  {
+   "node": "Fridge/FoodSpawn (1)/GameObject (2)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/food/szalonna/"
+   ]
+  },
+  {
+   "node": "Fridge/FoodSpawn (2)/GameObject (1)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/food/szalonna/"
+   ]
+  },
+  {
+   "node": "Fridge/FoodSpawn (1)/GameObject (4)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/food/szalonna/"
+   ]
+  },
+  {
+   "node": "Fridge/FoodSpawn (1)/GameObject (1)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/food/szalonna/"
+   ]
+  },
+  {
+   "node": "Fridge/FoodSpawn (3)/GameObject (2)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/food/szalonna/"
+   ]
+  },
+  {
+   "node": "Fridge/HatSpawn/GameObject",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/food/szalonna/"
+   ]
+  },
+  {
+   "node": "Fridge/Beerpawn/GameObject (1)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/food/szalonna/"
+   ]
+  },
+  {
+   "node": "Fridge/FoodSpawn (2)/GameObject (4)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/food/szalonna/"
+   ]
+  },
+  {
+   "node": "Fridge/FoodSpawn (1)/GameObject",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/food/szalonna/"
+   ]
+  },
+  {
+   "node": "Fridge/FoodSpawn (2)/GameObject",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/food/szalonna/"
+   ]
+  },
+  {
+   "node": "Fridge/FoodSpawn (3)/GameObject (4)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/food/szalonna/"
+   ]
+  },
+  {
+   "node": "Fridge/HatSpawn/GameObject (3)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/food/szalonna/"
+   ]
+  },
+  {
+   "node": "Fridge/FoodSpawn (4)/GameObject (4)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/food/szalonna/"
+   ]
+  },
+  {
+   "node": "Fridge/Beerpawn/GameObject (2)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/food/szalonna/"
+   ]
+  },
+  {
+   "node": "Fridge/HatSpawn/GameObject (2)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/food/szalonna/"
+   ]
+  },
+  {
+   "node": "Fridge/FoodSpawn (4)/GameObject (1)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/food/szalonna/"
+   ]
+  },
+  {
+   "node": "Fridge/FoodSpawn (3)/GameObject (1)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/food/szalonna/"
+   ]
+  },
+  {
+   "node": "Fridge/FoodSpawn (4)/GameObject",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/food/szalonna/"
+   ]
+  },
+  {
+   "node": "Fridge/Beerpawn/GameObject (4)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/food/szalonna/"
+   ]
+  },
+  {
+   "node": "Fridge/FoodSpawn (4)/GameObject (2)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/food/szalonna/"
+   ]
+  },
+  {
+   "node": "Fridge/HatSpawn/GameObject (4)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/food/szalonna/"
+   ]
+  }
+ ],
+ "other_refs": []
+}

@@ -1,0 +1,83 @@
+{
+ "unity_source": "Assets/prefabs/pickupable/fedlap.prefab",
+ "format": 2,
+ "note": "Resolved from Unity export. Nodes inside a nested prefab are listed only where they differ from it (\"override\"). Nodes inside a nested model (glb) are listed in full.",
+ "nodes": [
+  {
+   "path": "fedlap",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      2.442288,
+      0.0921722,
+      1.30131245
+     ]
+    }
+   ]
+  },
+  {
+   "path": "fedlap/fedlap",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "mesh": {
+    "glb": "res://assets/shared/meshes/mansion.glb",
+    "node": "fedlap",
+    "unity_name": "fedlap",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/surfaces/csernobilfal/csernobilfal.tres"
+   ]
+  }
+ ],
+ "script_fields": [
+  {
+   "node": "fedlap",
+   "script": "pickupable.cs",
+   "field": "collideSound",
+   "assets": [
+    "res://assets/shared/sounds/collide06.ogg"
+   ]
+  }
+ ],
+ "other_refs": []
+}

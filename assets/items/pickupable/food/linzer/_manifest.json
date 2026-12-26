@@ -1,0 +1,161 @@
+{
+ "unity_source": "Assets/prefabs/pickupable/food/Linzer.prefab",
+ "format": 2,
+ "note": "Resolved from Unity export. Nodes inside a nested prefab are listed only where they differ from it (\"override\"). Nodes inside a nested model (glb) are listed in full.",
+ "nodes": [
+  {
+   "path": "Linzer",
+   "pos": [
+    47.575676,
+    132.666458,
+    183.65567
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Linzer/LINZER",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "instance_of": "res://assets/items/pickupable/food/linzer/linzer.glb"
+  },
+  {
+   "path": "Linzer/LINZER/Linzer0",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    -8.14603354e-08,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "inside_instance": "Linzer/LINZER",
+   "mesh": {
+    "glb": "res://assets/items/pickupable/food/linzer/linzer.glb",
+    "node": "Linzer0",
+    "unity_name": "Linzer0",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/items/pickupable/food/linzer/linzertex.tres"
+   ]
+  },
+  {
+   "path": "Linzer/LINZER/Linzer1",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    -8.14603354e-08,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "inside_instance": "Linzer/LINZER",
+   "mesh": {
+    "glb": "res://assets/items/pickupable/food/linzer/linzer.glb",
+    "node": "Linzer1",
+    "unity_name": "Linzer1",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/items/pickupable/food/linzer/linzertex.tres"
+   ]
+  },
+  {
+   "path": "Linzer/Collider",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    -0.0224210881,
+    0.999748647
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      0.1,
+      0.02938539,
+      0.1
+     ]
+    }
+   ]
+  }
+ ],
+ "script_fields": [
+  {
+   "node": "Linzer",
+   "script": "pickupable.cs",
+   "field": "invImg",
+   "assets": [
+    "res://assets/items/pickupable/food/linzer/linzer.png"
+   ]
+  },
+  {
+   "node": "Linzer",
+   "script": "pickupable.cs",
+   "field": "collideSound",
+   "assets": [
+    "res://assets/shared/sounds/blood01.ogg"
+   ]
+  }
+ ],
+ "other_refs": []
+}

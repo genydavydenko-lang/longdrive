@@ -1,0 +1,273 @@
+{
+ "unity_source": "Assets/prefabs/pickupable/Lights/ujlamp.prefab",
+ "format": 2,
+ "note": "Resolved from Unity export. Nodes inside a nested prefab are listed only where they differ from it (\"override\"). Nodes inside a nested model (glb) are listed in full.",
+ "nodes": [
+  {
+   "path": "ujlamp",
+   "pos": [
+    7.09349537,
+    1.381,
+    2.846602
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Metal"
+  },
+  {
+   "path": "ujlamp/ujlamp (1)",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0.7071068,
+    0,
+    0.7071068
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "instance_of": "res://assets/items/pickupable/lights/ujlamp/ujlamp.glb"
+  },
+  {
+   "path": "ujlamp/ujlamp (1)/Body",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    -8.14603354e-08,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "inside_instance": "ujlamp/ujlamp (1)",
+   "mesh": {
+    "glb": "res://assets/items/pickupable/lights/ujlamp/ujlamp.glb",
+    "node": "Body",
+    "unity_name": "Body",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/surfaces/lesz03off/lesz03off.tres"
+   ]
+  },
+  {
+   "path": "ujlamp/ujlamp (1)/Light",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    -8.14603354e-08,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "inside_instance": "ujlamp/ujlamp (1)",
+   "mesh": {
+    "glb": "res://assets/items/pickupable/lights/ujlamp/ujlamp.glb",
+    "node": "Light",
+    "unity_name": "Light",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/surfaces/lesz03off/lesz03off.tres"
+   ]
+  },
+  {
+   "path": "ujlamp/Collider",
+   "pos": [
+    0,
+    -0.0808999538,
+    0.0168499947
+   ],
+   "rot": [
+    -0.7071068,
+    0.7071068,
+    0,
+    0
+   ],
+   "scale": [
+    50.00003,
+    50.0000229,
+    50.000042
+   ],
+   "tag": "Metal",
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      -0.00015,
+      0,
+      0.0002
+     ],
+     "size": [
+      0.0005,
+      0.003,
+      0.0023
+     ]
+    }
+   ]
+  },
+  {
+   "path": "ujlamp/Collider",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    -0.5,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "scale": [
+    50,
+    50,
+    50
+   ],
+   "tag": "Metal",
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      -0.00015,
+      0,
+      0.0002
+     ],
+     "size": [
+      0.0005,
+      0.002,
+      0.0025
+     ]
+    }
+   ]
+  },
+  {
+   "path": "ujlamp/Spot Light",
+   "pos": [
+    0,
+    0,
+    0.04299998
+   ],
+   "rot": [
+    0,
+    0,
+    0.7071068,
+    0.7071068
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Metal"
+  },
+  {
+   "path": "ujlamp/RHPos",
+   "pos": [
+    0,
+    0.073,
+    -0.0059
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Metal"
+  }
+ ],
+ "script_fields": [
+  {
+   "node": "ujlamp",
+   "script": "pickupable.cs",
+   "field": "invImg",
+   "assets": [
+    "res://assets/items/pickupable/lights/ujlamp/projector.png"
+   ]
+  },
+  {
+   "node": "ujlamp",
+   "script": "pickupable.cs",
+   "field": "collideSound",
+   "assets": [
+    "res://assets/shared/sounds/collide06.ogg"
+   ]
+  },
+  {
+   "node": "ujlamp",
+   "script": "headlightscript.cs",
+   "field": "MOFF",
+   "assets": [
+    "res://assets/shared/surfaces/lesz03off/lesz03off.tres"
+   ]
+  },
+  {
+   "node": "ujlamp",
+   "script": "headlightscript.cs",
+   "field": "states",
+   "assets": [
+    "res://assets/items/pickupable/lights/ujlamp/lesz03on.tres"
+   ]
+  },
+  {
+   "node": "ujlamp",
+   "script": "usablescript.cs",
+   "field": "turnClips",
+   "assets": [
+    "res://assets/shared/sounds/radiobutton.ogg"
+   ]
+  }
+ ],
+ "other_refs": [
+  {
+   "node": "ujlamp/Spot Light",
+   "component": "Light",
+   "field": "m_Cookie",
+   "assets": [
+    "res://assets/items/pickupable/lights/ujlamp/light_square_cookie.png"
+   ]
+  }
+ ]
+}

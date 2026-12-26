@@ -1,0 +1,412 @@
+{
+ "unity_source": "Assets/prefabs/gibs/CactiGibPrefab.prefab",
+ "format": 2,
+ "note": "Resolved from Unity export. Nodes inside a nested prefab are listed only where they differ from it (\"override\"). Nodes inside a nested model (glb) are listed in full.",
+ "nodes": [
+  {
+   "path": "CactiGibPrefab",
+   "pos": [
+    282.6345,
+    -3.811,
+    298.31
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "CactiGibPrefab/cactigib",
+   "pos": [
+    0,
+    2.379,
+    -0.013
+   ],
+   "rot": [
+    -0.7073952,
+    -0.141341075,
+    -0.157907709,
+    0.674299538
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Plant",
+   "instance_of": "res://assets/items/gibs/gibs/cactigib/",
+   "mesh": {
+    "glb": "res://assets/items/gibs/_shared/cactigib.glb",
+    "node": "Cylinder",
+    "unity_name": "Cylinder",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/cacti.tres"
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0.0342620537,
+      0.005096607,
+      -0.0045098667
+     ],
+     "size": [
+      0.09295295,
+      0.1574725,
+      0.4822806
+     ]
+    }
+   ]
+  },
+  {
+   "path": "CactiGibPrefab/cactigib (1)",
+   "pos": [
+    0,
+    1.847,
+    0.004
+   ],
+   "rot": [
+    -0.657506049,
+    0.2831128,
+    0.26016435,
+    0.6479564
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Plant",
+   "instance_of": "res://assets/items/gibs/gibs/cactigib/",
+   "mesh": {
+    "glb": "res://assets/items/gibs/_shared/cactigib.glb",
+    "node": "Cylinder",
+    "unity_name": "Cylinder",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/cacti.tres"
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0.0342620537,
+      0.005096607,
+      -0.0045098667
+     ],
+     "size": [
+      0.09295295,
+      0.1574725,
+      0.4822806
+     ]
+    }
+   ]
+  },
+  {
+   "path": "CactiGibPrefab/cactigib (2)",
+   "pos": [
+    0,
+    0.777,
+    -0.0180053711
+   ],
+   "rot": [
+    -0.6505275,
+    -0.231562257,
+    -0.218446925,
+    0.689546168
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Plant",
+   "instance_of": "res://assets/items/gibs/gibs/cactigib/",
+   "mesh": {
+    "glb": "res://assets/items/gibs/_shared/cactigib.glb",
+    "node": "Cylinder",
+    "unity_name": "Cylinder",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/cacti.tres"
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0.0342620537,
+      0.005096607,
+      -0.0045098667
+     ],
+     "size": [
+      0.09295295,
+      0.1574725,
+      0.4822806
+     ]
+    }
+   ]
+  },
+  {
+   "path": "CactiGibPrefab/cactigib (3)",
+   "pos": [
+    0,
+    0.25,
+    0
+   ],
+   "rot": [
+    -0.6143392,
+    0.350124747,
+    0.350124747,
+    0.6143392
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Plant",
+   "instance_of": "res://assets/items/gibs/gibs/cactigib/",
+   "mesh": {
+    "glb": "res://assets/items/gibs/_shared/cactigib.glb",
+    "node": "Cylinder",
+    "unity_name": "Cylinder",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/cacti.tres"
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0.0342620537,
+      0.005096607,
+      -0.0045098667
+     ],
+     "size": [
+      0.09295295,
+      0.1574725,
+      0.4822806
+     ]
+    }
+   ]
+  },
+  {
+   "path": "CactiGibPrefab/cactigib (4)",
+   "pos": [
+    0.128,
+    1.277,
+    0.237
+   ],
+   "rot": [
+    -0.5629954,
+    -0.23527728,
+    -0.293089151,
+    0.736056745
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Plant",
+   "instance_of": "res://assets/items/gibs/gibs/cactigib/",
+   "mesh": {
+    "glb": "res://assets/items/gibs/_shared/cactigib.glb",
+    "node": "Cylinder",
+    "unity_name": "Cylinder",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/cacti.tres"
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0.0342620537,
+      0.005096607,
+      -0.0045098667
+     ],
+     "size": [
+      0.09295295,
+      0.1574725,
+      0.4822806
+     ]
+    }
+   ]
+  },
+  {
+   "path": "CactiGibPrefab/cactigib (5)",
+   "pos": [
+    0.059,
+    1.181,
+    -0.315
+   ],
+   "rot": [
+    -0.700716853,
+    -0.5221974,
+    -0.3480896,
+    0.33932212
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Plant",
+   "instance_of": "res://assets/items/gibs/gibs/cactigib/",
+   "mesh": {
+    "glb": "res://assets/items/gibs/_shared/cactigib.glb",
+    "node": "Cylinder",
+    "unity_name": "Cylinder",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/cacti.tres"
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0.0342620537,
+      0.005096607,
+      -0.0045098667
+     ],
+     "size": [
+      0.09295295,
+      0.1574725,
+      0.4822806
+     ]
+    }
+   ]
+  },
+  {
+   "path": "CactiGibPrefab/cactigib (6)",
+   "pos": [
+    0.127,
+    1.8,
+    0.313
+   ],
+   "rot": [
+    -0.6537529,
+    -0.2713218,
+    -0.260078967,
+    0.6567729
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Plant",
+   "instance_of": "res://assets/items/gibs/gibs/cactigib/",
+   "mesh": {
+    "glb": "res://assets/items/gibs/_shared/cactigib.glb",
+    "node": "Cylinder",
+    "unity_name": "Cylinder",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/cacti.tres"
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0.0342620537,
+      0.005096607,
+      -0.0045098667
+     ],
+     "size": [
+      0.09295295,
+      0.1574725,
+      0.4822806
+     ]
+    }
+   ]
+  },
+  {
+   "path": "CactiGibPrefab/cactigib (7)",
+   "pos": [
+    0,
+    1.313,
+    -0.0180053711
+   ],
+   "rot": [
+    -0.564175963,
+    -0.4140975,
+    -0.3906536,
+    0.598012149
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Plant",
+   "instance_of": "res://assets/items/gibs/gibs/cactigib/",
+   "mesh": {
+    "glb": "res://assets/items/gibs/_shared/cactigib.glb",
+    "node": "Cylinder",
+    "unity_name": "Cylinder",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/cacti.tres"
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0.0342620537,
+      0.005096607,
+      -0.0045098667
+     ],
+     "size": [
+      0.09295295,
+      0.1574725,
+      0.4822806
+     ]
+    }
+   ]
+  }
+ ],
+ "script_fields": [],
+ "other_refs": []
+}

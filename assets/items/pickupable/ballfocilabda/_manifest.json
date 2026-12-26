@@ -1,0 +1,190 @@
+{
+ "unity_source": "Assets/prefabs/pickupable/ballfocilabda.prefab",
+ "format": 2,
+ "note": "Resolved from Unity export. Nodes inside a nested prefab are listed only where they differ from it (\"override\"). Nodes inside a nested model (glb) are listed in full.",
+ "nodes": [
+  {
+   "path": "ballfocilabda",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "ballfocilabda/Ball-LP.001",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    -8.14603354e-08,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "mesh": {
+    "glb": "res://assets/items/pickupable/ballfocilabda/ball01.glb",
+    "node": "Ball-LP_001",
+    "unity_name": "Ball-LP.001",
+    "match": "normalized",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/leather1_used_2.tres"
+   ]
+  },
+  {
+   "path": "ballfocilabda/Ball-LP",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    -8.14603354e-08,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "mesh": {
+    "glb": "res://assets/items/pickupable/ballfocilabda/ball01.glb",
+    "node": "Ball-LP",
+    "unity_name": "Ball-LP",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/leather1_used_3.tres"
+   ]
+  },
+  {
+   "path": "ballfocilabda/Collider",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliders": [
+    {
+     "type": "SphereCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "radius": 0.11,
+     "physics_material": "unity:Assets/Soccer Ball/Ball.physicMaterial"
+    }
+   ]
+  },
+  {
+   "path": "ballfocilabda/partconditionb",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "ballfocilabda/Sphere",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    0.22,
+    0.22,
+    0.22
+   ],
+   "layer": "displacement",
+   "mesh": {
+    "builtin": "Sphere"
+   },
+   "materials": [
+    "res://assets/shared/materials/grass_displacement_red.tres"
+   ]
+  }
+ ],
+ "script_fields": [
+  {
+   "node": "ballfocilabda",
+   "script": "pickupable.cs",
+   "field": "invImg",
+   "assets": [
+    "res://assets/items/pickupable/_shared/zsirafimg.png"
+   ]
+  },
+  {
+   "node": "ballfocilabda",
+   "script": "pickupable.cs",
+   "field": "collideSound",
+   "assets": [
+    "res://assets/items/pickupable/ballfocilabda/ballsound.ogg"
+   ]
+  }
+ ],
+ "other_refs": [
+  {
+   "node": "ballfocilabda/Collider",
+   "component": "class 135",
+   "field": "m_Material",
+   "assets": [
+    "unity:Assets/Soccer Ball/Ball.physicMaterial"
+   ]
+  }
+ ]
+}

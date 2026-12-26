@@ -1,0 +1,158 @@
+{
+ "unity_source": "Assets/prefabs/pickupable/rail.prefab",
+ "format": 2,
+ "note": "Resolved from Unity export. Nodes inside a nested prefab are listed only where they differ from it (\"override\"). Nodes inside a nested model (glb) are listed in full.",
+ "nodes": [
+  {
+   "path": "rail",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "mesh": {
+    "glb": "res://assets/items/pickupable/rail/rail.glb",
+    "node": "Cube",
+    "unity_name": "Cube",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/metal1_used.tres"
+   ]
+  },
+  {
+   "path": "rail/Collider",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Metal",
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      -0.013186723,
+      -0.1502149
+     ],
+     "size": [
+      0.0227204636,
+      0.1630955,
+      0.299730152
+     ]
+    }
+   ]
+  },
+  {
+   "path": "rail/Collider (1)",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Metal",
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0.045373477,
+      -0.1502149
+     ],
+     "size": [
+      0.07058987,
+      0.045975104,
+      0.299730152
+     ]
+    }
+   ]
+  },
+  {
+   "path": "rail/Collider (2)",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Metal",
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      -0.0830597,
+      -0.1502149
+     ],
+     "size": [
+      0.139487192,
+      0.0233495533,
+      0.299730152
+     ]
+    }
+   ]
+  }
+ ],
+ "script_fields": [
+  {
+   "node": "rail",
+   "script": "pickupable.cs",
+   "field": "collideSound",
+   "assets": [
+    "res://assets/shared/sounds/collide06.ogg"
+   ]
+  }
+ ],
+ "other_refs": []
+}

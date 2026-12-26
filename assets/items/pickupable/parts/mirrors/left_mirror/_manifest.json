@@ -1,0 +1,254 @@
+{
+ "unity_source": "Assets/prefabs/pickupable/parts/Mirrors/LeftMirror.prefab",
+ "format": 2,
+ "note": "Resolved from Unity export. Nodes inside a nested prefab are listed only where they differ from it (\"override\"). Nodes inside a nested model (glb) are listed in full.",
+ "nodes": [
+  {
+   "path": "LeftMirror",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "LeftMirror/SideMirror",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    100,
+    100,
+    100
+   ]
+  },
+  {
+   "path": "LeftMirror/SideMirror/Camera",
+   "pos": [
+    -0.00107,
+    -1.2e-05,
+    0.000762
+   ],
+   "rot": [
+    -0.7071068,
+    0,
+    0,
+    0.7071068
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "LeftMirror/SideMirror/SideMirrorScreen",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "mesh": {
+    "glb": "res://assets/shared/meshes/oldcar01.glb",
+    "node": "SideMirrorScreen",
+    "unity_name": "SideMirrorScreen",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    null
+   ]
+  },
+  {
+   "path": "LeftMirror/SideMirror/Collider",
+   "pos": [
+    -0.000843,
+    0.00031,
+    0.0007
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Metal",
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      0.002,
+      0.0005,
+      0.0015
+     ]
+    }
+   ]
+  },
+  {
+   "path": "LeftMirror/SideMirror/Plane",
+   "pos": [
+    -0.001049,
+    0.000458,
+    0.000848
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "LeftMirror/SideMirror/SideMirrorChrome",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "mesh": {
+    "glb": "res://assets/shared/meshes/oldcar01.glb",
+    "node": "SideMirror",
+    "unity_name": "SideMirror",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/fem2.tres"
+   ]
+  },
+  {
+   "path": "LeftMirror/SideMirror/SideMirrorDarkmetal",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "mesh": {
+    "glb": "res://assets/shared/meshes/oldcar01.glb",
+    "node": "SideMirror",
+    "unity_name": "SideMirror",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/fem2.tres"
+   ]
+  },
+  {
+   "path": "LeftMirror/PartConDarkMetal",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  }
+ ],
+ "script_fields": [
+  {
+   "node": "LeftMirror",
+   "script": "pickupable.cs",
+   "field": "invImg",
+   "assets": [
+    "res://assets/items/pickupable/parts/mirrors/_shared/mirror_l_v2.png"
+   ]
+  },
+  {
+   "node": "LeftMirror",
+   "script": "pickupable.cs",
+   "field": "collideSound",
+   "assets": [
+    "res://assets/shared/sounds/collide06.ogg"
+   ]
+  }
+ ],
+ "other_refs": [
+  {
+   "node": "LeftMirror/SideMirror/Camera",
+   "component": "class 20",
+   "field": "m_TargetTexture",
+   "assets": [
+    "unity:Assets/mirrors/defMirroRT.renderTexture"
+   ]
+  }
+ ]
+}

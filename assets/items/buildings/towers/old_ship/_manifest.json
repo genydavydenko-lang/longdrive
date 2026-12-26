@@ -1,0 +1,4642 @@
+{
+ "unity_source": "Assets/prefabs/buildings/towers/OldShip.prefab",
+ "format": 2,
+ "note": "Resolved from Unity export. Nodes inside a nested prefab are listed only where they differ from it (\"override\"). Nodes inside a nested model (glb) are listed in full.",
+ "nodes": [
+  {
+   "path": "OldShip",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/ObjRemoveQuad",
+   "pos": [
+    -0.1705,
+    0,
+    0.474
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    5086.52344,
+    100,
+    722.8884
+   ],
+   "active": false,
+   "instance_of": "res://assets/items/obj_remove_quad/",
+   "mesh": {
+    "glb": "res://assets/shared/meshes/luk.glb",
+    "node": "Plane",
+    "unity_name": "Plane",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "unity:Resources/unity_builtin_extra"
+   ]
+  },
+  {
+   "path": "OldShip/oldship (1)",
+   "pos": [
+    0,
+    -0.7,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    2,
+    2,
+    2
+   ],
+   "instance_of": "res://assets/items/buildings/towers/old_ship/oldship_1.glb"
+  },
+  {
+   "path": "OldShip/oldship (1)/Cube",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    -0.586459756,
+    -0.009439275,
+    0.0130343093,
+    0.8098185
+   ],
+   "scale": [
+    100.000008,
+    100,
+    100.000008
+   ],
+   "tag": "Metal",
+   "inside_instance": "OldShip/oldship (1)",
+   "mesh": {
+    "glb": "res://assets/items/buildings/towers/old_ship/oldship_1.glb",
+    "node": "Cube",
+    "unity_name": "Cube",
+    "match": "exact",
+    "submeshes": 2
+   },
+   "materials": [
+    "res://assets/shared/materials/rustyship.tres",
+    "res://assets/shared/materials/rustyship.tres"
+   ],
+   "colliders": [
+    {
+     "type": "MeshCollider",
+     "enabled": true,
+     "trigger": false,
+     "convex": false,
+     "mesh": {
+      "glb": "res://assets/items/buildings/towers/old_ship/oldship_1.glb",
+      "node": "Cube",
+      "unity_name": "Cube",
+      "match": "exact",
+      "submeshes": 2
+     }
+    }
+   ]
+  },
+  {
+   "path": "OldShip/oldship (1)/Cylinder.005",
+   "pos": [
+    -26.17865,
+    -0.971087933,
+    0.315971881
+   ],
+   "rot": [
+    -0.227631,
+    -0.69536525,
+    -0.0107062738,
+    0.6815693
+   ],
+   "scale": [
+    100,
+    100,
+    99.99999
+   ],
+   "tag": "Metal",
+   "inside_instance": "OldShip/oldship (1)",
+   "mesh": {
+    "glb": "res://assets/items/buildings/towers/old_ship/oldship_1.glb",
+    "node": "Cylinder_005",
+    "unity_name": "Cylinder.005",
+    "match": "normalized",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/fem5nemcsillog.tres"
+   ],
+   "colliders": [
+    {
+     "type": "MeshCollider",
+     "enabled": true,
+     "trigger": false,
+     "convex": false,
+     "mesh": {
+      "glb": "res://assets/items/buildings/towers/old_ship/oldship_1.glb",
+      "node": "Cylinder_005",
+      "unity_name": "Cylinder.005",
+      "match": "normalized",
+      "submeshes": 1
+     }
+    }
+   ]
+  },
+  {
+   "path": "OldShip/Spawn",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn",
+   "pos": [
+    0,
+    0.01,
+    5.22
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (1)",
+   "pos": [
+    -1.87,
+    0.38,
+    2.01
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (2)",
+   "pos": [
+    -3.32,
+    0.22,
+    0.3
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (3)",
+   "pos": [
+    -4.86,
+    0.06,
+    -1.47
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (4)",
+   "pos": [
+    -1.987,
+    0.125,
+    -0.759
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (5)",
+   "pos": [
+    0.146,
+    0.227,
+    0.358
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (6)",
+   "pos": [
+    0.939,
+    -0.017,
+    -2.301
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (7)",
+   "pos": [
+    -1.316,
+    -0.097,
+    -3.177
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (8)",
+   "pos": [
+    -4.019,
+    -0.202,
+    -4.32
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (9)",
+   "pos": [
+    -1.155,
+    1.795,
+    -8.184999
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (10)",
+   "pos": [
+    0.512,
+    1.796,
+    -8.179
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (11)",
+   "pos": [
+    -8.93,
+    0.01,
+    5.22
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (12)",
+   "pos": [
+    -10.8,
+    0.38,
+    2.01
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (13)",
+   "pos": [
+    -12.25,
+    0.22,
+    0.3
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (14)",
+   "pos": [
+    -13.7900009,
+    0.06,
+    -1.47
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (15)",
+   "pos": [
+    -10.917,
+    0.125,
+    -0.759
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (16)",
+   "pos": [
+    -8.784,
+    0.227,
+    0.358
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (17)",
+   "pos": [
+    -7.991,
+    -0.017,
+    -2.301
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (18)",
+   "pos": [
+    -10.246,
+    -0.097,
+    -3.177
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (19)",
+   "pos": [
+    -12.949,
+    -0.202,
+    -4.32
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (20)",
+   "pos": [
+    -10.085,
+    -0.324,
+    -5.654
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (21)",
+   "pos": [
+    -8.418,
+    -0.323,
+    -5.648
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (22)",
+   "pos": [
+    -20.8450012,
+    0.01,
+    5.22
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (23)",
+   "pos": [
+    -22.715,
+    0.38,
+    2.01
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (24)",
+   "pos": [
+    -24.165,
+    0.22,
+    0.3
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (25)",
+   "pos": [
+    -25.7050018,
+    0.06,
+    -1.47
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (26)",
+   "pos": [
+    -22.832,
+    0.125,
+    -0.759
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (27)",
+   "pos": [
+    -20.6990013,
+    0.227,
+    0.358
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (28)",
+   "pos": [
+    -19.906,
+    -0.017,
+    -2.301
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (29)",
+   "pos": [
+    -22.161,
+    -0.097,
+    -3.177
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (30)",
+   "pos": [
+    -24.864,
+    -0.202,
+    -4.32
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (31)",
+   "pos": [
+    -22,
+    -0.324,
+    -5.654
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (32)",
+   "pos": [
+    -20.333,
+    -0.323,
+    -5.648
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (33)",
+   "pos": [
+    -29.84,
+    0.01,
+    5.22
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (34)",
+   "pos": [
+    -31.71,
+    0.38,
+    2.01
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (35)",
+   "pos": [
+    -33.16,
+    0.22,
+    0.3
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (36)",
+   "pos": [
+    -34.7,
+    0.06,
+    -1.47
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (37)",
+   "pos": [
+    -31.827,
+    0.125,
+    -0.759
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (38)",
+   "pos": [
+    -29.694,
+    0.227,
+    0.358
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (39)",
+   "pos": [
+    -28.901,
+    -0.017,
+    -2.301
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (40)",
+   "pos": [
+    -31.1559982,
+    -0.097,
+    -3.177
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (41)",
+   "pos": [
+    -30.9949989,
+    -0.324,
+    -5.654
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (42)",
+   "pos": [
+    -33.859,
+    -0.202,
+    -4.32
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (43)",
+   "pos": [
+    -29.328,
+    -0.323,
+    -5.648
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (44)",
+   "pos": [
+    -41.2600021,
+    0.22,
+    0.3
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (45)",
+   "pos": [
+    -42.8000031,
+    0.06,
+    -1.47
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (46)",
+   "pos": [
+    -37.9400024,
+    0.01,
+    5.22
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (47)",
+   "pos": [
+    -39.81,
+    0.38,
+    2.01
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (48)",
+   "pos": [
+    -39.927002,
+    0.125,
+    -0.759
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (49)",
+   "pos": [
+    -37.7940025,
+    0.227,
+    0.358
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (50)",
+   "pos": [
+    -37.001,
+    -0.017,
+    -2.301
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (51)",
+   "pos": [
+    -39.256,
+    -0.097,
+    -3.177
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (52)",
+   "pos": [
+    -39.095,
+    -0.324,
+    -5.654
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (53)",
+   "pos": [
+    -41.9590034,
+    -0.202,
+    -4.32
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (54)",
+   "pos": [
+    -37.428,
+    -0.323,
+    -5.648
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (55)",
+   "pos": [
+    9.190002,
+    0.01,
+    5.22
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (56)",
+   "pos": [
+    7.32000351,
+    0.38,
+    2.01
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (57)",
+   "pos": [
+    4.33,
+    0.06,
+    -1.47
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (58)",
+   "pos": [
+    5.87000275,
+    0.22,
+    0.3
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (59)",
+   "pos": [
+    7.203003,
+    0.6469524,
+    -1.1946553
+   ],
+   "rot": [
+    0.7240022,
+    0,
+    0,
+    0.6897977
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (60)",
+   "pos": [
+    9.336002,
+    0.5923221,
+    -0.07433903
+   ],
+   "rot": [
+    0.7240022,
+    0,
+    0,
+    0.6897977
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (61)",
+   "pos": [
+    8.035004,
+    0.884368837,
+    -6.10446548
+   ],
+   "rot": [
+    0.7240022,
+    0,
+    0,
+    0.6897977
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (62)",
+   "pos": [
+    10.1290054,
+    0.7211896,
+    -2.74139953
+   ],
+   "rot": [
+    0.7240022,
+    0,
+    0,
+    0.6897977
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (63)",
+   "pos": [
+    7.87400436,
+    0.7640259,
+    -3.62000084
+   ],
+   "rot": [
+    0.7240022,
+    0,
+    0,
+    0.6897977
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (64)",
+   "pos": [
+    5.17100143,
+    0.819308162,
+    -4.7664814
+   ],
+   "rot": [
+    0.7240022,
+    0,
+    0,
+    0.6897977
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (65)",
+   "pos": [
+    9.70200348,
+    0.884523,
+    -6.098385
+   ],
+   "rot": [
+    0.7240022,
+    0,
+    0,
+    0.6897977
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (66)",
+   "pos": [
+    14.6200008,
+    0.5934717,
+    -0.132748663
+   ],
+   "rot": [
+    0.7240022,
+    0,
+    0,
+    0.6897977
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (67)",
+   "pos": [
+    17.94,
+    -0.3,
+    4.71
+   ],
+   "rot": [
+    0.7240022,
+    0,
+    0,
+    0.6897977
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (68)",
+   "pos": [
+    16.0700016,
+    0.513650954,
+    1.58286452
+   ],
+   "rot": [
+    0.7240022,
+    0,
+    0,
+    0.6897977
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (69)",
+   "pos": [
+    13.079998,
+    0.6816525,
+    -1.90777647
+   ],
+   "rot": [
+    0.7240022,
+    0,
+    0,
+    0.6897977
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (70)",
+   "pos": [
+    15.953001,
+    0.6469524,
+    -1.1946553
+   ],
+   "rot": [
+    0.7240022,
+    0,
+    0,
+    0.6897977
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (71)",
+   "pos": [
+    18.086,
+    0.5923221,
+    -0.07433903
+   ],
+   "rot": [
+    0.7240022,
+    0,
+    0,
+    0.6897977
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (72)",
+   "pos": [
+    16.7850018,
+    0.884368837,
+    -6.10446548
+   ],
+   "rot": [
+    0.7240022,
+    0,
+    0,
+    0.6897977
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (73)",
+   "pos": [
+    18.8790035,
+    0.7211896,
+    -2.74139953
+   ],
+   "rot": [
+    0.7240022,
+    0,
+    0,
+    0.6897977
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (74)",
+   "pos": [
+    16.6240025,
+    0.7640259,
+    -3.62000084
+   ],
+   "rot": [
+    0.7240022,
+    0,
+    0,
+    0.6897977
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (75)",
+   "pos": [
+    13.921,
+    0.819308162,
+    -4.7664814
+   ],
+   "rot": [
+    0.7240022,
+    0,
+    0,
+    0.6897977
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (76)",
+   "pos": [
+    18.4520016,
+    0.884523,
+    -6.098385
+   ],
+   "rot": [
+    0.7240022,
+    0,
+    0,
+    0.6897977
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (77)",
+   "pos": [
+    22.698,
+    0.5934717,
+    -0.132748663
+   ],
+   "rot": [
+    0.7240022,
+    0,
+    0,
+    0.6897977
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (78)",
+   "pos": [
+    24.031,
+    0.6469524,
+    -1.1946553
+   ],
+   "rot": [
+    0.7240022,
+    0,
+    0,
+    0.6897977
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (79)",
+   "pos": [
+    26.018,
+    -0.3,
+    4.71
+   ],
+   "rot": [
+    0.7240022,
+    0,
+    0,
+    0.6897977
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (80)",
+   "pos": [
+    24.148,
+    0.513650954,
+    1.58286452
+   ],
+   "rot": [
+    0.7240022,
+    0,
+    0,
+    0.6897977
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (81)",
+   "pos": [
+    21.1579971,
+    0.06,
+    -1.47
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (82)",
+   "pos": [
+    26.164,
+    0.227,
+    0.358
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (84)",
+   "pos": [
+    26.9570026,
+    -0.017,
+    -2.301
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (85)",
+   "pos": [
+    24.7020016,
+    0.374,
+    -2.88
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (86)",
+   "pos": [
+    21.9989986,
+    -0.202,
+    -4.32
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (89)",
+   "pos": [
+    34.2190056,
+    0.89,
+    -1.74
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (90)",
+   "pos": [
+    31.9640045,
+    1.22,
+    -3.42
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (91)",
+   "pos": [
+    29.9600029,
+    0.22,
+    0.3
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (92)",
+   "pos": [
+    31.2930031,
+    0.125,
+    -0.759
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (93)",
+   "pos": [
+    33.2800026,
+    0.01,
+    5.22
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (94)",
+   "pos": [
+    31.4100037,
+    2.50299978,
+    1.815
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (95)",
+   "pos": [
+    28.42,
+    2.18299985,
+    -1.665
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (96)",
+   "pos": [
+    33.4260025,
+    2.35,
+    0.163000017
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (97)",
+   "pos": [
+    29.2610016,
+    1.92099988,
+    -4.51500034
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (98)",
+   "pos": [
+    33.7920036,
+    1.8,
+    -5.843
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (99)",
+   "pos": [
+    44.502,
+    1.79899991,
+    -5.849
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (100)",
+   "pos": [
+    46.596,
+    2.106,
+    -2.496
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (101)",
+   "pos": [
+    44.341,
+    2.026,
+    -3.372
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (102)",
+   "pos": [
+    41.6379967,
+    1.92099988,
+    -4.51500034
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (103)",
+   "pos": [
+    42.336998,
+    2.343,
+    0.105000019
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (104)",
+   "pos": [
+    43.67,
+    2.248,
+    -0.954
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (105)",
+   "pos": [
+    45.6569977,
+    2.133,
+    5.02499962
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (106)",
+   "pos": [
+    43.787,
+    2.50299978,
+    1.815
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (107)",
+   "pos": [
+    40.7969971,
+    2.18299985,
+    -1.665
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (108)",
+   "pos": [
+    45.8029976,
+    2.35,
+    0.163000017
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (110)",
+   "pos": [
+    52.5514946,
+    1.68762708,
+    -5.83010674
+   ],
+   "rot": [
+    0.607846439,
+    0.116454311,
+    0.08886125,
+    0.7804261
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (111)",
+   "pos": [
+    54.5654068,
+    3.09995914,
+    -2.7202487
+   ],
+   "rot": [
+    0.607846439,
+    0.116454311,
+    0.08886125,
+    0.7804261
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (112)",
+   "pos": [
+    52.40457,
+    2.25248623,
+    -3.40681
+   ],
+   "rot": [
+    0.607846439,
+    0.116454311,
+    0.08886125,
+    0.7804261
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (113)",
+   "pos": [
+    49.81433,
+    1.21319878,
+    -4.320194
+   ],
+   "rot": [
+    0.607846439,
+    0.116454311,
+    0.08886125,
+    0.7804261
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (115)",
+   "pos": [
+    51.8888626,
+    3.37611961,
+    1.68346715
+   ],
+   "rot": [
+    0.607846439,
+    0.116454311,
+    0.08886125,
+    0.7804261
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (116)",
+   "pos": [
+    49.0174332,
+    1.68010116,
+    -1.48375285
+   ],
+   "rot": [
+    0.607846439,
+    0.116454311,
+    0.08886125,
+    0.7804261
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (117)",
+   "pos": [
+    53.81403,
+    3.53280854,
+    -0.0732212663
+   ],
+   "rot": [
+    0.607846439,
+    0.116454311,
+    0.08886125,
+    0.7804261
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (118)",
+   "pos": [
+    50.4971046,
+    2.54550958,
+    0.12614125
+   ],
+   "rot": [
+    0.607846439,
+    0.116454311,
+    0.08886125,
+    0.7804261
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (119)",
+   "pos": [
+    51.76924,
+    2.66026378,
+    -1.003411
+   ],
+   "rot": [
+    0.607846439,
+    0.116454311,
+    0.08886125,
+    0.7804261
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (120)",
+   "pos": [
+    54.1468353,
+    2.15674353,
+    -5.947253
+   ],
+   "rot": [
+    0.607846439,
+    0.116454311,
+    0.08886125,
+    0.7804261
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (83)",
+   "pos": [
+    -1.49099731,
+    3.362,
+    -1.40999985
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (87)",
+   "pos": [
+    -13.7409973,
+    3.572,
+    -6.32999945
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (88)",
+   "pos": [
+    -23.6519966,
+    3.25499988,
+    -9.807
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (109)",
+   "pos": [
+    -35.35,
+    3.15,
+    -10.95
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (114)",
+   "pos": [
+    15.1330051,
+    4.116026,
+    -10.250001
+   ],
+   "rot": [
+    0.7240022,
+    0,
+    0,
+    0.6897977
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (121)",
+   "pos": [
+    27.7700043,
+    5.273,
+    -11.1449995
+   ],
+   "rot": [
+    0.674060941,
+    0,
+    0,
+    0.7386758
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Spawn/barrelspawn (122)",
+   "pos": [
+    50.278244,
+    6.01226425,
+    -7.63341045
+   ],
+   "rot": [
+    0.607846439,
+    0.116454311,
+    0.08886125,
+    0.7804261
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "OldShip/Impostor",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "mesh": {
+    "unity": "Assets/Impostors/OldShip_Impostor.asset",
+    "unity_name": "OldShip_Impostor"
+   },
+   "materials": [
+    "unity:Assets/Impostors/OldShip_Impostor.asset"
+   ]
+  },
+  {
+   "path": "OldShip/Interior (2)",
+   "pos": [
+    -1.91399956,
+    -0.7,
+    1.24
+   ],
+   "rot": [
+    0,
+    0.988744736,
+    0.149612561,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "layer": "interior",
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": true,
+     "center": [
+      -5.74225235,
+      8.247858,
+      4.994638
+     ],
+     "size": [
+      114.12249,
+      22.7662563,
+      24.2925587
+     ]
+    }
+   ]
+  },
+  {
+   "path": "OldShip/Interior (3)",
+   "pos": [
+    -1.91399956,
+    19.4,
+    7.5
+   ],
+   "rot": [
+    0,
+    0.988744736,
+    0.149612561,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "layer": "interior",
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": true,
+     "center": [
+      35.19989,
+      5.883336,
+      4.68681955
+     ],
+     "size": [
+      7.466444,
+      18.0372238,
+      16.9654942
+     ]
+    }
+   ]
+  },
+  {
+   "path": "OldShip/1Underground",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "instance_of": "res://assets/items/buildings/buildings_road_desert/1_underground/"
+  }
+ ],
+ "script_fields": [
+  {
+   "node": "OldShip/Spawn/barrelspawn (32)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (32)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (65)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (65)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (17)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (17)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (34)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (34)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (14)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (14)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (5)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (5)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (55)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (55)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (92)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (92)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (70)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (70)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (28)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (28)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (117)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (117)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (110)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (110)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (74)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (74)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (94)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (94)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (89)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (89)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (7)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (7)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (79)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (79)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (23)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (23)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (56)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (56)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (86)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (86)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (46)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (46)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (107)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (107)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (95)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (95)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (118)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (118)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (52)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (52)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (30)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (30)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (109)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (109)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (44)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (44)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (114)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (114)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (62)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (62)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (97)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (97)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (13)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (13)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (48)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (48)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (104)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (104)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (111)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (111)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (47)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (47)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (80)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (80)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (106)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (106)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (35)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (35)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (29)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (29)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (71)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (71)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (75)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (75)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (38)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (38)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (100)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (100)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (85)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (85)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (116)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (116)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (91)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (91)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (26)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (26)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (72)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (72)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (93)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (93)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (60)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (60)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (54)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (54)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (51)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (51)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (121)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (121)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (120)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (120)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (101)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (101)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (68)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (68)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (19)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (19)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (21)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (21)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (10)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (10)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (63)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (63)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (108)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (108)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (53)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (53)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (18)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (18)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (20)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (20)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (50)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (50)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (113)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (113)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (119)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (119)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (40)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (40)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (112)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (112)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (66)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (66)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (41)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (41)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (31)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (31)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (12)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (12)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (42)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (42)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (78)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (78)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (25)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (25)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (3)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (3)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (22)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (22)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (8)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (8)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (2)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (2)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (103)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (103)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (49)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (49)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (15)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (15)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (88)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (88)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (122)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (122)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (4)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (4)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (45)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (45)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (67)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (67)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (87)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (87)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (83)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (83)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (36)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (36)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (81)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (81)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (58)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (58)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (105)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (105)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (90)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (90)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (24)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (24)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (115)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (115)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (9)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (9)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (11)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (11)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (16)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (16)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (77)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (77)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (43)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (43)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (27)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (27)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (39)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (39)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (61)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (61)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (102)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (102)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (69)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (69)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (76)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (76)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (33)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (33)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (1)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (1)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (37)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (37)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (64)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (64)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (99)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (99)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (98)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (98)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (57)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (57)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (73)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (73)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (59)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (59)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (6)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (6)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (96)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (96)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (82)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (82)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (84)",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  },
+  {
+   "node": "OldShip/Spawn/barrelspawn (84)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/barrel/"
+   ]
+  }
+ ],
+ "other_refs": [
+  {
+   "node": "OldShip",
+   "component": "AmplifyImpostor.cs",
+   "field": "m_data",
+   "assets": [
+    "unity:Assets/Impostors/OldShip_Impostor.asset"
+   ]
+  },
+  {
+   "node": "?",
+   "component": "MeshCollider",
+   "field": "m_Mesh",
+   "assets": [
+    "res://assets/items/buildings/towers/old_ship/oldship_1.glb"
+   ]
+  },
+  {
+   "node": "?",
+   "component": "MeshCollider",
+   "field": "m_Mesh",
+   "assets": [
+    "res://assets/items/buildings/towers/old_ship/oldship_1.glb"
+   ]
+  }
+ ]
+}

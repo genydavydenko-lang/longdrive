@@ -1,0 +1,337 @@
+{
+ "unity_source": "Assets/prefabs/pickupable/Lights/GinLamp.prefab",
+ "format": 2,
+ "note": "Resolved from Unity export. Nodes inside a nested prefab are listed only where they differ from it (\"override\"). Nodes inside a nested model (glb) are listed in full.",
+ "nodes": [
+  {
+   "path": "GinLamp",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "GinLamp/CenterOfMass",
+   "pos": [
+    0,
+    -0.0527,
+    -0.0362
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "GinLamp/jinn",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "mesh": {
+    "glb": "res://assets/items/pickupable/lights/gin_lamp/jinn.glb",
+    "node": "Plane",
+    "unity_name": "Plane",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/items/pickupable/lights/gin_lamp/ginlamp.tres"
+   ]
+  },
+  {
+   "path": "GinLamp/Collider",
+   "pos": [
+    0,
+    -0.092,
+    -0.0329
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Metal",
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      0.111946359,
+      0.0379468054,
+      0.123084009
+     ]
+    }
+   ]
+  },
+  {
+   "path": "GinLamp/Collider (1)",
+   "pos": [
+    0,
+    0.0578,
+    -0.1587
+   ],
+   "rot": [
+    0.244104385,
+    0,
+    0,
+    0.969749
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Metal",
+   "colliders": [
+    {
+     "type": "CapsuleCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "radius": 0.015,
+     "height": 0.138914272,
+     "direction": 2
+    }
+   ]
+  },
+  {
+   "path": "GinLamp/Collider (2)",
+   "pos": [
+    0,
+    0.048,
+    -0.1851
+   ],
+   "rot": [
+    0.224724159,
+    0,
+    0,
+    0.974422455
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Metal",
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      -0.0151828453,
+      -1.376623e-10
+     ],
+     "size": [
+      0.0243242085,
+      0.0483018458,
+      0.112713739
+     ]
+    }
+   ]
+  },
+  {
+   "path": "GinLamp/Collider (3)",
+   "pos": [
+    -0.0001,
+    0.0019,
+    -0.0241
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Metal",
+   "colliders": [
+    {
+     "type": "CapsuleCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "radius": 0.06,
+     "height": 0.23,
+     "direction": 2
+    }
+   ]
+  },
+  {
+   "path": "GinLamp/Collider (4)",
+   "pos": [
+    -0.0001,
+    0.0085,
+    0.046
+   ],
+   "rot": [
+    -0.16871576,
+    0,
+    0,
+    0.9856648
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Metal",
+   "colliders": [
+    {
+     "type": "CapsuleCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      4.021648e-08,
+      0.07528166
+     ],
+     "radius": 0.02,
+     "height": 0.249436721,
+     "direction": 2
+    }
+   ]
+  },
+  {
+   "path": "GinLamp/RHPos",
+   "pos": [
+    0.008,
+    0.041,
+    -0.2178
+   ],
+   "rot": [
+    0.121151388,
+    0.109762177,
+    -0.679683,
+    0.71505636
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "GinLamp/GameObject",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "GinLamp/GameObject/Point Light",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  }
+ ],
+ "script_fields": [
+  {
+   "node": "GinLamp",
+   "script": "pickupable.cs",
+   "field": "invImg",
+   "assets": [
+    "res://assets/items/pickupable/lights/gin_lamp/ginlamp.png"
+   ]
+  },
+  {
+   "node": "GinLamp",
+   "script": "pickupable.cs",
+   "field": "collideSound",
+   "assets": [
+    "res://assets/shared/sounds/collide06.ogg"
+   ]
+  },
+  {
+   "node": "GinLamp/GameObject",
+   "script": "ginlampscript.cs",
+   "field": "M",
+   "assets": [
+    "res://assets/items/pickupable/lights/gin_lamp/ginlamp.tres"
+   ]
+  }
+ ],
+ "other_refs": []
+}

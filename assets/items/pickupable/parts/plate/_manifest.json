@@ -1,0 +1,227 @@
+{
+ "unity_source": "Assets/prefabs/pickupable/parts/plate.prefab",
+ "format": 2,
+ "note": "Resolved from Unity export. Nodes inside a nested prefab are listed only where they differ from it (\"override\"). Nodes inside a nested model (glb) are listed in full.",
+ "nodes": [
+  {
+   "path": "plate",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "plate/Text (TMP)",
+   "pos": [
+    0,
+    0,
+    0.003125
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "mesh": {
+    "builtin": "TextMeshPro Mesh"
+   },
+   "materials": [
+    "res://assets/shared/materials/rendszam.tres"
+   ],
+   "cast_shadows": "Off"
+  },
+  {
+   "path": "plate/Text (TMP)/TMP SubMesh [rendszam + LiberationSans SDF Atlas]",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "materials": [
+    null
+   ]
+  },
+  {
+   "path": "plate/Collider",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Metal",
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      -0.00266358256,
+      0
+     ],
+     "size": [
+      0.481167436,
+      0.123061776,
+      0.0184642449
+     ]
+    }
+   ]
+  },
+  {
+   "path": "plate/ID table",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "instance_of": "res://assets/shared/meshes/id_table.glb"
+  },
+  {
+   "path": "plate/ID table/ID",
+   "pos": [
+    0,
+    0,
+    0.00206300779
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "inside_instance": "plate/ID table",
+   "mesh": {
+    "glb": "res://assets/shared/meshes/id_table.glb",
+    "node": "ID",
+    "unity_name": "ID",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/plate.tres"
+   ]
+  },
+  {
+   "path": "plate/ID table/ID frame",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "inside_instance": "plate/ID table",
+   "mesh": {
+    "glb": "res://assets/shared/meshes/id_table.glb",
+    "node": "ID frame",
+    "unity_name": "ID frame",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/feketefem.tres"
+   ]
+  }
+ ],
+ "script_fields": [
+  {
+   "node": "plate",
+   "script": "pickupable.cs",
+   "field": "invImg",
+   "assets": [
+    "res://assets/items/pickupable/parts/plate/livenve.png"
+   ]
+  },
+  {
+   "node": "plate",
+   "script": "pickupable.cs",
+   "field": "collideSound",
+   "assets": [
+    "res://assets/shared/sounds/collide06.ogg"
+   ]
+  }
+ ],
+ "other_refs": [
+  {
+   "node": "plate/Text (TMP)",
+   "component": "MonoBehaviour",
+   "field": "m_fontAsset",
+   "assets": [
+    "unity:Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+   ]
+  },
+  {
+   "node": "plate/Text (TMP)",
+   "component": "MonoBehaviour",
+   "field": "m_sharedMaterial",
+   "assets": [
+    "res://assets/shared/materials/rendszam.tres"
+   ]
+  }
+ ]
+}

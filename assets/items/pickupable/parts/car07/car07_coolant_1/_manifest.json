@@ -1,0 +1,401 @@
+{
+ "unity_source": "Assets/prefabs/pickupable/parts/Car07/Car07Coolant 1.prefab",
+ "format": 2,
+ "note": "Resolved from Unity export. Nodes inside a nested prefab are listed only where they differ from it (\"override\"). Nodes inside a nested model (glb) are listed in full.",
+ "nodes": [
+  {
+   "path": "Car07Coolant 1",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Car07Coolant 1/Collider",
+   "pos": [
+    0.027,
+    -0.05,
+    -0.026
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Metal",
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0.07090747,
+      0.09867266,
+      0.0287928879
+     ],
+     "size": [
+      0.5256256,
+      0.385716915,
+      0.06703004
+     ]
+    }
+   ]
+  },
+  {
+   "path": "Car07Coolant 1/radiatorandcap",
+   "pos": [
+    0.09714997,
+    0.0469216034,
+    0.00244688988
+   ],
+   "rot": [
+    0.009328937,
+    0.9999565,
+    -7.050377e-10,
+    3.1392355e-07
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "mesh": {
+    "glb": "res://assets/shared/meshes/car07.glb",
+    "node": "radiatorandcap",
+    "unity_name": "radiatorandcap",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/fem2.tres"
+   ]
+  },
+  {
+   "path": "Car07Coolant 1/coolant hole",
+   "pos": [
+    0.09714997,
+    0.0469216034,
+    0.00244688988
+   ],
+   "rot": [
+    0.009328937,
+    0.9999565,
+    -7.050377e-10,
+    3.1392355e-07
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "mesh": {
+    "glb": "res://assets/shared/meshes/car07.glb",
+    "node": "coolant hole",
+    "unity_name": "coolant hole",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/black.tres"
+   ],
+   "cast_shadows": "Off"
+  },
+  {
+   "path": "Car07Coolant 1/Cap1",
+   "pos": [
+    0.1252,
+    0.2679,
+    -0.0617
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Car07Coolant 1/Cap1/TankCap",
+   "pos": [
+    -0.0265,
+    0.0078,
+    0.0572545528
+   ],
+   "rot": [
+    -0.7071068,
+    0,
+    0,
+    0.7071068
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "layer": "tankcap",
+   "instance_of": "res://assets/items/tank_cap/",
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      2.137279e-16,
+      -0.04746022
+     ],
+     "size": [
+      0.10219568,
+      0.07992492,
+      0.05507958
+     ]
+    }
+   ]
+  },
+  {
+   "path": "Car07Coolant 1/Cap1/cap",
+   "pos": [
+    -0.0261999965,
+    -0.0151999891,
+    0.0638
+   ],
+   "rot": [
+    -0.707107067,
+    0,
+    0,
+    0.707106531
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "instance_of": "res://assets/items/pickupable/parts/_shared/cap.glb",
+   "mesh": {
+    "glb": "res://assets/items/pickupable/parts/_shared/cap.glb",
+    "node": "CapModel",
+    "unity_name": "CapModel",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/gold.tres"
+   ]
+  },
+  {
+   "path": "Car07Coolant 1/Cap1/CapClosed",
+   "pos": [
+    -0.0261999965,
+    -0.0151999891,
+    0.0638
+   ],
+   "rot": [
+    -0.707107067,
+    0,
+    0,
+    0.707106531
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Car07Coolant 1/Cap1/CapOpen",
+   "pos": [
+    0.0366999954,
+    -0.0151999891,
+    0.0793
+   ],
+   "rot": [
+    -0.5377539,
+    -0.4591527,
+    -0.459152281,
+    0.5377535
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Car07Coolant 1/Cap2",
+   "pos": [
+    -0.075,
+    -0.175,
+    -0.046
+   ],
+   "rot": [
+    0,
+    0,
+    1,
+    -1.872535e-07
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Car07Coolant 1/Cap2/TankCap (1)",
+   "pos": [
+    -0.1716,
+    0.002,
+    0.0572545528
+   ],
+   "rot": [
+    0,
+    -0.7071068,
+    -0.7071068,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "layer": "tankcap",
+   "instance_of": "res://assets/items/tank_cap/",
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      0.15,
+      0.15,
+      0.15
+     ]
+    }
+   ]
+  },
+  {
+   "path": "Car07Coolant 1/Cap2/cap",
+   "pos": [
+    -0.1774,
+    -0.0176000074,
+    0.0491
+   ],
+   "rot": [
+    -0.7071069,
+    0,
+    0,
+    0.707106769
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "instance_of": "res://assets/items/pickupable/parts/_shared/cap.glb",
+   "mesh": {
+    "glb": "res://assets/items/pickupable/parts/_shared/cap.glb",
+    "node": "CapModel",
+    "unity_name": "CapModel",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/gold.tres"
+   ]
+  },
+  {
+   "path": "Car07Coolant 1/Cap2/CapClosed",
+   "pos": [
+    -0.1774,
+    -0.0176000074,
+    0.0491
+   ],
+   "rot": [
+    -0.7071069,
+    0,
+    0,
+    0.707106769
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Car07Coolant 1/Cap2/CapOpen",
+   "pos": [
+    -0.1118,
+    -0.0176000036,
+    0.0422
+   ],
+   "rot": [
+    -0.5957274,
+    0.38093245,
+    0.3809319,
+    0.5957267
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  }
+ ],
+ "script_fields": [
+  {
+   "node": "Car07Coolant 1",
+   "script": "pickupable.cs",
+   "field": "collideSound",
+   "assets": [
+    "res://assets/shared/sounds/collide06.ogg"
+   ]
+  },
+  {
+   "node": "?",
+   "script": "usablescript.cs",
+   "field": "turnButtons",
+   "assets": [
+    "res://assets/shared/sounds/close_can.ogg",
+    "res://assets/shared/sounds/open_can.ogg"
+   ]
+  },
+  {
+   "node": "?",
+   "script": "usablescript.cs",
+   "field": "turnButtons",
+   "assets": [
+    "res://assets/shared/sounds/close_can.ogg",
+    "res://assets/shared/sounds/open_can.ogg"
+   ]
+  }
+ ],
+ "other_refs": []
+}

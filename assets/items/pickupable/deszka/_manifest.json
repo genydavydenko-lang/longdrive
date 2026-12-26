@@ -1,0 +1,129 @@
+{
+ "unity_source": "Assets/prefabs/pickupable/deszka.prefab",
+ "format": 2,
+ "note": "Resolved from Unity export. Nodes inside a nested prefab are listed only where they differ from it (\"override\"). Nodes inside a nested model (glb) are listed in full.",
+ "nodes": [
+  {
+   "path": "deszka",
+   "pos": [
+    1.389,
+    1.134,
+    -9.626
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    0.946131051,
+    1,
+    1.23220587
+   ]
+  },
+  {
+   "path": "deszka/Cube",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1.6875,
+    0.03718601,
+    2.125
+   ],
+   "mesh": {
+    "glb": "res://assets/shared/meshes/defcube.glb",
+    "node": "DefCube",
+    "unity_name": "DefCube",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/fa2.tres"
+   ]
+  },
+  {
+   "path": "deszka/Collider",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Wood",
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      1.6875,
+      0.03718601,
+      2.125
+     ]
+    }
+   ]
+  },
+  {
+   "path": "deszka/Cube (1)",
+   "pos": [
+    0,
+    0,
+    0.0132
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1.65608454,
+    0.0282420274,
+    2.10409832
+   ],
+   "layer": "displacement",
+   "mesh": {
+    "builtin": "Cube"
+   },
+   "materials": [
+    "res://assets/shared/materials/grass_displacement_red.tres"
+   ]
+  }
+ ],
+ "script_fields": [
+  {
+   "node": "deszka",
+   "script": "pickupable.cs",
+   "field": "collideSound",
+   "assets": [
+    "res://assets/shared/sounds/blood01.ogg"
+   ]
+  }
+ ],
+ "other_refs": []
+}

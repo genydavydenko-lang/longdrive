@@ -1,0 +1,143 @@
+{
+ "unity_source": "Assets/prefabs/pickupable/buntetoSapka.prefab",
+ "format": 2,
+ "note": "Resolved from Unity export. Nodes inside a nested prefab are listed only where they differ from it (\"override\"). Nodes inside a nested model (glb) are listed in full.",
+ "nodes": [
+  {
+   "path": "buntetoSapka",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "buntetoSapka/Collider (1)",
+   "pos": [
+    0,
+    0.089,
+    -0.0658
+   ],
+   "rot": [
+    -0.0119420271,
+    0,
+    0,
+    0.9999287
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      -0.00192286435,
+      1.30903708e-12
+     ],
+     "size": [
+      0.181072742,
+      0.115648456,
+      0.278232574
+     ]
+    }
+   ]
+  },
+  {
+   "path": "buntetoSapka/buntetosapka",
+   "pos": [
+    0,
+    0.087,
+    -0.107
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "instance_of": "res://assets/items/pickupable/bunteto_sapka/buntetosapka.glb",
+   "mesh": {
+    "glb": "res://assets/items/pickupable/bunteto_sapka/buntetosapka.glb",
+    "node": "Circle",
+    "unity_name": "Circle",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/items/pickupable/bunteto_sapka/buntetosapka.tres"
+   ],
+   "cast_shadows": "Off"
+  },
+  {
+   "path": "buntetoSapka/buntetosapkaShadowsOnly",
+   "pos": [
+    0,
+    0.087,
+    -0.107
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "instance_of": "res://assets/items/pickupable/bunteto_sapka/buntetosapka.glb",
+   "mesh": {
+    "glb": "res://assets/items/pickupable/bunteto_sapka/buntetosapka.glb",
+    "node": "Circle",
+    "unity_name": "Circle",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "unity:Resources/unity_builtin_extra"
+   ],
+   "cast_shadows": "ShadowsOnly"
+  }
+ ],
+ "script_fields": [
+  {
+   "node": "buntetoSapka",
+   "script": "pickupable.cs",
+   "field": "invImg",
+   "assets": [
+    "res://assets/items/pickupable/bunteto_sapka/buntetosapka.png"
+   ]
+  },
+  {
+   "node": "buntetoSapka",
+   "script": "pickupable.cs",
+   "field": "collideSound",
+   "assets": [
+    "res://assets/shared/sounds/blood01.ogg"
+   ]
+  }
+ ],
+ "other_refs": []
+}

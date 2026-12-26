@@ -1,0 +1,126 @@
+{
+ "unity_source": "Assets/prefabs/spawnable/KO01.prefab",
+ "format": 2,
+ "note": "Resolved from Unity export. Nodes inside a nested prefab are listed only where they differ from it (\"override\"). Nodes inside a nested model (glb) are listed in full.",
+ "nodes": [
+  {
+   "path": "KO01",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "KO01/ko01",
+   "pos": [
+    0,
+    0.138000011,
+    0
+   ],
+   "rot": [
+    -0.7071068,
+    0,
+    0,
+    0.7071067
+   ],
+   "scale": [
+    44.966,
+    26.4353848,
+    19.7525864
+   ],
+   "mesh": {
+    "glb": "res://assets/items/spawnable/ko01/ko01.glb",
+    "node": "Sphere",
+    "unity_name": "Sphere",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/rock_cliff_granite4_1k_albedo.tres"
+   ],
+   "colliders": [
+    {
+     "type": "MeshCollider",
+     "enabled": true,
+     "trigger": false,
+     "convex": true,
+     "mesh": {
+      "glb": "res://assets/items/spawnable/ko01/ko01.glb",
+      "node": "Sphere",
+      "unity_name": "Sphere",
+      "match": "exact",
+      "submeshes": 1
+     }
+    }
+   ]
+  },
+  {
+   "path": "KO01/Impostor",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "mesh": {
+    "unity": "Assets/Impostors/KO01_Impostor.asset",
+    "unity_name": "KO01_Impostor"
+   },
+   "materials": [
+    "unity:Assets/Impostors/KO01_Impostor.asset"
+   ]
+  }
+ ],
+ "script_fields": [
+  {
+   "node": "KO01",
+   "script": "randomRock.cs",
+   "field": "materials",
+   "assets": [
+    "res://assets/shared/materials/rock_cliff_granite4_1k_albedo.tres",
+    "res://assets/shared/materials/big_rock06.tres",
+    "res://assets/shared/materials/big_rock05.tres"
+   ]
+  }
+ ],
+ "other_refs": [
+  {
+   "node": "KO01/ko01",
+   "component": "MeshCollider",
+   "field": "m_Mesh",
+   "assets": [
+    "res://assets/items/spawnable/ko01/ko01.glb"
+   ]
+  },
+  {
+   "node": "KO01",
+   "component": "AmplifyImpostor.cs",
+   "field": "m_data",
+   "assets": [
+    "unity:Assets/Impostors/KO01_Impostor.asset"
+   ]
+  }
+ ]
+}

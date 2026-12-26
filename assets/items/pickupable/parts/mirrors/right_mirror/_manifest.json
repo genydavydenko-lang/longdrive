@@ -1,0 +1,245 @@
+{
+ "unity_source": "Assets/prefabs/pickupable/parts/Mirrors/RightMirror.prefab",
+ "format": 2,
+ "note": "Resolved from Unity export. Nodes inside a nested prefab are listed only where they differ from it (\"override\"). Nodes inside a nested model (glb) are listed in full.",
+ "nodes": [
+  {
+   "path": "RightMirror",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "RightMirror/SideMirror",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    100,
+    100,
+    100
+   ]
+  },
+  {
+   "path": "RightMirror/SideMirror/Camera",
+   "pos": [
+    0.00107,
+    -1.2e-05,
+    0.000762
+   ],
+   "rot": [
+    -0.7071068,
+    0,
+    0,
+    0.7071068
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "RightMirror/SideMirror/SideMirrorScreen",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "mesh": {
+    "glb": "res://assets/shared/meshes/oldcar01.glb",
+    "node": "SideMirrorScreen_001",
+    "unity_name": "SideMirrorScreen.001",
+    "match": "normalized",
+    "submeshes": 1
+   },
+   "materials": [
+    null
+   ]
+  },
+  {
+   "path": "RightMirror/SideMirror/Collider",
+   "pos": [
+    0.001076,
+    0.000148,
+    0.00088
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Metal",
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      0.0017,
+      0.0006,
+      0.001
+     ]
+    }
+   ]
+  },
+  {
+   "path": "RightMirror/SideMirror/Plane",
+   "pos": [
+    0.001135,
+    0.000453,
+    0.000868
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "RightMirror/SideMirror/SideMirrorChrome",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "mesh": {
+    "glb": "res://assets/shared/meshes/oldcar01.glb",
+    "node": "SideMirror_001",
+    "unity_name": "SideMirror.001",
+    "match": "normalized",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/fem2.tres"
+   ]
+  },
+  {
+   "path": "RightMirror/SideMirror/SideMirrorDarkMetal",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "mesh": {
+    "glb": "res://assets/shared/meshes/oldcar01.glb",
+    "node": "SideMirror_001",
+    "unity_name": "SideMirror.001",
+    "match": "normalized",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/fem2.tres"
+   ]
+  },
+  {
+   "path": "RightMirror/PartConDarkMetal",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  }
+ ],
+ "script_fields": [
+  {
+   "node": "RightMirror",
+   "script": "pickupable.cs",
+   "field": "invImg",
+   "assets": [
+    "res://assets/items/pickupable/parts/mirrors/_shared/mirror_r_v2.png"
+   ]
+  },
+  {
+   "node": "RightMirror",
+   "script": "pickupable.cs",
+   "field": "collideSound",
+   "assets": [
+    "res://assets/shared/sounds/collide06.ogg"
+   ]
+  }
+ ],
+ "other_refs": []
+}

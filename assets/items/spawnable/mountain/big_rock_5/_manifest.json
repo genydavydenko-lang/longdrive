@@ -1,0 +1,128 @@
+{
+ "unity_source": "Assets/prefabs/spawnable/mountain/BigRock 5.prefab",
+ "format": 2,
+ "note": "Resolved from Unity export. Nodes inside a nested prefab are listed only where they differ from it (\"override\"). Nodes inside a nested model (glb) are listed in full.",
+ "nodes": [
+  {
+   "path": "BigRock 5",
+   "pos": [
+    49,
+    0.85,
+    712
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "BigRock 5/Bigrock4",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    -0.7071068,
+    0,
+    0,
+    0.7071067
+   ],
+   "scale": [
+    100,
+    100,
+    100
+   ],
+   "instance_of": "res://assets/items/spawnable/mountain/big_rock_5/bigrock4.glb",
+   "mesh": {
+    "glb": "res://assets/items/spawnable/mountain/big_rock_5/bigrock4.glb",
+    "node": "Cube_003",
+    "unity_name": "Cube.003",
+    "match": "normalized",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/big_rock01.tres"
+   ],
+   "colliders": [
+    {
+     "type": "MeshCollider",
+     "enabled": true,
+     "trigger": false,
+     "convex": false,
+     "mesh": {
+      "glb": "res://assets/items/spawnable/mountain/big_rock_5/bigrock4.glb",
+      "node": "Cube_003",
+      "unity_name": "Cube.003",
+      "match": "normalized",
+      "submeshes": 1
+     }
+    }
+   ]
+  },
+  {
+   "path": "BigRock 5/Impostor",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "mesh": {
+    "unity": "Assets/Impostors/BigRock 5_Impostor.asset",
+    "unity_name": "BigRock 5_Impostor"
+   },
+   "materials": [
+    "unity:Assets/Impostors/BigRock 5_Impostor.asset"
+   ]
+  }
+ ],
+ "script_fields": [
+  {
+   "node": "BigRock 5",
+   "script": "randomRock.cs",
+   "field": "materials",
+   "assets": [
+    "res://assets/shared/materials/big_rock01.tres",
+    "res://assets/shared/materials/big_rock02.tres",
+    "res://assets/shared/materials/big_rock03.tres",
+    "res://assets/shared/materials/big_rock07.tres"
+   ]
+  }
+ ],
+ "other_refs": [
+  {
+   "node": "BigRock 5",
+   "component": "AmplifyImpostor.cs",
+   "field": "m_data",
+   "assets": [
+    "unity:Assets/Impostors/BigRock 5_Impostor.asset"
+   ]
+  },
+  {
+   "node": "?",
+   "component": "MeshCollider",
+   "field": "m_Mesh",
+   "assets": [
+    "res://assets/items/spawnable/mountain/big_rock_5/bigrock4.glb"
+   ]
+  }
+ ]
+}

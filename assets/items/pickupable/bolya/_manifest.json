@@ -1,0 +1,550 @@
+{
+ "unity_source": "Assets/prefabs/pickupable/bolya.prefab",
+ "format": 2,
+ "note": "Resolved from Unity export. Nodes inside a nested prefab are listed only where they differ from it (\"override\"). Nodes inside a nested model (glb) are listed in full.",
+ "nodes": [
+  {
+   "path": "bolya",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "bolya/Collider (3)",
+   "pos": [
+    0,
+    -0.2456,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0.382682741,
+    0.9238798
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      -0.06,
+      0.08,
+      0
+     ],
+     "size": [
+      0.09935108,
+      0.0334380828,
+      0.287860036
+     ]
+    }
+   ]
+  },
+  {
+   "path": "bolya/Collider (4)",
+   "pos": [
+    0,
+    -0.2456,
+    0
+   ],
+   "rot": [
+    0.270598054,
+    0.6532815,
+    0.270598054,
+    0.6532815
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      -0.06,
+      0.08,
+      0
+     ],
+     "size": [
+      0.09935108,
+      0.0334380828,
+      0.287860036
+     ]
+    }
+   ]
+  },
+  {
+   "path": "bolya/Collider (5)",
+   "pos": [
+    0,
+    -0.2456,
+    0
+   ],
+   "rot": [
+    0.382683426,
+    0.923879564,
+    0,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      -0.06,
+      0.08,
+      0
+     ],
+     "size": [
+      0.09935108,
+      0.0334380828,
+      0.287860036
+     ]
+    }
+   ]
+  },
+  {
+   "path": "bolya/Collider (6)",
+   "pos": [
+    0,
+    -0.2456,
+    0
+   ],
+   "rot": [
+    0.270598054,
+    0.6532815,
+    -0.270598054,
+    -0.6532815
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      -0.06,
+      0.08,
+      0
+     ],
+     "size": [
+      0.09935108,
+      0.0334380828,
+      0.287860036
+     ]
+    }
+   ]
+  },
+  {
+   "path": "bolya/Collider (7)",
+   "pos": [
+    0,
+    -0.1046,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0.660256,
+    0.7510407
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0.127265185,
+      0.06565038,
+      0
+     ],
+     "size": [
+      0.478813231,
+      0.0167550854,
+      0.05141039
+     ]
+    }
+   ]
+  },
+  {
+   "path": "bolya/Collider (8)",
+   "pos": [
+    0,
+    -0.1046,
+    0
+   ],
+   "rot": [
+    0.466872454,
+    0.5310651,
+    0.466872454,
+    0.5310651
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0.127265185,
+      0.06565038,
+      0
+     ],
+     "size": [
+      0.478813231,
+      0.0167550854,
+      0.05141039
+     ]
+    }
+   ]
+  },
+  {
+   "path": "bolya/Collider (9)",
+   "pos": [
+    0,
+    -0.1046,
+    0
+   ],
+   "rot": [
+    0.6602574,
+    0.751039445,
+    0,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0.127265185,
+      0.06565038,
+      0
+     ],
+     "size": [
+      0.478813231,
+      0.0167550854,
+      0.05141039
+     ]
+    }
+   ]
+  },
+  {
+   "path": "bolya/Collider (10)",
+   "pos": [
+    0,
+    -0.1046,
+    0
+   ],
+   "rot": [
+    0.466872454,
+    0.5310651,
+    -0.466872454,
+    -0.5310651
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0.127265185,
+      0.06565038,
+      0
+     ],
+     "size": [
+      0.478813231,
+      0.0167550854,
+      0.05141039
+     ]
+    }
+   ]
+  },
+  {
+   "path": "bolya/Collider (11)",
+   "pos": [
+    0,
+    -0.1046,
+    0
+   ],
+   "rot": [
+    0.252668649,
+    0.2874103,
+    0.6099972,
+    0.69387126
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0.127265185,
+      0.06565038,
+      0
+     ],
+     "size": [
+      0.478813231,
+      0.0167550854,
+      0.05141039
+     ]
+    }
+   ]
+  },
+  {
+   "path": "bolya/Collider (12)",
+   "pos": [
+    0,
+    -0.1046,
+    0
+   ],
+   "rot": [
+    0.609998047,
+    0.69386977,
+    0.25266996,
+    0.287410855
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0.127265185,
+      0.06565038,
+      0
+     ],
+     "size": [
+      0.478813231,
+      0.0167550854,
+      0.05141039
+     ]
+    }
+   ]
+  },
+  {
+   "path": "bolya/Collider (13)",
+   "pos": [
+    0,
+    -0.1046,
+    0
+   ],
+   "rot": [
+    0.609998465,
+    0.693870246,
+    -0.252669156,
+    -0.2874098
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0.127265185,
+      0.06565038,
+      0
+     ],
+     "size": [
+      0.478813231,
+      0.0167550854,
+      0.05141039
+     ]
+    }
+   ]
+  },
+  {
+   "path": "bolya/Collider (14)",
+   "pos": [
+    0,
+    -0.1046,
+    0
+   ],
+   "rot": [
+    0.25266996,
+    0.287410855,
+    -0.609998047,
+    -0.69386977
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0.127265185,
+      0.06565038,
+      0
+     ],
+     "size": [
+      0.478813231,
+      0.0167550854,
+      0.05141039
+     ]
+    }
+   ]
+  },
+  {
+   "path": "bolya/WearCenterObjHat",
+   "pos": [
+    0,
+    -0.292,
+    0.081
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "bolya/boy",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "instance_of": "res://assets/items/pickupable/bolya/boy.glb",
+   "mesh": {
+    "glb": "res://assets/items/pickupable/bolya/boy.glb",
+    "node": "bojli2",
+    "unity_name": "bojli2",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/bolya.tres"
+   ],
+   "cast_shadows": "Off"
+  },
+  {
+   "path": "bolya/boy (1)",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "instance_of": "res://assets/items/pickupable/bolya/boy.glb",
+   "mesh": {
+    "glb": "res://assets/items/pickupable/bolya/boy.glb",
+    "node": "bojli2",
+    "unity_name": "bojli2",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/bolya.tres"
+   ],
+   "cast_shadows": "ShadowsOnly"
+  }
+ ],
+ "script_fields": [
+  {
+   "node": "bolya",
+   "script": "pickupable.cs",
+   "field": "collideSound",
+   "assets": [
+    "res://assets/shared/sounds/collide06.ogg"
+   ]
+  }
+ ],
+ "other_refs": []
+}

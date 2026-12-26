@@ -1,0 +1,197 @@
+{
+ "unity_source": "Assets/prefabs/pickupable/food/Csoki.prefab",
+ "format": 2,
+ "note": "Resolved from Unity export. Nodes inside a nested prefab are listed only where they differ from it (\"override\"). Nodes inside a nested model (glb) are listed in full.",
+ "nodes": [
+  {
+   "path": "Csoki",
+   "pos": [
+    47.575676,
+    132.666458,
+    183.65567
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Csoki/Collider",
+   "pos": [
+    0,
+    0.0083,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      0.121301167,
+      0.02,
+      0.238185629
+     ]
+    }
+   ]
+  },
+  {
+   "path": "Csoki/chocolate paper",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0.7071068,
+    0,
+    0.7071068
+   ],
+   "scale": [
+    1.500001,
+    1.5,
+    1.500001
+   ],
+   "mesh": {
+    "glb": "res://assets/items/pickupable/food/csoki/csoki.glb",
+    "node": "chocolate paper",
+    "unity_name": "chocolate paper",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/items/pickupable/food/csoki/csoki_fosci.tres"
+   ]
+  },
+  {
+   "path": "Csoki/chocolate",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0.7071068,
+    0,
+    0.7071068
+   ],
+   "scale": [
+    1.500001,
+    1.5,
+    1.500001
+   ],
+   "mesh": {
+    "glb": "res://assets/items/pickupable/food/csoki/csoki.glb",
+    "node": "chocolate",
+    "unity_name": "chocolate",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/items/pickupable/food/csoki/chocolate.tres"
+   ]
+  },
+  {
+   "path": "Csoki/chocolate bite 01",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0.7071068,
+    0,
+    0.7071068
+   ],
+   "scale": [
+    1.500001,
+    1.5,
+    1.500001
+   ],
+   "mesh": {
+    "glb": "res://assets/items/pickupable/food/csoki/csoki.glb",
+    "node": "chocolate bite 01",
+    "unity_name": "chocolate bite 01",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/items/pickupable/food/csoki/chocolate.tres"
+   ]
+  },
+  {
+   "path": "Csoki/chokolate bite 02",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0.7071068,
+    0,
+    0.7071068
+   ],
+   "scale": [
+    1.500001,
+    1.5,
+    1.500001
+   ],
+   "mesh": {
+    "glb": "res://assets/items/pickupable/food/csoki/csoki.glb",
+    "node": "chokolate bite 02",
+    "unity_name": "chokolate bite 02",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/items/pickupable/food/csoki/chocolate.tres"
+   ]
+  }
+ ],
+ "script_fields": [
+  {
+   "node": "Csoki",
+   "script": "pickupable.cs",
+   "field": "invImg",
+   "assets": [
+    "res://assets/items/pickupable/food/csoki/csoki.png"
+   ]
+  },
+  {
+   "node": "Csoki",
+   "script": "pickupable.cs",
+   "field": "collideSound",
+   "assets": [
+    "res://assets/shared/sounds/blood01.ogg"
+   ]
+  }
+ ],
+ "other_refs": []
+}

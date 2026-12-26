@@ -1,0 +1,1100 @@
+{
+ "unity_source": "Assets/prefabs/pickupable/kocsog.prefab",
+ "format": 2,
+ "note": "Resolved from Unity export. Nodes inside a nested prefab are listed only where they differ from it (\"override\"). Nodes inside a nested model (glb) are listed in full.",
+ "nodes": [
+  {
+   "path": "kocsog",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "kocsog/kocsog",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "mesh": {
+    "glb": "res://assets/shared/meshes/mansion.glb",
+    "node": "kocsog",
+    "unity_name": "kocsog",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/clay.tres"
+   ]
+  },
+  {
+   "path": "kocsog/collider",
+   "pos": [
+    0,
+    -0.2388,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      0.179650068,
+      0.0138768256,
+      0.40574798
+     ]
+    }
+   ]
+  },
+  {
+   "path": "kocsog/collider (1)",
+   "pos": [
+    0,
+    -0.2388,
+    0
+   ],
+   "rot": [
+    0,
+    0.382683426,
+    0,
+    0.923879564
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      0.179650068,
+      0.0138768256,
+      0.40574798
+     ]
+    }
+   ]
+  },
+  {
+   "path": "kocsog/collider (2)",
+   "pos": [
+    0,
+    -0.2388,
+    0
+   ],
+   "rot": [
+    0,
+    0.7071068,
+    0,
+    0.7071068
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      0.179650068,
+      0.0138768256,
+      0.40574798
+     ]
+    }
+   ]
+  },
+  {
+   "path": "kocsog/collider (3)",
+   "pos": [
+    0,
+    -0.2388,
+    0
+   ],
+   "rot": [
+    0,
+    0.923879564,
+    0,
+    0.382683426
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      0.179650068,
+      0.0138768256,
+      0.40574798
+     ]
+    }
+   ]
+  },
+  {
+   "path": "kocsog/collider (7)",
+   "pos": [
+    0,
+    -0.1691,
+    0.2301
+   ],
+   "rot": [
+    -0.5417729,
+    0,
+    0,
+    0.8405249
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      0.23,
+      0.0138768787,
+      0.162959352
+     ]
+    }
+   ]
+  },
+  {
+   "path": "kocsog/collider (8)",
+   "pos": [
+    0,
+    0.008,
+    0.1859
+   ],
+   "rot": [
+    -0.906593,
+    0,
+    0,
+    0.42200613
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      0.23,
+      0.0138768861,
+      0.251572579
+     ]
+    }
+   ]
+  },
+  {
+   "path": "kocsog/collider (9)",
+   "pos": [
+    0,
+    0.1333,
+    0.1344
+   ],
+   "rot": [
+    -0.31244275,
+    0,
+    0,
+    0.9499366
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      0.23,
+      0.0138768787,
+      0.103578947
+     ]
+    }
+   ]
+  },
+  {
+   "path": "kocsog/collider (10)",
+   "pos": [
+    0,
+    -0.1691,
+    -0.2301
+   ],
+   "rot": [
+    0.5417742,
+    0,
+    0,
+    0.8405241
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      0.23,
+      0.0138768787,
+      0.162959352
+     ]
+    }
+   ]
+  },
+  {
+   "path": "kocsog/collider (11)",
+   "pos": [
+    0,
+    0.008,
+    -0.1859
+   ],
+   "rot": [
+    0.906591535,
+    0,
+    0,
+    0.4220093
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      0.23,
+      0.0138768861,
+      0.251572579
+     ]
+    }
+   ]
+  },
+  {
+   "path": "kocsog/collider (12)",
+   "pos": [
+    0,
+    0.1333,
+    -0.1344
+   ],
+   "rot": [
+    0.31244266,
+    0,
+    0,
+    0.9499366
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      0.23,
+      0.0138768787,
+      0.103578947
+     ]
+    }
+   ]
+  },
+  {
+   "path": "kocsog/collider (7)",
+   "pos": [
+    0.162705272,
+    -0.1691,
+    0.162705272
+   ],
+   "rot": [
+    -0.5005329,
+    0.321654946,
+    0.207327515,
+    0.7765438
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      0.23,
+      0.0138768787,
+      0.162959352
+     ]
+    }
+   ]
+  },
+  {
+   "path": "kocsog/collider (8)",
+   "pos": [
+    0.131451145,
+    0.008,
+    0.13145116
+   ],
+   "rot": [
+    -0.837582767,
+    0.161494747,
+    0.346938133,
+    0.389882833
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      0.23,
+      0.0138768861,
+      0.251572579
+     ]
+    }
+   ]
+  },
+  {
+   "path": "kocsog/collider (9)",
+   "pos": [
+    0.09503514,
+    0.1333,
+    0.09503515
+   ],
+   "rot": [
+    -0.288659483,
+    0.363525,
+    0.119566664,
+    0.877627
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      0.23,
+      0.0138768787,
+      0.103578947
+     ]
+    }
+   ]
+  },
+  {
+   "path": "kocsog/collider (10)",
+   "pos": [
+    -0.162705272,
+    -0.1691,
+    -0.162705272
+   ],
+   "rot": [
+    0.5005341,
+    0.321654648,
+    -0.207328,
+    0.776543
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      0.23,
+      0.0138768787,
+      0.162959352
+     ]
+    }
+   ]
+  },
+  {
+   "path": "kocsog/collider (11)",
+   "pos": [
+    -0.131451145,
+    0.008,
+    -0.13145116
+   ],
+   "rot": [
+    0.8375814,
+    0.161495954,
+    -0.346937567,
+    0.389885753
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      0.23,
+      0.0138768861,
+      0.251572579
+     ]
+    }
+   ]
+  },
+  {
+   "path": "kocsog/collider (12)",
+   "pos": [
+    -0.09503514,
+    0.1333,
+    -0.09503515
+   ],
+   "rot": [
+    0.2886594,
+    0.363525,
+    -0.119566627,
+    0.877627
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      0.23,
+      0.0138768787,
+      0.103578947
+     ]
+    }
+   ]
+  },
+  {
+   "path": "kocsog/collider (7)",
+   "pos": [
+    0.230100036,
+    -0.1691,
+    0
+   ],
+   "rot": [
+    -0.383091271,
+    0.594340861,
+    0.383091271,
+    0.594340861
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      0.23,
+      0.0138768787,
+      0.162959352
+     ]
+    }
+   ]
+  },
+  {
+   "path": "kocsog/collider (8)",
+   "pos": [
+    0.185900018,
+    0.008,
+    0
+   ],
+   "rot": [
+    -0.6410581,
+    0.298403382,
+    0.6410581,
+    0.298403382
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      0.23,
+      0.0138768861,
+      0.251572579
+     ]
+    }
+   ]
+  },
+  {
+   "path": "kocsog/collider (9)",
+   "pos": [
+    0.13440001,
+    0.1333,
+    0
+   ],
+   "rot": [
+    -0.2209304,
+    0.6717067,
+    0.2209304,
+    0.6717067
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      0.23,
+      0.0138768787,
+      0.103578947
+     ]
+    }
+   ]
+  },
+  {
+   "path": "kocsog/collider (10)",
+   "pos": [
+    -0.230100036,
+    -0.1691,
+    0
+   ],
+   "rot": [
+    0.3830922,
+    0.594340265,
+    -0.3830922,
+    0.594340265
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      0.23,
+      0.0138768787,
+      0.162959352
+     ]
+    }
+   ]
+  },
+  {
+   "path": "kocsog/collider (11)",
+   "pos": [
+    -0.185900018,
+    0.008,
+    0
+   ],
+   "rot": [
+    0.641057,
+    0.298405617,
+    -0.641057,
+    0.298405617
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      0.23,
+      0.0138768861,
+      0.251572579
+     ]
+    }
+   ]
+  },
+  {
+   "path": "kocsog/collider (12)",
+   "pos": [
+    -0.13440001,
+    0.1333,
+    0
+   ],
+   "rot": [
+    0.220930338,
+    0.6717067,
+    -0.220930338,
+    0.6717067
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      0.23,
+      0.0138768787,
+      0.103578947
+     ]
+    }
+   ]
+  },
+  {
+   "path": "kocsog/collider (7)",
+   "pos": [
+    0.162705272,
+    -0.1691,
+    -0.1627053
+   ],
+   "rot": [
+    -0.207327515,
+    0.7765438,
+    0.5005329,
+    0.321654946
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      0.23,
+      0.0138768787,
+      0.162959352
+     ]
+    }
+   ]
+  },
+  {
+   "path": "kocsog/collider (8)",
+   "pos": [
+    0.131451145,
+    0.008,
+    -0.13145119
+   ],
+   "rot": [
+    -0.346938133,
+    0.389882833,
+    0.837582767,
+    0.161494747
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      0.23,
+      0.0138768861,
+      0.251572579
+     ]
+    }
+   ]
+  },
+  {
+   "path": "kocsog/collider (9)",
+   "pos": [
+    0.09503514,
+    0.1333,
+    -0.0950351655
+   ],
+   "rot": [
+    -0.119566664,
+    0.877627,
+    0.288659483,
+    0.363525
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      0.23,
+      0.0138768787,
+      0.103578947
+     ]
+    }
+   ]
+  },
+  {
+   "path": "kocsog/collider (10)",
+   "pos": [
+    -0.162705272,
+    -0.1691,
+    0.1627053
+   ],
+   "rot": [
+    0.207328,
+    0.776543,
+    -0.5005341,
+    0.321654648
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      0.23,
+      0.0138768787,
+      0.162959352
+     ]
+    }
+   ]
+  },
+  {
+   "path": "kocsog/collider (11)",
+   "pos": [
+    -0.131451145,
+    0.008,
+    0.13145119
+   ],
+   "rot": [
+    0.346937567,
+    0.389885753,
+    -0.8375814,
+    0.161495954
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      0.23,
+      0.0138768861,
+      0.251572579
+     ]
+    }
+   ]
+  },
+  {
+   "path": "kocsog/collider (12)",
+   "pos": [
+    -0.09503514,
+    0.1333,
+    0.0950351655
+   ],
+   "rot": [
+    0.119566627,
+    0.877627,
+    -0.2886594,
+    0.363525
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      0.23,
+      0.0138768787,
+      0.103578947
+     ]
+    }
+   ]
+  }
+ ],
+ "script_fields": [
+  {
+   "node": "kocsog",
+   "script": "pickupable.cs",
+   "field": "collideSound",
+   "assets": [
+    "res://assets/shared/sounds/wccollide.ogg"
+   ]
+  },
+  {
+   "node": "kocsog",
+   "script": "breakablescript.cs",
+   "field": "Gib",
+   "assets": [
+    "res://assets/items/gibs/kocso_gib/"
+   ]
+  },
+  {
+   "node": "kocsog",
+   "script": "breakablescript.cs",
+   "field": "reducedGib",
+   "assets": [
+    "res://assets/items/gibs/r_kocso_gib/"
+   ]
+  },
+  {
+   "node": "kocsog",
+   "script": "breakablescript.cs",
+   "field": "clips",
+   "assets": [
+    "res://assets/items/pickupable/_shared/wctores01.ogg",
+    "res://assets/items/pickupable/_shared/wctores02.ogg",
+    "res://assets/items/pickupable/_shared/wctores03.ogg"
+   ]
+  }
+ ],
+ "other_refs": []
+}

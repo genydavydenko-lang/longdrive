@@ -1,0 +1,49 @@
+{
+ "unity_source": "Assets/prefabs/Seat.prefab",
+ "format": 2,
+ "note": "Resolved from Unity export. Nodes inside a nested prefab are listed only where they differ from it (\"override\"). Nodes inside a nested model (glb) are listed in full.",
+ "nodes": [
+  {
+   "path": "Seat",
+   "pos": [
+    -0.8117141,
+    1.653,
+    57.33386
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "layer": "ray"
+  },
+  {
+   "path": "Seat/SitPos",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "layer": "ray"
+  }
+ ],
+ "script_fields": [],
+ "other_refs": []
+}

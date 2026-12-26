@@ -1,0 +1,105 @@
+{
+ "unity_source": "Assets/prefabs/pickupable/pohar.prefab",
+ "format": 2,
+ "note": "Resolved from Unity export. Nodes inside a nested prefab are listed only where they differ from it (\"override\"). Nodes inside a nested model (glb) are listed in full.",
+ "nodes": [
+  {
+   "path": "pohar",
+   "pos": [
+    7.44222,
+    1.03700042,
+    2.6096983
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Metal"
+  },
+  {
+   "path": "pohar/Collider",
+   "pos": [
+    0,
+    0.0047,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Metal",
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      0.1,
+      0.13,
+      0.1
+     ]
+    }
+   ]
+  },
+  {
+   "path": "pohar/pohar",
+   "pos": [
+    0,
+    -0.0643,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "instance_of": "res://assets/items/pickupable/pohar/pohar.glb",
+   "mesh": {
+    "glb": "res://assets/items/pickupable/pohar/pohar.glb",
+    "node": "Circle",
+    "unity_name": "Circle",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/items/pickupable/pohar/pohar.tres"
+   ]
+  }
+ ],
+ "script_fields": [
+  {
+   "node": "pohar",
+   "script": "pickupable.cs",
+   "field": "collideSound",
+   "assets": [
+    "res://assets/shared/sounds/collide06.ogg"
+   ]
+  }
+ ],
+ "other_refs": []
+}

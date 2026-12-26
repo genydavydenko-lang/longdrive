@@ -1,0 +1,827 @@
+{
+ "unity_source": "Assets/prefabs/pickupable/parts/Car01/Car01Car01kmh.prefab",
+ "format": 2,
+ "note": "Resolved from Unity export. Nodes inside a nested prefab are listed only where they differ from it (\"override\"). Nodes inside a nested model (glb) are listed in full.",
+ "nodes": [
+  {
+   "path": "Car01Car01kmh",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Car01Car01kmh/battery",
+   "pos": [
+    -0.05664799,
+    -0.0172839221,
+    -0.001
+   ],
+   "rot": [
+    0,
+    0.999860466,
+    0.0167073682,
+    0
+   ],
+   "scale": [
+    79.39004,
+    79.3899841,
+    79.39001
+   ],
+   "mesh": {
+    "glb": "res://assets/shared/meshes/car01kmh.glb",
+    "node": "battery",
+    "unity_name": "battery",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "unity:Resources/unity_builtin_extra"
+   ]
+  },
+  {
+   "path": "Car01Car01kmh/fuel",
+   "pos": [
+    0.0397619978,
+    -0.0172839221,
+    -0.001
+   ],
+   "rot": [
+    0,
+    0.999860466,
+    0.0167073682,
+    0
+   ],
+   "scale": [
+    79.39004,
+    79.3899841,
+    79.39001
+   ],
+   "mesh": {
+    "glb": "res://assets/shared/meshes/car01kmh.glb",
+    "node": "fuel",
+    "unity_name": "fuel",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "unity:Resources/unity_builtin_extra"
+   ]
+  },
+  {
+   "path": "Car01Car01kmh/Headlight",
+   "pos": [
+    -0.119465634,
+    -0.0172839221,
+    -0.001
+   ],
+   "rot": [
+    0,
+    0.999860466,
+    0.0167073682,
+    0
+   ],
+   "scale": [
+    79.39004,
+    79.3899841,
+    79.39001
+   ],
+   "mesh": {
+    "glb": "res://assets/shared/meshes/car01kmh.glb",
+    "node": "Headlight",
+    "unity_name": "Headlight",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "unity:Resources/unity_builtin_extra"
+   ]
+  },
+  {
+   "path": "Car01Car01kmh/Oil",
+   "pos": [
+    -0.0386760831,
+    -0.0172839221,
+    -0.001
+   ],
+   "rot": [
+    0,
+    0.999860466,
+    0.0167073682,
+    0
+   ],
+   "scale": [
+    79.39004,
+    79.3899841,
+    79.39001
+   ],
+   "mesh": {
+    "glb": "res://assets/shared/meshes/car01kmh.glb",
+    "node": "Oil",
+    "unity_name": "Oil",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "unity:Resources/unity_builtin_extra"
+   ]
+  },
+  {
+   "path": "Car01Car01kmh/Cube",
+   "pos": [
+    0,
+    -0.0313,
+    -0.0017
+   ],
+   "rot": [
+    0,
+    0.7071067,
+    0.7071068,
+    0
+   ],
+   "scale": [
+    100,
+    99.99994,
+    99.99994
+   ],
+   "mesh": {
+    "glb": "res://assets/shared/meshes/car01kmh.glb",
+    "node": "Cube",
+    "unity_name": "Cube",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/car01kmh.tres"
+   ],
+   "cast_shadows": "Off"
+  },
+  {
+   "path": "Car01Car01kmh/Cube.001",
+   "pos": [
+    0,
+    -0.0313,
+    -0.0017
+   ],
+   "rot": [
+    0,
+    0.7071067,
+    0.7071068,
+    0
+   ],
+   "scale": [
+    100,
+    99.99994,
+    99.99994
+   ],
+   "mesh": {
+    "glb": "res://assets/shared/meshes/car01kmh.glb",
+    "node": "Cube",
+    "unity_name": "Cube.001",
+    "match": "normalized",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/darkrubber.tres"
+   ],
+   "cast_shadows": "Off"
+  },
+  {
+   "path": "Car01Car01kmh/SpeedMutato",
+   "pos": [
+    0,
+    -0.0313,
+    -0.0017
+   ],
+   "rot": [
+    0,
+    0.683495164,
+    0.7299551,
+    0
+   ],
+   "scale": [
+    100,
+    100.000069,
+    100.000061
+   ]
+  },
+  {
+   "path": "Car01Car01kmh/SpeedMutato/Cube.002",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "mesh": {
+    "glb": "res://assets/shared/meshes/car01kmh.glb",
+    "node": "Cube_0012",
+    "unity_name": "Cube.002",
+    "match": "normalized",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/mutato_white.tres"
+   ],
+   "cast_shadows": "Off"
+  },
+  {
+   "path": "Car01Car01kmh/TempMutato",
+   "pos": [
+    -0.08659947,
+    -0.0313,
+    0.000268145348
+   ],
+   "rot": [
+    0,
+    0.7071067,
+    0.7071068,
+    0
+   ],
+   "scale": [
+    100,
+    99.99991,
+    99.99991
+   ]
+  },
+  {
+   "path": "Car01Car01kmh/TempMutato/TempMutato",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "mesh": {
+    "glb": "res://assets/shared/meshes/car01kmh.glb",
+    "node": "Cube_0022",
+    "unity_name": "Cube.003",
+    "match": "normalized",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/mutato_white.tres"
+   ]
+  },
+  {
+   "path": "Car01Car01kmh/TankMutato",
+   "pos": [
+    0.08794868,
+    -0.0313,
+    0.000268145348
+   ],
+   "rot": [
+    0,
+    0.7071067,
+    0.7071068,
+    0
+   ],
+   "scale": [
+    100,
+    99.99991,
+    99.99991
+   ]
+  },
+  {
+   "path": "Car01Car01kmh/TankMutato/TankMutato",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "mesh": {
+    "glb": "res://assets/shared/meshes/car01kmh.glb",
+    "node": "Cube_004",
+    "unity_name": "Cube.004",
+    "match": "normalized",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/mutato_white.tres"
+   ]
+  },
+  {
+   "path": "Car01Car01kmh/Cube.005",
+   "pos": [
+    0,
+    -0.0313,
+    0.007980912
+   ],
+   "rot": [
+    0,
+    0.7071067,
+    0.7071068,
+    0
+   ],
+   "scale": [
+    100,
+    99.99994,
+    99.99994
+   ],
+   "mesh": {
+    "glb": "res://assets/shared/meshes/car01kmh.glb",
+    "node": "Cube_0032",
+    "unity_name": "Cube.005",
+    "match": "normalized",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/pleximaterial.tres"
+   ],
+   "cast_shadows": "Off"
+  },
+  {
+   "path": "Car01Car01kmh/Collider",
+   "pos": [
+    0,
+    0.0037,
+    0.0066
+   ],
+   "rot": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      -0.00358236954
+     ],
+     "size": [
+      0.3,
+      0.08,
+      0.0413849577
+     ]
+    }
+   ]
+  },
+  {
+   "path": "Car01Car01kmh/kmszamlalo",
+   "pos": [
+    0,
+    -0.0183202215,
+    0.0140024163
+   ],
+   "rot": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Car01Car01kmh/kmszamlalo/GameObject",
+   "pos": [
+    -0.0128360055,
+    0.000156059861,
+    -0.000153135508
+   ],
+   "rot": [
+    -0.545669138,
+    0,
+    0,
+    0.8380007
+   ],
+   "scale": [
+    100,
+    100,
+    100
+   ]
+  },
+  {
+   "path": "Car01Car01kmh/kmszamlalo/GameObject/0",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "mesh": {
+    "glb": "res://assets/shared/meshes/kmszamlalo.glb",
+    "node": "0",
+    "unity_name": "0",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/kmh_szamlalo_off.tres"
+   ]
+  },
+  {
+   "path": "Car01Car01kmh/kmszamlalo/GameObject",
+   "pos": [
+    -0.0128360055,
+    0.000156059861,
+    -0.000153135508
+   ],
+   "rot": [
+    -0.545669138,
+    0,
+    0,
+    0.8380007
+   ],
+   "scale": [
+    100,
+    100,
+    100
+   ]
+  },
+  {
+   "path": "Car01Car01kmh/kmszamlalo/GameObject/1",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "mesh": {
+    "glb": "res://assets/shared/meshes/kmszamlalo.glb",
+    "node": "1",
+    "unity_name": "1",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/kmh_szamlalo_off.tres"
+   ]
+  },
+  {
+   "path": "Car01Car01kmh/kmszamlalo/GameObject",
+   "pos": [
+    -0.0128360055,
+    0.000156059861,
+    -0.000153135508
+   ],
+   "rot": [
+    -0.545669138,
+    0,
+    0,
+    0.8380007
+   ],
+   "scale": [
+    100,
+    100,
+    100
+   ]
+  },
+  {
+   "path": "Car01Car01kmh/kmszamlalo/GameObject/2",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "mesh": {
+    "glb": "res://assets/shared/meshes/kmszamlalo.glb",
+    "node": "2",
+    "unity_name": "2",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/kmh_szamlalo_off.tres"
+   ]
+  },
+  {
+   "path": "Car01Car01kmh/kmszamlalo/GameObject",
+   "pos": [
+    -0.0128360055,
+    0.000156059861,
+    -0.000153135508
+   ],
+   "rot": [
+    -0.545669138,
+    0,
+    0,
+    0.8380007
+   ],
+   "scale": [
+    100,
+    100,
+    100
+   ]
+  },
+  {
+   "path": "Car01Car01kmh/kmszamlalo/GameObject/3",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "mesh": {
+    "glb": "res://assets/shared/meshes/kmszamlalo.glb",
+    "node": "3",
+    "unity_name": "3",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/kmh_szamlalo_off.tres"
+   ]
+  },
+  {
+   "path": "Car01Car01kmh/kmszamlalo/GameObject",
+   "pos": [
+    -0.0128360055,
+    0.000156059861,
+    -0.000153135508
+   ],
+   "rot": [
+    -0.545669138,
+    0,
+    0,
+    0.8380007
+   ],
+   "scale": [
+    100,
+    100,
+    100
+   ]
+  },
+  {
+   "path": "Car01Car01kmh/kmszamlalo/GameObject/4",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "mesh": {
+    "glb": "res://assets/shared/meshes/kmszamlalo.glb",
+    "node": "4",
+    "unity_name": "4",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/kmh_szamlalo_off.tres"
+   ]
+  },
+  {
+   "path": "Car01Car01kmh/leds",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  }
+ ],
+ "script_fields": [
+  {
+   "node": "Car01Car01kmh/SpeedMutato",
+   "script": "mutatoscript.cs",
+   "field": "OffM",
+   "assets": [
+    "res://assets/shared/materials/mutato_white.tres"
+   ]
+  },
+  {
+   "node": "Car01Car01kmh/SpeedMutato",
+   "script": "mutatoscript.cs",
+   "field": "OnM",
+   "assets": [
+    "res://assets/shared/materials/mutato_white_on.tres"
+   ]
+  },
+  {
+   "node": "Car01Car01kmh/TempMutato",
+   "script": "mutatoscript.cs",
+   "field": "OffM",
+   "assets": [
+    "res://assets/shared/materials/mutato_white.tres"
+   ]
+  },
+  {
+   "node": "Car01Car01kmh/TempMutato",
+   "script": "mutatoscript.cs",
+   "field": "OnM",
+   "assets": [
+    "res://assets/shared/materials/mutato_white_on.tres"
+   ]
+  },
+  {
+   "node": "Car01Car01kmh/leds",
+   "script": "ledkijelzoscript.cs",
+   "field": "leds",
+   "assets": [
+    "res://assets/shared/materials/light_small_blue.tres",
+    "res://assets/shared/materials/light_small_blue_off.tres"
+   ]
+  },
+  {
+   "node": "Car01Car01kmh/leds",
+   "script": "ledkijelzoscript.cs",
+   "field": "leds",
+   "assets": [
+    "res://assets/shared/materials/light_small_red.tres",
+    "res://assets/shared/materials/light_small_red_off.tres"
+   ]
+  },
+  {
+   "node": "Car01Car01kmh/leds",
+   "script": "ledkijelzoscript.cs",
+   "field": "leds",
+   "assets": [
+    "res://assets/shared/materials/light_small_red.tres",
+    "res://assets/shared/materials/light_small_red_off.tres"
+   ]
+  },
+  {
+   "node": "Car01Car01kmh/leds",
+   "script": "ledkijelzoscript.cs",
+   "field": "leds",
+   "assets": [
+    "res://assets/shared/materials/light_small_orange.tres",
+    "res://assets/shared/materials/light_small_orange_off.tres"
+   ]
+  },
+  {
+   "node": "Car01Car01kmh/TankMutato",
+   "script": "mutatoscript.cs",
+   "field": "OffM",
+   "assets": [
+    "res://assets/shared/materials/mutato_white.tres"
+   ]
+  },
+  {
+   "node": "Car01Car01kmh/TankMutato",
+   "script": "mutatoscript.cs",
+   "field": "OnM",
+   "assets": [
+    "res://assets/shared/materials/mutato_white_on.tres"
+   ]
+  },
+  {
+   "node": "Car01Car01kmh",
+   "script": "meterscript.cs",
+   "field": "OffM",
+   "assets": [
+    "res://assets/shared/materials/car01kmh.tres"
+   ]
+  },
+  {
+   "node": "Car01Car01kmh",
+   "script": "meterscript.cs",
+   "field": "OnM",
+   "assets": [
+    "res://assets/items/pickupable/parts/car01/car01_car01kmh/car01kmhon.tres"
+   ]
+  },
+  {
+   "node": "Car01Car01kmh",
+   "script": "pickupable.cs",
+   "field": "invImg",
+   "assets": [
+    "res://assets/items/pickupable/parts/car01/car01_car01kmh/dashboardcar01.png"
+   ]
+  },
+  {
+   "node": "Car01Car01kmh",
+   "script": "pickupable.cs",
+   "field": "collideSound",
+   "assets": [
+    "res://assets/shared/sounds/collide06.ogg"
+   ]
+  },
+  {
+   "node": "Car01Car01kmh",
+   "script": "forgoszamlap.cs",
+   "field": "szamok",
+   "assets": [
+    "res://assets/items/pickupable/parts/_shared/kmh_szamlalo_don.tres",
+    "res://assets/shared/materials/kmh_szamlalo_doff.tres",
+    "res://assets/items/pickupable/parts/_shared/kmh_szamlalo_on.tres",
+    "res://assets/shared/materials/kmh_szamlalo_off.tres",
+    "res://assets/items/pickupable/parts/_shared/kmh_szamlalo_on.tres",
+    "res://assets/shared/materials/kmh_szamlalo_off.tres",
+    "res://assets/items/pickupable/parts/_shared/kmh_szamlalo_on.tres",
+    "res://assets/shared/materials/kmh_szamlalo_off.tres",
+    "res://assets/items/pickupable/parts/_shared/kmh_szamlalo_on.tres",
+    "res://assets/shared/materials/kmh_szamlalo_off.tres"
+   ]
+  }
+ ],
+ "other_refs": []
+}

@@ -1,0 +1,1215 @@
+{
+ "unity_source": "Assets/prefabs/pickupable/sunglasses.prefab",
+ "format": 2,
+ "note": "Resolved from Unity export. Nodes inside a nested prefab are listed only where they differ from it (\"override\"). Nodes inside a nested model (glb) are listed in full.",
+ "nodes": [
+  {
+   "path": "sunglasses",
+   "pos": [
+    43.3247147,
+    2.847,
+    68.0740051
+   ],
+   "rot": [
+    0,
+    -0.7071068,
+    0,
+    0.7071068
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "sunglasses/Collider",
+   "pos": [
+    0,
+    0,
+    0.0044
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "layer": "Glass",
+   "tag": "ContainsMetal",
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      0.126182616,
+      0.0483004153,
+      0.0205654446
+     ]
+    }
+   ]
+  },
+  {
+   "path": "sunglasses/Collider (1)",
+   "pos": [
+    0.0659,
+    0,
+    -0.057
+   ],
+   "rot": [
+    0.04891555,
+    0.672257066,
+    0.0445971526,
+    0.7373526
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "layer": "Glass",
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0.00253367424,
+      0
+     ],
+     "size": [
+      0.126182616,
+      0.0261631012,
+      0.008367515
+     ]
+    }
+   ]
+  },
+  {
+   "path": "sunglasses/Collider (2)",
+   "pos": [
+    -0.0659,
+    0,
+    -0.057
+   ],
+   "rot": [
+    0.048919,
+    -0.672256649,
+    -0.0445953868,
+    0.737352848
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "layer": "Glass",
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0.00253367424,
+      0
+     ],
+     "size": [
+      0.126182616,
+      0.0261631012,
+      0.008367515
+     ]
+    }
+   ]
+  },
+  {
+   "path": "sunglasses/sunglasses01",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "instance_of": "res://assets/items/pickupable/sunglasses/sunglasses01.glb"
+  },
+  {
+   "path": "sunglasses/sunglasses01/frame 1",
+   "pos": [
+    -5.042832e-19,
+    0.0022710897,
+    -0.00109343859
+   ],
+   "rot": [
+    0.008974318,
+    8.660616e-24,
+    1.99269815e-18,
+    0.999959767
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "inside_instance": "sunglasses/sunglasses01",
+   "mesh": {
+    "glb": "res://assets/items/pickupable/sunglasses/sunglasses01.glb",
+    "node": "frame 1",
+    "unity_name": "frame 1",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/fem2.tres"
+   ]
+  },
+  {
+   "path": "sunglasses/sunglasses01/frame 2",
+   "pos": [
+    -5.042832e-19,
+    0.0022710897,
+    -0.00109343859
+   ],
+   "rot": [
+    0.008974318,
+    8.660616e-24,
+    1.99269815e-18,
+    0.999959767
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "inside_instance": "sunglasses/sunglasses01",
+   "mesh": {
+    "glb": "res://assets/items/pickupable/sunglasses/sunglasses01.glb",
+    "node": "frame 2",
+    "unity_name": "frame 2",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/darkmetal0_new.tres"
+   ]
+  },
+  {
+   "path": "sunglasses/sunglasses01/lens",
+   "pos": [
+    -5.042832e-19,
+    0.0022710897,
+    -0.00109343859
+   ],
+   "rot": [
+    0.008974318,
+    8.660616e-24,
+    1.99269815e-18,
+    0.999959767
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "active": false,
+   "inside_instance": "sunglasses/sunglasses01",
+   "mesh": {
+    "glb": "res://assets/items/pickupable/sunglasses/sunglasses01.glb",
+    "node": "lens",
+    "unity_name": "lens",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/sunglasses.tres"
+   ]
+  },
+  {
+   "path": "sunglasses/sunglasses01/lens (1)",
+   "pos": [
+    -5.042832e-19,
+    0.0022710897,
+    -0.00109343859
+   ],
+   "rot": [
+    0.008974318,
+    8.660616e-24,
+    1.99269815e-18,
+    0.999959767
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "active": false,
+   "inside_instance": "sunglasses/sunglasses01",
+   "mesh": {
+    "glb": "res://assets/items/pickupable/sunglasses/sunglasses01.glb",
+    "node": "lens",
+    "unity_name": "lens",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/items/pickupable/_shared/redsunglasses.tres"
+   ]
+  },
+  {
+   "path": "sunglasses/sunglasses01/lens (2)",
+   "pos": [
+    -5.042832e-19,
+    0.0022710897,
+    -0.00109343859
+   ],
+   "rot": [
+    0.008974318,
+    8.660616e-24,
+    1.99269815e-18,
+    0.999959767
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "active": false,
+   "inside_instance": "sunglasses/sunglasses01",
+   "mesh": {
+    "glb": "res://assets/items/pickupable/sunglasses/sunglasses01.glb",
+    "node": "lens",
+    "unity_name": "lens",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/items/pickupable/_shared/greensunglasses.tres"
+   ]
+  },
+  {
+   "path": "sunglasses/sunglasses01/lens (3)",
+   "pos": [
+    -5.042832e-19,
+    0.0022710897,
+    -0.00109343859
+   ],
+   "rot": [
+    0.008974318,
+    8.660616e-24,
+    1.99269815e-18,
+    0.999959767
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "active": false,
+   "inside_instance": "sunglasses/sunglasses01",
+   "mesh": {
+    "glb": "res://assets/items/pickupable/sunglasses/sunglasses01.glb",
+    "node": "lens",
+    "unity_name": "lens",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/items/pickupable/_shared/bluesunglasses.tres"
+   ]
+  },
+  {
+   "path": "sunglasses/sunglasses01/lens (4)",
+   "pos": [
+    -5.042832e-19,
+    0.0022710897,
+    -0.00109343859
+   ],
+   "rot": [
+    0.008974318,
+    8.660616e-24,
+    1.99269815e-18,
+    0.999959767
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "active": false,
+   "inside_instance": "sunglasses/sunglasses01",
+   "mesh": {
+    "glb": "res://assets/items/pickupable/sunglasses/sunglasses01.glb",
+    "node": "lens",
+    "unity_name": "lens",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/items/pickupable/_shared/yellowsunglasses.tres"
+   ]
+  },
+  {
+   "path": "sunglasses/sunglasses01/lens (5)",
+   "pos": [
+    -5.042832e-19,
+    0.0022710897,
+    -0.00109343859
+   ],
+   "rot": [
+    0.008974318,
+    8.660616e-24,
+    1.99269815e-18,
+    0.999959767
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "active": false,
+   "inside_instance": "sunglasses/sunglasses01",
+   "mesh": {
+    "glb": "res://assets/items/pickupable/sunglasses/sunglasses01.glb",
+    "node": "lens",
+    "unity_name": "lens",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/items/pickupable/_shared/orangesunglasses.tres"
+   ]
+  },
+  {
+   "path": "sunglasses/sunglasses02",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "instance_of": "res://assets/items/pickupable/sunglasses/sunglasses02.glb"
+  },
+  {
+   "path": "sunglasses/sunglasses02/frame",
+   "pos": [
+    0,
+    0,
+    -0.00119989924
+   ],
+   "rot": [
+    0.0480448045,
+    -1.55442073e-24,
+    1.06680871e-17,
+    0.9988452
+   ],
+   "scale": [
+    1,
+    0.99999994,
+    0.99999994
+   ],
+   "inside_instance": "sunglasses/sunglasses02",
+   "mesh": {
+    "glb": "res://assets/items/pickupable/sunglasses/sunglasses02.glb",
+    "node": "frame",
+    "unity_name": "frame",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/fem2.tres"
+   ]
+  },
+  {
+   "path": "sunglasses/sunglasses02/lens",
+   "pos": [
+    0,
+    -0.008291489,
+    -0.005708423
+   ],
+   "rot": [
+    0.0480448045,
+    -1.55442073e-24,
+    1.06680871e-17,
+    0.9988452
+   ],
+   "scale": [
+    1,
+    0.99999994,
+    0.99999994
+   ],
+   "active": false,
+   "inside_instance": "sunglasses/sunglasses02",
+   "mesh": {
+    "glb": "res://assets/items/pickupable/sunglasses/sunglasses02.glb",
+    "node": "lens",
+    "unity_name": "lens",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/sunglasses.tres"
+   ]
+  },
+  {
+   "path": "sunglasses/sunglasses02/lens (1)",
+   "pos": [
+    0,
+    -0.008291489,
+    -0.005708423
+   ],
+   "rot": [
+    0.0480448045,
+    -1.55442073e-24,
+    1.06680871e-17,
+    0.9988452
+   ],
+   "scale": [
+    1,
+    0.99999994,
+    0.99999994
+   ],
+   "active": false,
+   "inside_instance": "sunglasses/sunglasses02",
+   "mesh": {
+    "glb": "res://assets/items/pickupable/sunglasses/sunglasses02.glb",
+    "node": "lens",
+    "unity_name": "lens",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/items/pickupable/_shared/redsunglasses.tres"
+   ]
+  },
+  {
+   "path": "sunglasses/sunglasses02/lens (2)",
+   "pos": [
+    0,
+    -0.008291489,
+    -0.005708423
+   ],
+   "rot": [
+    0.0480448045,
+    -1.55442073e-24,
+    1.06680871e-17,
+    0.9988452
+   ],
+   "scale": [
+    1,
+    0.99999994,
+    0.99999994
+   ],
+   "active": false,
+   "inside_instance": "sunglasses/sunglasses02",
+   "mesh": {
+    "glb": "res://assets/items/pickupable/sunglasses/sunglasses02.glb",
+    "node": "lens",
+    "unity_name": "lens",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/items/pickupable/_shared/greensunglasses.tres"
+   ]
+  },
+  {
+   "path": "sunglasses/sunglasses02/lens (3)",
+   "pos": [
+    0,
+    -0.008291489,
+    -0.005708423
+   ],
+   "rot": [
+    0.0480448045,
+    -1.55442073e-24,
+    1.06680871e-17,
+    0.9988452
+   ],
+   "scale": [
+    1,
+    0.99999994,
+    0.99999994
+   ],
+   "active": false,
+   "inside_instance": "sunglasses/sunglasses02",
+   "mesh": {
+    "glb": "res://assets/items/pickupable/sunglasses/sunglasses02.glb",
+    "node": "lens",
+    "unity_name": "lens",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/items/pickupable/_shared/bluesunglasses.tres"
+   ]
+  },
+  {
+   "path": "sunglasses/sunglasses02/lens (4)",
+   "pos": [
+    0,
+    -0.008291489,
+    -0.005708423
+   ],
+   "rot": [
+    0.0480448045,
+    -1.55442073e-24,
+    1.06680871e-17,
+    0.9988452
+   ],
+   "scale": [
+    1,
+    0.99999994,
+    0.99999994
+   ],
+   "active": false,
+   "inside_instance": "sunglasses/sunglasses02",
+   "mesh": {
+    "glb": "res://assets/items/pickupable/sunglasses/sunglasses02.glb",
+    "node": "lens",
+    "unity_name": "lens",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/items/pickupable/_shared/yellowsunglasses.tres"
+   ]
+  },
+  {
+   "path": "sunglasses/sunglasses02/lens (5)",
+   "pos": [
+    0,
+    -0.008291489,
+    -0.005708423
+   ],
+   "rot": [
+    0.0480448045,
+    -1.55442073e-24,
+    1.06680871e-17,
+    0.9988452
+   ],
+   "scale": [
+    1,
+    0.99999994,
+    0.99999994
+   ],
+   "active": false,
+   "inside_instance": "sunglasses/sunglasses02",
+   "mesh": {
+    "glb": "res://assets/items/pickupable/sunglasses/sunglasses02.glb",
+    "node": "lens",
+    "unity_name": "lens",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/items/pickupable/_shared/orangesunglasses.tres"
+   ]
+  },
+  {
+   "path": "sunglasses/sunglasses03",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "instance_of": "res://assets/items/pickupable/sunglasses/sunglasses03.glb"
+  },
+  {
+   "path": "sunglasses/sunglasses03/frame",
+   "pos": [
+    0,
+    -0.008291489,
+    0.000185988945
+   ],
+   "rot": [
+    0.0480448045,
+    -1.55442073e-24,
+    1.06680871e-17,
+    0.9988452
+   ],
+   "scale": [
+    1,
+    0.99999994,
+    0.99999994
+   ],
+   "inside_instance": "sunglasses/sunglasses03",
+   "mesh": {
+    "glb": "res://assets/items/pickupable/sunglasses/sunglasses03.glb",
+    "node": "frame",
+    "unity_name": "frame",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/darkmetal0_new.tres"
+   ]
+  },
+  {
+   "path": "sunglasses/sunglasses03/lens",
+   "pos": [
+    0,
+    -0.008291489,
+    0.000185988945
+   ],
+   "rot": [
+    0.0480448045,
+    -1.55442073e-24,
+    1.06680871e-17,
+    0.9988452
+   ],
+   "scale": [
+    1,
+    0.99999994,
+    0.99999994
+   ],
+   "inside_instance": "sunglasses/sunglasses03",
+   "mesh": {
+    "glb": "res://assets/items/pickupable/sunglasses/sunglasses03.glb",
+    "node": "lens",
+    "unity_name": "lens",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/sunglasses.tres"
+   ]
+  },
+  {
+   "path": "sunglasses/sunglasses04",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "instance_of": "res://assets/items/pickupable/sunglasses/sunglasses04.glb"
+  },
+  {
+   "path": "sunglasses/sunglasses04/frame",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0.7071068,
+    0,
+    0,
+    0.7071067
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "inside_instance": "sunglasses/sunglasses04",
+   "mesh": {
+    "glb": "res://assets/items/pickupable/sunglasses/sunglasses04.glb",
+    "node": "frame",
+    "unity_name": "frame",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/items/pickupable/sunglasses/t3_keret.tres"
+   ]
+  },
+  {
+   "path": "sunglasses/sunglasses04/lens",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0.7071068,
+    0,
+    0,
+    0.7071067
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "active": false,
+   "inside_instance": "sunglasses/sunglasses04",
+   "mesh": {
+    "glb": "res://assets/items/pickupable/sunglasses/sunglasses04.glb",
+    "node": "lens",
+    "unity_name": "lens",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/items/pickupable/_shared/redsunglasses.tres"
+   ]
+  },
+  {
+   "path": "sunglasses/sunglasses04/lens (2)",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0.7071068,
+    0,
+    0,
+    0.7071067
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "active": false,
+   "inside_instance": "sunglasses/sunglasses04",
+   "mesh": {
+    "glb": "res://assets/items/pickupable/sunglasses/sunglasses04.glb",
+    "node": "lens",
+    "unity_name": "lens",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/items/pickupable/_shared/greensunglasses.tres"
+   ]
+  },
+  {
+   "path": "sunglasses/sunglasses04/lens (3)",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0.7071068,
+    0,
+    0,
+    0.7071067
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "active": false,
+   "inside_instance": "sunglasses/sunglasses04",
+   "mesh": {
+    "glb": "res://assets/items/pickupable/sunglasses/sunglasses04.glb",
+    "node": "lens",
+    "unity_name": "lens",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/items/pickupable/_shared/bluesunglasses.tres"
+   ]
+  },
+  {
+   "path": "sunglasses/sunglasses04/lens (4)",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0.7071068,
+    0,
+    0,
+    0.7071067
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "active": false,
+   "inside_instance": "sunglasses/sunglasses04",
+   "mesh": {
+    "glb": "res://assets/items/pickupable/sunglasses/sunglasses04.glb",
+    "node": "lens",
+    "unity_name": "lens",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/items/pickupable/_shared/yellowsunglasses.tres"
+   ]
+  },
+  {
+   "path": "sunglasses/sunglasses04/lens (5)",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0.7071068,
+    0,
+    0,
+    0.7071067
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "active": false,
+   "inside_instance": "sunglasses/sunglasses04",
+   "mesh": {
+    "glb": "res://assets/items/pickupable/sunglasses/sunglasses04.glb",
+    "node": "lens",
+    "unity_name": "lens",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/items/pickupable/_shared/orangesunglasses.tres"
+   ]
+  },
+  {
+   "path": "sunglasses/sunglasses05",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "instance_of": "res://assets/items/pickupable/sunglasses/sunglasses05.glb"
+  },
+  {
+   "path": "sunglasses/sunglasses05/frame",
+   "pos": [
+    0,
+    0,
+    0.0119353039
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "inside_instance": "sunglasses/sunglasses05",
+   "mesh": {
+    "glb": "res://assets/items/pickupable/sunglasses/sunglasses05.glb",
+    "node": "frame",
+    "unity_name": "frame",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/gold.tres"
+   ]
+  },
+  {
+   "path": "sunglasses/sunglasses05/lens",
+   "pos": [
+    -3.7252903e-09,
+    4.656613e-10,
+    0.0119353039
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "inside_instance": "sunglasses/sunglasses05",
+   "mesh": {
+    "glb": "res://assets/items/pickupable/sunglasses/sunglasses05.glb",
+    "node": "lens",
+    "unity_name": "lens",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/items/pickupable/_shared/redsunglasses.tres"
+   ]
+  },
+  {
+   "path": "sunglasses/PartConChild",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  }
+ ],
+ "script_fields": [
+  {
+   "node": "?/lens (2)",
+   "script": "szbglasscript.cs",
+   "field": "PP",
+   "assets": [
+    "unity:Assets/postprocessingprofiles/SunGlasses/Green.asset"
+   ]
+  },
+  {
+   "node": "?/lens (5)",
+   "script": "szbglasscript.cs",
+   "field": "PP",
+   "assets": [
+    "unity:Assets/postprocessingprofiles/SunGlasses/Orange.asset"
+   ]
+  },
+  {
+   "node": "?/lens (4)",
+   "script": "szbglasscript.cs",
+   "field": "PP",
+   "assets": [
+    "unity:Assets/postprocessingprofiles/SunGlasses/Yellow.asset"
+   ]
+  },
+  {
+   "node": "?/lens (5)",
+   "script": "szbglasscript.cs",
+   "field": "PP",
+   "assets": [
+    "unity:Assets/postprocessingprofiles/SunGlasses/Orange.asset"
+   ]
+  },
+  {
+   "node": "sunglasses/PartConChild",
+   "script": "partconditionscript.cs",
+   "field": "MatList",
+   "assets": [
+    "res://assets/shared/materials/fem2.tres",
+    "res://assets/shared/materials/darkmetal0_new.tres",
+    "res://assets/shared/materials/gold.tres"
+   ]
+  },
+  {
+   "node": "?/lens (2)",
+   "script": "szbglasscript.cs",
+   "field": "PP",
+   "assets": [
+    "unity:Assets/postprocessingprofiles/SunGlasses/Green.asset"
+   ]
+  },
+  {
+   "node": "?/lens (4)",
+   "script": "szbglasscript.cs",
+   "field": "PP",
+   "assets": [
+    "unity:Assets/postprocessingprofiles/SunGlasses/Yellow.asset"
+   ]
+  },
+  {
+   "node": "?/lens (3)",
+   "script": "szbglasscript.cs",
+   "field": "PP",
+   "assets": [
+    "unity:Assets/postprocessingprofiles/SunGlasses/Blue.asset"
+   ]
+  },
+  {
+   "node": "?/lens (1)",
+   "script": "szbglasscript.cs",
+   "field": "PP",
+   "assets": [
+    "unity:Assets/postprocessingprofiles/SunGlasses/Red.asset"
+   ]
+  },
+  {
+   "node": "?/lens (5)",
+   "script": "szbglasscript.cs",
+   "field": "PP",
+   "assets": [
+    "unity:Assets/postprocessingprofiles/SunGlasses/Orange.asset"
+   ]
+  },
+  {
+   "node": "?/lens (3)",
+   "script": "szbglasscript.cs",
+   "field": "PP",
+   "assets": [
+    "unity:Assets/postprocessingprofiles/SunGlasses/Blue.asset"
+   ]
+  },
+  {
+   "node": "?/lens (4)",
+   "script": "szbglasscript.cs",
+   "field": "PP",
+   "assets": [
+    "unity:Assets/postprocessingprofiles/SunGlasses/Yellow.asset"
+   ]
+  },
+  {
+   "node": "?/lens (3)",
+   "script": "szbglasscript.cs",
+   "field": "PP",
+   "assets": [
+    "unity:Assets/postprocessingprofiles/SunGlasses/Blue.asset"
+   ]
+  },
+  {
+   "node": "?/lens (1)",
+   "script": "szbglasscript.cs",
+   "field": "PP",
+   "assets": [
+    "unity:Assets/postprocessingprofiles/SunGlasses/Red.asset"
+   ]
+  },
+  {
+   "node": "?/lens (2)",
+   "script": "szbglasscript.cs",
+   "field": "PP",
+   "assets": [
+    "unity:Assets/postprocessingprofiles/SunGlasses/Green.asset"
+   ]
+  },
+  {
+   "node": "sunglasses",
+   "script": "pickupable.cs",
+   "field": "invImg",
+   "assets": [
+    "res://assets/items/pickupable/sunglasses/sunglasses.png"
+   ]
+  },
+  {
+   "node": "sunglasses",
+   "script": "pickupable.cs",
+   "field": "collideSound",
+   "assets": [
+    "res://assets/shared/sounds/collide06.ogg"
+   ]
+  },
+  {
+   "node": "sunglasses",
+   "script": "partconditionscript.cs",
+   "field": "MatList",
+   "assets": [
+    "res://assets/shared/materials/fem2.tres",
+    "res://assets/shared/materials/darkmetal0_new.tres",
+    "res://assets/shared/materials/gold.tres"
+   ]
+  },
+  {
+   "node": "?",
+   "script": "szbglasscript.cs",
+   "field": "PP",
+   "assets": [
+    "unity:Assets/postprocessingprofiles/SunGlasses/Black.asset"
+   ]
+  },
+  {
+   "node": "?",
+   "script": "szbglasscript.cs",
+   "field": "PP",
+   "assets": [
+    "unity:Assets/postprocessingprofiles/SunGlasses/Red.asset"
+   ]
+  },
+  {
+   "node": "?",
+   "script": "szbglasscript.cs",
+   "field": "PP",
+   "assets": [
+    "unity:Assets/postprocessingprofiles/SunGlasses/Black.asset"
+   ]
+  },
+  {
+   "node": "?",
+   "script": "szbglasscript.cs",
+   "field": "PP",
+   "assets": [
+    "unity:Assets/postprocessingprofiles/SunGlasses/Black.asset"
+   ]
+  },
+  {
+   "node": "?",
+   "script": "szbglasscript.cs",
+   "field": "PP",
+   "assets": [
+    "unity:Assets/postprocessingprofiles/SunGlasses/Red.asset"
+   ]
+  }
+ ],
+ "other_refs": []
+}

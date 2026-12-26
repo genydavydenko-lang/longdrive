@@ -1,0 +1,136 @@
+{
+ "unity_source": "Assets/prefabs/buildings/towers/Kereszt.prefab",
+ "format": 2,
+ "note": "Resolved from Unity export. Nodes inside a nested prefab are listed only where they differ from it (\"override\"). Nodes inside a nested model (glb) are listed in full.",
+ "nodes": [
+  {
+   "path": "Kereszt",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Kereszt/SZENTSZOBOR",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    -0.7071068,
+    0,
+    0,
+    0.7071067
+   ],
+   "scale": [
+    100,
+    100,
+    100
+   ],
+   "instance_of": "res://assets/items/buildings/towers/kereszt/szentszobor.glb",
+   "mesh": {
+    "glb": "res://assets/items/buildings/towers/kereszt/szentszobor.glb",
+    "node": "Cube_007",
+    "unity_name": "Cube.007",
+    "match": "normalized",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/surfaces/csernobilfal/csernobilfal.tres"
+   ],
+   "colliders": [
+    {
+     "type": "MeshCollider",
+     "enabled": true,
+     "trigger": false,
+     "convex": false,
+     "mesh": {
+      "glb": "res://assets/items/buildings/towers/kereszt/szentszobor.glb",
+      "node": "Cube_007",
+      "unity_name": "Cube.007",
+      "match": "normalized",
+      "submeshes": 1
+     }
+    }
+   ]
+  },
+  {
+   "path": "Kereszt/Impostor",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "mesh": {
+    "unity": "Assets/Impostors/Kereszt_Impostor.asset",
+    "unity_name": "Kereszt_Impostor"
+   },
+   "materials": [
+    "unity:Assets/Impostors/Kereszt_Impostor.asset"
+   ]
+  },
+  {
+   "path": "Kereszt/1Underground",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "instance_of": "res://assets/items/buildings/buildings_road_desert/1_underground/"
+  }
+ ],
+ "script_fields": [],
+ "other_refs": [
+  {
+   "node": "Kereszt",
+   "component": "AmplifyImpostor.cs",
+   "field": "m_data",
+   "assets": [
+    "unity:Assets/Impostors/Kereszt_Impostor.asset"
+   ]
+  },
+  {
+   "node": "?",
+   "component": "MeshCollider",
+   "field": "m_Mesh",
+   "assets": [
+    "res://assets/items/buildings/towers/kereszt/szentszobor.glb"
+   ]
+  }
+ ]
+}

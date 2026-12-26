@@ -1,0 +1,374 @@
+{
+ "unity_source": "Assets/prefabs/buildings/towers/ViztoronyPapa.prefab",
+ "format": 2,
+ "note": "Resolved from Unity export. Nodes inside a nested prefab are listed only where they differ from it (\"override\"). Nodes inside a nested model (glb) are listed in full.",
+ "nodes": [
+  {
+   "path": "ViztoronyPapa",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "ViztoronyPapa/ObjRemoveQuad",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    550,
+    100,
+    550
+   ],
+   "active": false,
+   "instance_of": "res://assets/items/obj_remove_quad/",
+   "mesh": {
+    "glb": "res://assets/shared/meshes/luk.glb",
+    "node": "Plane",
+    "unity_name": "Plane",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "unity:Resources/unity_builtin_extra"
+   ]
+  },
+  {
+   "path": "ViztoronyPapa/0viztoronyPapa",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "instance_of": "res://assets/items/buildings/_shared/0viztorony_papa.glb"
+  },
+  {
+   "path": "ViztoronyPapa/0viztoronyPapa/ViztoronyPapa",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    -0.7071068,
+    0,
+    0,
+    0.7071067
+   ],
+   "scale": [
+    100,
+    100,
+    100
+   ],
+   "inside_instance": "ViztoronyPapa/0viztoronyPapa",
+   "mesh": {
+    "glb": "res://assets/items/buildings/_shared/0viztorony_papa.glb",
+    "node": "ViztoronyPapa",
+    "unity_name": "ViztoronyPapa",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/house_wall.tres"
+   ],
+   "colliders": [
+    {
+     "type": "MeshCollider",
+     "enabled": true,
+     "trigger": false,
+     "convex": false,
+     "mesh": {
+      "glb": "res://assets/items/buildings/_shared/0viztorony_papa.glb",
+      "node": "ViztoronyPapa",
+      "unity_name": "ViztoronyPapa",
+      "match": "exact",
+      "submeshes": 1
+     }
+    }
+   ]
+  },
+  {
+   "path": "ViztoronyPapa/0viztoronyPapa/ViztoronyPapaAntenna",
+   "pos": [
+    -3.08562088,
+    39.5678024,
+    -3.91469479
+   ],
+   "rot": [
+    -0.7071068,
+    0,
+    0,
+    0.7071067
+   ],
+   "scale": [
+    100,
+    100,
+    100
+   ],
+   "tag": "Metal",
+   "inside_instance": "ViztoronyPapa/0viztoronyPapa",
+   "mesh": {
+    "glb": "res://assets/items/buildings/_shared/0viztorony_papa.glb",
+    "node": "ViztoronyPapaAntenna",
+    "unity_name": "ViztoronyPapaAntenna",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/fem5nemcsillog.tres"
+   ],
+   "colliders": [
+    {
+     "type": "MeshCollider",
+     "enabled": true,
+     "trigger": false,
+     "convex": false,
+     "mesh": {
+      "glb": "res://assets/items/buildings/_shared/0viztorony_papa.glb",
+      "node": "ViztoronyPapaAntenna",
+      "unity_name": "ViztoronyPapaAntenna",
+      "match": "exact",
+      "submeshes": 1
+     }
+    }
+   ]
+  },
+  {
+   "path": "ViztoronyPapa/Light",
+   "pos": [
+    -3.67,
+    49.848,
+    -7.338
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    0.399999976,
+    0.399999976,
+    0.399999976
+   ],
+   "mesh": {
+    "builtin": "Sphere"
+   },
+   "materials": [
+    "res://assets/shared/materials/light_red.tres"
+   ]
+  },
+  {
+   "path": "ViztoronyPapa/GrassDisplacement",
+   "pos": [
+    0,
+    0.55,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    9,
+    1,
+    9
+   ],
+   "layer": "displacement",
+   "mesh": {
+    "builtin": "Cylinder"
+   },
+   "materials": [
+    "res://assets/shared/materials/grass_displacement_red.tres"
+   ],
+   "cast_shadows": "Off"
+  },
+  {
+   "path": "ViztoronyPapa/Point Light",
+   "pos": [
+    0,
+    2.65800023,
+    -5.70900154
+   ],
+   "rot": [
+    2.98023224e-08,
+    -2.98023224e-08,
+    -0.7071068,
+    0.7071068
+   ],
+   "scale": [
+    0.100000165,
+    0.100000039,
+    0.100000121
+   ]
+  },
+  {
+   "path": "ViztoronyPapa/Point Light/Cube",
+   "pos": [
+    0,
+    0,
+    12.01
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "mesh": {
+    "builtin": "Cube"
+   },
+   "materials": [
+    "res://assets/shared/materials/izzo.tres"
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      1,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "path": "ViztoronyPapa/Csap",
+   "pos": [
+    0.002,
+    2.5,
+    -4.5225
+   ],
+   "rot": [
+    0,
+    0.998972356,
+    0,
+    0.04532416
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "instance_of": "res://assets/items/buildings/csap/"
+  },
+  {
+   "path": "ViztoronyPapa/Impostor",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "mesh": {
+    "unity": "Assets/Impostors/ViztoronyPapa_Impostor.asset",
+    "unity_name": "ViztoronyPapa_Impostor"
+   },
+   "materials": [
+    "unity:Assets/Impostors/ViztoronyPapa_Impostor.asset"
+   ]
+  },
+  {
+   "path": "ViztoronyPapa/1Underground",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "instance_of": "res://assets/items/buildings/buildings_road_desert/1_underground/"
+  }
+ ],
+ "script_fields": [],
+ "other_refs": [
+  {
+   "node": "ViztoronyPapa",
+   "component": "AmplifyImpostor.cs",
+   "field": "m_data",
+   "assets": [
+    "unity:Assets/Impostors/ViztoronyPapa_Impostor.asset"
+   ]
+  },
+  {
+   "node": "?",
+   "component": "MeshCollider",
+   "field": "m_Mesh",
+   "assets": [
+    "res://assets/items/buildings/_shared/0viztorony_papa.glb"
+   ]
+  },
+  {
+   "node": "?",
+   "component": "MeshCollider",
+   "field": "m_Mesh",
+   "assets": [
+    "res://assets/items/buildings/_shared/0viztorony_papa.glb"
+   ]
+  }
+ ]
+}

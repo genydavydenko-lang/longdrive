@@ -1,0 +1,800 @@
+{
+ "unity_source": "Assets/prefabs/pickupable/MetalDetector.prefab",
+ "format": 2,
+ "note": "Resolved from Unity export. Nodes inside a nested prefab are listed only where they differ from it (\"override\"). Nodes inside a nested model (glb) are listed in full.",
+ "nodes": [
+  {
+   "path": "MetalDetector",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "MetalDetector/metalDetector",
+   "pos": [
+    0,
+    0,
+    -0.25
+   ],
+   "rot": [
+    -0.3420201,
+    0,
+    0,
+    0.9396927
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "MetalDetector/metalDetector/BlueMetal",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "mesh": {
+    "glb": "res://assets/items/pickupable/metal_detector/metal_detector.glb",
+    "node": "BlueMetal",
+    "unity_name": "BlueMetal",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/items/pickupable/metal_detector/metal_blue_kek.tres"
+   ]
+  },
+  {
+   "path": "MetalDetector/metalDetector/Cable",
+   "pos": [
+    -1.52328127e-07,
+    0.016365353,
+    0.233924478
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "mesh": {
+    "glb": "res://assets/items/pickupable/metal_detector/metal_detector.glb",
+    "node": "Cable",
+    "unity_name": "Cable",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/wire_red.tres"
+   ]
+  },
+  {
+   "path": "MetalDetector/metalDetector/DarkMetal",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "mesh": {
+    "glb": "res://assets/items/pickupable/metal_detector/metal_detector.glb",
+    "node": "DarkMetal",
+    "unity_name": "DarkMetal",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/darkmetal2_middle.tres"
+   ]
+  },
+  {
+   "path": "MetalDetector/metalDetector/Gold",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "mesh": {
+    "glb": "res://assets/items/pickupable/metal_detector/metal_detector.glb",
+    "node": "Gold",
+    "unity_name": "Gold",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/goldmetal.tres"
+   ]
+  },
+  {
+   "path": "MetalDetector/metalDetector/GoldRacs",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "mesh": {
+    "glb": "res://assets/items/pickupable/metal_detector/metal_detector.glb",
+    "node": "GoldRacs",
+    "unity_name": "GoldRacs",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/items/pickupable/metal_detector/gold_bar_fence_racs.tres"
+   ]
+  },
+  {
+   "path": "MetalDetector/metalDetector/Knob",
+   "pos": [
+    -0.0445336848,
+    0.06451427,
+    -0.03342305
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "active": false,
+   "mesh": {
+    "glb": "res://assets/items/pickupable/metal_detector/metal_detector.glb",
+    "node": "Knob",
+    "unity_name": "Knob",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/darkmetal0_new.tres"
+   ]
+  },
+  {
+   "path": "MetalDetector/metalDetector/Metal",
+   "pos": [
+    2.08432125e-14,
+    4.47034836e-08,
+    -1.1920929e-07
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "mesh": {
+    "glb": "res://assets/items/pickupable/metal_detector/metal_detector.glb",
+    "node": "Metal",
+    "unity_name": "Metal",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/items/pickupable/_shared/oh_metalsilverrust.tres"
+   ]
+  },
+  {
+   "path": "MetalDetector/metalDetector/Plexi",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "mesh": {
+    "glb": "res://assets/items/pickupable/metal_detector/metal_detector.glb",
+    "node": "Plexi",
+    "unity_name": "Plexi",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/pleximaterial.tres"
+   ],
+   "cast_shadows": "Off"
+  },
+  {
+   "path": "MetalDetector/metalDetector/On",
+   "pos": [
+    -0.04453368,
+    0.06451427,
+    -0.1
+   ],
+   "rot": [
+    0,
+    0.2588191,
+    0,
+    0.9659258
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "MetalDetector/metalDetector/Off",
+   "pos": [
+    -0.04453368,
+    0.06451427,
+    -0.1
+   ],
+   "rot": [
+    0,
+    -0.258818567,
+    0,
+    0.965926
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "MetalDetector/metalDetector/KnobOnOff",
+   "pos": [
+    -0.04453368,
+    0.06451427,
+    -0.1
+   ],
+   "rot": [
+    0,
+    -0.258818567,
+    0,
+    0.965926
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "mesh": {
+    "glb": "res://assets/items/pickupable/metal_detector/metal_detector.glb",
+    "node": "Knob",
+    "unity_name": "Knob",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/darkmetal0_new.tres"
+   ]
+  },
+  {
+   "path": "MetalDetector/metalDetector/KnobRange",
+   "pos": [
+    -0.04453368,
+    0.06451427,
+    -0.04
+   ],
+   "rot": [
+    0,
+    -0.258818567,
+    0,
+    0.965926
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "mesh": {
+    "glb": "res://assets/items/pickupable/metal_detector/metal_detector.glb",
+    "node": "Knob",
+    "unity_name": "Knob",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/darkmetal0_new.tres"
+   ]
+  },
+  {
+   "path": "MetalDetector/metalDetector/KnobVolume",
+   "pos": [
+    0.04453368,
+    0.06451427,
+    -0.1
+   ],
+   "rot": [
+    0,
+    -0.258818567,
+    0,
+    0.965926
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "mesh": {
+    "glb": "res://assets/items/pickupable/metal_detector/metal_detector.glb",
+    "node": "Knob",
+    "unity_name": "Knob",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/darkmetal0_new.tres"
+   ]
+  },
+  {
+   "path": "MetalDetector/metalDetector/Szamlap",
+   "pos": [
+    7.10542736e-15,
+    -7.450581e-09,
+    -1.49011612e-08
+   ],
+   "rot": [
+    -0.130526215,
+    0,
+    0,
+    0.9914449
+   ],
+   "scale": [
+    1,
+    0.9999999,
+    0.9999999
+   ],
+   "mesh": {
+    "glb": "res://assets/items/pickupable/metal_detector/metal_detector.glb",
+    "node": "Szamlap",
+    "unity_name": "Szamlap",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/items/pickupable/metal_detector/metal_detectorkmh.tres"
+   ]
+  },
+  {
+   "path": "MetalDetector/metalDetector/Mutato",
+   "pos": [
+    0,
+    0.06911385,
+    0.104995504
+   ],
+   "rot": [
+    -0.130526215,
+    0,
+    0,
+    0.9914449
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "MetalDetector/metalDetector/Mutato/Cube",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "mesh": {
+    "glb": "res://assets/items/pickupable/metal_detector/metal_detector.glb",
+    "node": "Cube",
+    "unity_name": "Cube",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/mutato_white.tres"
+   ]
+  },
+  {
+   "path": "MetalDetector/metalDetector/RH",
+   "pos": [
+    0.01,
+    0.1,
+    0.005656868
+   ],
+   "rot": [
+    0.539965868,
+    0.456548929,
+    -0.456548929,
+    0.539965868
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "MetalDetector/metalDetector/Collider",
+   "pos": [
+    0,
+    0.00127279246,
+    0
+   ],
+   "rot": [
+    -0.707106769,
+    0,
+    0,
+    0.7071069
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Metal",
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      0.15,
+      0.4,
+      0.125
+     ]
+    }
+   ]
+  },
+  {
+   "path": "MetalDetector/metalDetector/Collider",
+   "pos": [
+    0,
+    -0.0799030662,
+    0.467397571
+   ],
+   "rot": [
+    -0.707106769,
+    0,
+    0,
+    0.7071069
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Metal",
+   "colliders": [
+    {
+     "type": "CapsuleCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      -0.08332306,
+      -1.47956856e-16
+     ],
+     "radius": 0.015,
+     "height": 1.00359142,
+     "direction": 1
+    }
+   ]
+  },
+  {
+   "path": "MetalDetector/metalDetector/Collider (1)",
+   "pos": [
+    0,
+    -0.0776,
+    1.054
+   ],
+   "rot": [
+    -0.382683426,
+    0,
+    0,
+    0.923879564
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Metal",
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      0.2,
+      0.03,
+      0.2
+     ]
+    }
+   ]
+  },
+  {
+   "path": "MetalDetector/metalDetector/Collider (2)",
+   "pos": [
+    0,
+    -0.0776,
+    1.054
+   ],
+   "rot": [
+    -0.353553385,
+    0.353553385,
+    -0.1464466,
+    0.8535535
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Metal",
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      0.2,
+      0.03,
+      0.2
+     ]
+    }
+   ]
+  },
+  {
+   "path": "MetalDetector/metalDetector/TurnOnOff",
+   "pos": [
+    0,
+    0.081,
+    -0.07460001
+   ],
+   "rot": [
+    -0.707106769,
+    0,
+    0,
+    0.7071069
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "layer": "ray",
+   "tag": "Metal",
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      1.124204e-09,
+      -0.00377220288
+     ],
+     "size": [
+      0.148596883,
+      0.148198992,
+      0.0381115
+     ]
+    }
+   ]
+  },
+  {
+   "path": "MetalDetector/metalDetector/DetectorTransform",
+   "pos": [
+    0,
+    -0.0863,
+    1.0596
+   ],
+   "rot": [
+    0.382683426,
+    0,
+    0,
+    0.923879564
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "MetalDetector/metalDetector/MetalDetectorAudioSource",
+   "pos": [
+    0,
+    0.0053,
+    -0.1388
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "MetalDetector/metalDetector/Stimul",
+   "pos": [
+    0,
+    -0.0107591078,
+    -0.07429834
+   ],
+   "rot": [
+    0.3420201,
+    0,
+    0,
+    0.9396927
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "layer": "stimul",
+   "instance_of": "res://assets/items/stimul/",
+   "colliders": [
+    {
+     "type": "SphereCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "radius": 0.2
+    }
+   ]
+  }
+ ],
+ "script_fields": [
+  {
+   "node": "MetalDetector",
+   "script": "pickupable.cs",
+   "field": "invImg",
+   "assets": [
+    "res://assets/items/pickupable/metal_detector/metaldetectoricon.png"
+   ]
+  },
+  {
+   "node": "MetalDetector",
+   "script": "pickupable.cs",
+   "field": "collideSound",
+   "assets": [
+    "res://assets/shared/sounds/collide06.ogg"
+   ]
+  },
+  {
+   "node": "MetalDetector/metalDetector/TurnOnOff",
+   "script": "usablescript.cs",
+   "field": "turnClips",
+   "assets": [
+    "res://assets/shared/sounds/radiobutton.ogg"
+   ]
+  }
+ ],
+ "other_refs": [
+  {
+   "node": "MetalDetector/metalDetector/MetalDetectorAudioSource",
+   "component": "AudioSource",
+   "field": "OutputAudioMixerGroup",
+   "assets": [
+    "unity:Assets/Mixer.mixer"
+   ]
+  },
+  {
+   "node": "MetalDetector/metalDetector/MetalDetectorAudioSource",
+   "component": "AudioSource",
+   "field": "m_audioClip",
+   "assets": [
+    "res://assets/items/pickupable/metal_detector/metal_detector_sound.ogg"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,300 @@
+{
+ "unity_source": "Assets/prefabs/pickupable/Book.prefab",
+ "format": 2,
+ "note": "Resolved from Unity export. Nodes inside a nested prefab are listed only where they differ from it (\"override\"). Nodes inside a nested model (glb) are listed in full.",
+ "nodes": [
+  {
+   "path": "Book",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Metal"
+  },
+  {
+   "path": "Book/book",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Wood",
+   "instance_of": "res://assets/items/pickupable/book/book.glb",
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      0.140517026,
+      0.200359121,
+      0.05037677
+     ]
+    }
+   ]
+  },
+  {
+   "path": "Book/book/Cover",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "inside_instance": "Book/book",
+   "mesh": {
+    "glb": "res://assets/items/pickupable/book/book.glb",
+    "node": "Cover",
+    "unity_name": "Cover",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/items/pickupable/book/book_cover_5.tres"
+   ]
+  },
+  {
+   "path": "Book/book/Pages",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "inside_instance": "Book/book",
+   "mesh": {
+    "glb": "res://assets/items/pickupable/book/book.glb",
+    "node": "Pages",
+    "unity_name": "Pages",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/items/pickupable/book/book_pages.tres"
+   ]
+  },
+  {
+   "path": "Book/book/SomethingDown",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "inside_instance": "Book/book",
+   "mesh": {
+    "glb": "res://assets/items/pickupable/book/book.glb",
+    "node": "SomethingDown",
+    "unity_name": "SomethingDown",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/items/pickupable/book/book_cover_5.tres"
+   ]
+  },
+  {
+   "path": "Book/book/SomethingUp",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "inside_instance": "Book/book",
+   "mesh": {
+    "glb": "res://assets/items/pickupable/book/book.glb",
+    "node": "SomethingUp",
+    "unity_name": "SomethingUp",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/items/pickupable/book/book_cover_3.tres"
+   ]
+  },
+  {
+   "path": "Book/RandomCover",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Book/RandomSomethingUp",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Book/RandomSomethingDown",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  }
+ ],
+ "script_fields": [
+  {
+   "node": "Book/RandomSomethingDown",
+   "script": "randomTypeSelector.cs",
+   "field": "tipusok",
+   "assets": [
+    "res://assets/items/pickupable/book/book_cover.tres",
+    "res://assets/items/pickupable/book/book_cover_1.tres",
+    "res://assets/items/pickupable/book/book_cover_2.tres",
+    "res://assets/items/pickupable/book/book_cover_3.tres",
+    "res://assets/items/pickupable/book/book_cover_4.tres",
+    "res://assets/items/pickupable/book/book_cover_5.tres"
+   ]
+  },
+  {
+   "node": "Book",
+   "script": "pickupable.cs",
+   "field": "invImg",
+   "assets": [
+    "res://assets/items/pickupable/book/bookinvimg.png"
+   ]
+  },
+  {
+   "node": "Book",
+   "script": "pickupable.cs",
+   "field": "collideSound",
+   "assets": [
+    "res://assets/shared/sounds/blood01.ogg"
+   ]
+  },
+  {
+   "node": "Book/RandomCover",
+   "script": "randomTypeSelector.cs",
+   "field": "tipusok",
+   "assets": [
+    "res://assets/items/pickupable/book/book_cover.tres",
+    "res://assets/items/pickupable/book/book_cover_1.tres",
+    "res://assets/items/pickupable/book/book_cover_2.tres",
+    "res://assets/items/pickupable/book/book_cover_3.tres",
+    "res://assets/items/pickupable/book/book_cover_4.tres",
+    "res://assets/items/pickupable/book/book_cover_5.tres"
+   ]
+  },
+  {
+   "node": "Book/RandomSomethingUp",
+   "script": "randomTypeSelector.cs",
+   "field": "tipusok",
+   "assets": [
+    "res://assets/items/pickupable/book/book_cover.tres",
+    "res://assets/items/pickupable/book/book_cover_1.tres",
+    "res://assets/items/pickupable/book/book_cover_2.tres",
+    "res://assets/items/pickupable/book/book_cover_3.tres",
+    "res://assets/items/pickupable/book/book_cover_4.tres",
+    "res://assets/items/pickupable/book/book_cover_5.tres"
+   ]
+  }
+ ],
+ "other_refs": []
+}

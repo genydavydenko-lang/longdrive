@@ -1,0 +1,1731 @@
+{
+ "unity_source": "Assets/prefabs/csonti (1).prefab",
+ "format": 2,
+ "note": "Resolved from Unity export. Nodes inside a nested prefab are listed only where they differ from it (\"override\"). Nodes inside a nested model (glb) are listed in full.",
+ "nodes": [
+  {
+   "path": "csonti (1)",
+   "pos": [
+    -0.3,
+    1.189,
+    -0.063
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "csonti (1)/arm.001",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    -0.7071068,
+    0,
+    0,
+    0.7071067
+   ],
+   "scale": [
+    100,
+    100,
+    100
+   ],
+   "mesh": {
+    "glb": "res://assets/items/csonti_1/csonti_1.glb",
+    "node": "arm_001",
+    "unity_name": "arm.001",
+    "match": "parent node (mesh is its child)",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/surfaces/csernobilfal/csernobilfal.tres"
+   ]
+  },
+  {
+   "path": "csonti (1)/Armature",
+   "pos": [
+    0,
+    0.08454612,
+    0
+   ],
+   "rot": [
+    -0.7071068,
+    0,
+    0,
+    0.7071067
+   ],
+   "scale": [
+    100,
+    100,
+    100
+   ]
+  },
+  {
+   "path": "csonti (1)/Armature/head",
+   "pos": [
+    -3.741105e-19,
+    -0.000579293468,
+    0.00648046657
+   ],
+   "rot": [
+    0.2935972,
+    -1.02183375e-17,
+    -5.772897e-17,
+    0.9559293
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliders": [
+    {
+     "type": "SphereCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0.0003,
+      0.0003
+     ],
+     "radius": 0.0012
+    }
+   ]
+  },
+  {
+   "path": "csonti (1)/Armature/head/Bone.012",
+   "pos": [
+    2.03942466e-19,
+    0.000250462443,
+    -0.000389429246
+   ],
+   "rot": [
+    -0.553914964,
+    9.92504354e-08,
+    -6.603178e-08,
+    0.832573235
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "csonti (1)/Armature/head/Bone.012/Bone.012_end",
+   "pos": [
+    0,
+    0.0008497305,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "csonti (1)/Armature/head/Bone.012/Cube.003",
+   "pos": [
+    1.40650225e-09,
+    0.00403258437,
+    -0.00589930126
+   ],
+   "rot": [
+    0.285062224,
+    -1.14263145e-07,
+    3.398205e-08,
+    0.958509
+   ],
+   "scale": [
+    1,
+    1.00000012,
+    1.00000024
+   ],
+   "mesh": {
+    "glb": "res://assets/items/csonti_1/csonti_1.glb",
+    "node": "arm_0022",
+    "unity_name": "Cube.003",
+    "match": "normalized",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/surfaces/csernobilfal/csernobilfal.tres"
+   ]
+  },
+  {
+   "path": "csonti (1)/Armature/head/Circle",
+   "pos": [
+    4.119141e-19,
+    -0.00363273872,
+    -0.0063881157
+   ],
+   "rot": [
+    -0.2935972,
+    1.02183416e-17,
+    5.772897e-17,
+    0.9559293
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "mesh": {
+    "glb": "res://assets/items/csonti_1/csonti_1.glb",
+    "node": "Circle2",
+    "unity_name": "Circle",
+    "match": "dedup suffix",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/surfaces/csernobilfal/csernobilfal.tres"
+   ]
+  },
+  {
+   "path": "csonti (1)/Armature/kneeIK.L",
+   "pos": [
+    0.000869006966,
+    0.005234832,
+    -0.00502899336
+   ],
+   "rot": [
+    2.76929146e-08,
+    0.987578869,
+    -1.74059565e-07,
+    -0.157124236
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "csonti (1)/Armature/kneeIK.L/kneeIK.L_end",
+   "pos": [
+    0,
+    0.00169092359,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "csonti (1)/Armature/kneeIK.R",
+   "pos": [
+    -0.000869006966,
+    0.005234832,
+    -0.00502899336
+   ],
+   "rot": [
+    -2.76929146e-08,
+    0.987578869,
+    -1.74059565e-07,
+    0.157124236
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "csonti (1)/Armature/kneeIK.R/kneeIK.R_end",
+   "pos": [
+    0,
+    0.00169092359,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "csonti (1)/Armature/spine1",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0.7523771,
+    -1.0396623e-17,
+    1.03966214e-17,
+    0.658732653
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      -2.85217538e-08,
+      0.0006067732,
+      0.000161764328
+     ],
+     "size": [
+      0.0031009675,
+      0.00176860113,
+      0.00248093624
+     ]
+    }
+   ]
+  },
+  {
+   "path": "csonti (1)/Armature/spine1/arm.005",
+   "pos": [
+    -2.48071417e-20,
+    -0.0008380471,
+    0.000111721434
+   ],
+   "rot": [
+    -0.7523771,
+    1.03966238e-17,
+    -1.03966247e-17,
+    0.658732653
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "mesh": {
+    "glb": "res://assets/items/csonti_1/csonti_1.glb",
+    "node": "arm_0052",
+    "unity_name": "arm.005",
+    "match": "dedup suffix",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/surfaces/csernobilfal/csernobilfal.tres"
+   ]
+  },
+  {
+   "path": "csonti (1)/Armature/spine1/spine2",
+   "pos": [
+    5.266814e-27,
+    0.00149107364,
+    0
+   ],
+   "rot": [
+    0.0282184817,
+    9.723593e-17,
+    9.723589e-17,
+    0.9996018
+   ],
+   "scale": [
+    1,
+    0.99999994,
+    1
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      -2.85217538e-08,
+      0.00159967691,
+      0.000211394159
+     ],
+     "size": [
+      0.0031009675,
+      0.00319935242,
+      0.002473443
+     ]
+    }
+   ]
+  },
+  {
+   "path": "csonti (1)/Armature/spine1/spine2/arm.010",
+   "pos": [
+    -5.11461541e-19,
+    -0.00231910916,
+    0.000242939772
+   ],
+   "rot": [
+    -0.770666,
+    1.92046969e-17,
+    -1.47896413e-16,
+    0.6372393
+   ],
+   "scale": [
+    1,
+    1,
+    1.00000012
+   ],
+   "mesh": {
+    "glb": "res://assets/items/csonti_1/csonti_1.glb",
+    "node": "arm_0102",
+    "unity_name": "arm.010",
+    "match": "dedup suffix",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/surfaces/csernobilfal/csernobilfal.tres"
+   ]
+  },
+  {
+   "path": "csonti (1)/Armature/spine1/spine2/Bone.010",
+   "pos": [
+    8.845756e-19,
+    0.00390479085,
+    5.2962012e-05
+   ],
+   "rot": [
+    -0.306515664,
+    -7.687507e-17,
+    -1.30649221e-16,
+    0.9518657
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "csonti (1)/Armature/spine1/spine2/Bone.010/Bone.010_end",
+   "pos": [
+    0,
+    0.000849730568,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "csonti (1)/Armature/spine1/spine2/led.L",
+   "pos": [
+    0.00104125356,
+    -0.00174753054,
+    0.000422798126
+   ],
+   "rot": [
+    -0.2871927,
+    0.0852564052,
+    0.9539971,
+    -0.0118858311
+   ],
+   "scale": [
+    1,
+    1.00000036,
+    1.0000006
+   ],
+   "colliders": [
+    {
+     "type": "CapsuleCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0.0023574743,
+      0
+     ],
+     "radius": 0.00141448458,
+     "height": 0.00471494859,
+     "direction": 1
+    }
+   ]
+  },
+  {
+   "path": "csonti (1)/Armature/spine1/spine2/led.L/calf.L",
+   "pos": [
+    1.02445483e-10,
+    0.00471495,
+    4.07453619e-11
+   ],
+   "rot": [
+    0.02973271,
+    0.00138070853,
+    0.0210392866,
+    0.9993355
+   ],
+   "scale": [
+    1.00000024,
+    1.00000012,
+    1.00000036
+   ],
+   "colliders": [
+    {
+     "type": "CapsuleCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0.002084113,
+      0
+     ],
+     "radius": 0.00104205648,
+     "height": 0.004168226,
+     "direction": 1
+    }
+   ]
+  },
+  {
+   "path": "csonti (1)/Armature/spine1/spine2/led.L/calf.L/arm.004",
+   "pos": [
+    0.0008753568,
+    -0.004181109,
+    0.000145838785
+   ],
+   "rot": [
+    -0.05740109,
+    -0.686410248,
+    0.7224306,
+    -0.0603339076
+   ],
+   "scale": [
+    0.9999999,
+    0.9999988,
+    0.9999995
+   ],
+   "mesh": {
+    "glb": "res://assets/items/csonti_1/csonti_1.glb",
+    "node": "arm_0042",
+    "unity_name": "arm.004",
+    "match": "dedup suffix",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/surfaces/csernobilfal/csernobilfal.tres"
+   ]
+  },
+  {
+   "path": "csonti (1)/Armature/spine1/spine2/led.L/calf.L/calf.L_end",
+   "pos": [
+    0,
+    0.00416822825,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "csonti (1)/Armature/spine1/spine2/led.L/calf.L/heelIK.L",
+   "pos": [
+    0,
+    0.00416823151,
+    0
+   ],
+   "rot": [
+    0.6228772,
+    -0.106495835,
+    0.291410238,
+    0.718166232
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "csonti (1)/Armature/spine1/spine2/led.L/calf.L/heelIK.L/foot.L",
+   "pos": [
+    4.66547634e-10,
+    2.02932282e-10,
+    -6.034162e-10
+   ],
+   "rot": [
+    0.795305967,
+    -0.166214272,
+    0.5683957,
+    -0.129567057
+   ],
+   "scale": [
+    1,
+    1.00000012,
+    1.00000012
+   ]
+  },
+  {
+   "path": "csonti (1)/Armature/spine1/spine2/led.L/calf.L/heelIK.L/foot.L/foot.L_end",
+   "pos": [
+    0,
+    0.00182280131,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "csonti (1)/Armature/spine1/spine2/led.L/calf.L/heelIK.L/foot.L/lower arm1.007",
+   "pos": [
+    0.00687098131,
+    -0.00271570915,
+    -0.003989181
+   ],
+   "rot": [
+    0.181951046,
+    0.863756359,
+    -0.106341608,
+    0.4577229
+   ],
+   "scale": [
+    1.00000012,
+    0.9999998,
+    1
+   ],
+   "mesh": {
+    "glb": "res://assets/items/csonti_1/csonti_1.glb",
+    "node": "lower arm1_0072",
+    "unity_name": "lower arm1.007",
+    "match": "dedup suffix",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/surfaces/csernobilfal/csernobilfal.tres"
+   ]
+  },
+  {
+   "path": "csonti (1)/Armature/spine1/spine2/led.L/Cube.005",
+   "pos": [
+    0.00105063885,
+    0.0005731559,
+    -0.000104449427
+   ],
+   "rot": [
+    0.0437176861,
+    0.7087249,
+    -0.700351655,
+    0.07283828
+   ],
+   "scale": [
+    1.00000024,
+    0.9999992,
+    0.9999999
+   ],
+   "mesh": {
+    "glb": "res://assets/items/csonti_1/csonti_1.glb",
+    "node": "lower arm1_0042",
+    "unity_name": "Cube.005",
+    "match": "normalized",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/surfaces/csernobilfal/csernobilfal.tres"
+   ]
+  },
+  {
+   "path": "csonti (1)/Armature/spine1/spine2/led.R",
+   "pos": [
+    -0.00104125356,
+    -0.00174753054,
+    0.000422798126
+   ],
+   "rot": [
+    0.286361843,
+    0.08527561,
+    0.9542464,
+    0.01178436
+   ],
+   "scale": [
+    1,
+    1.00000036,
+    1.00000072
+   ],
+   "colliders": [
+    {
+     "type": "CapsuleCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0.00235747546,
+      0
+     ],
+     "radius": 0.00141448528,
+     "height": 0.004714951,
+     "direction": 1
+    }
+   ]
+  },
+  {
+   "path": "csonti (1)/Armature/spine1/spine2/led.R/calf.R",
+   "pos": [
+    -1.11758706e-10,
+    0.004714951,
+    1.74622979e-12
+   ],
+   "rot": [
+    0.0297327116,
+    -0.00138069282,
+    -0.0210392848,
+    0.9993355
+   ],
+   "scale": [
+    1.00000024,
+    1.00000012,
+    1.00000036
+   ],
+   "colliders": [
+    {
+     "type": "CapsuleCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0.00208411412,
+      0
+     ],
+     "radius": 0.00104205706,
+     "height": 0.00416822825,
+     "direction": 1
+    }
+   ]
+  },
+  {
+   "path": "csonti (1)/Armature/spine1/spine2/led.R/calf.R/arm.007",
+   "pos": [
+    -0.0008754183,
+    -0.004181135,
+    0.00014366649
+   ],
+   "rot": [
+    0.057049,
+    -0.686521649,
+    0.722382963,
+    0.0599697232
+   ],
+   "scale": [
+    1.00000179,
+    0.9999683,
+    0.9999987
+   ],
+   "mesh": {
+    "glb": "res://assets/items/csonti_1/csonti_1.glb",
+    "node": "arm_0072",
+    "unity_name": "arm.007",
+    "match": "dedup suffix",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/surfaces/csernobilfal/csernobilfal.tres"
+   ]
+  },
+  {
+   "path": "csonti (1)/Armature/spine1/spine2/led.R/calf.R/calf.R_end",
+   "pos": [
+    0,
+    0.00416822825,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "csonti (1)/Armature/spine1/spine2/led.R/calf.R/heelIK.R",
+   "pos": [
+    0,
+    0.00416823244,
+    0
+   ],
+   "rot": [
+    0.623142958,
+    0.105892628,
+    -0.290843755,
+    0.7182545
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "csonti (1)/Armature/spine1/spine2/led.R/calf.R/heelIK.R/foot.R",
+   "pos": [
+    -4.66547634e-10,
+    2.02932282e-10,
+    -6.034162e-10
+   ],
+   "rot": [
+    0.795305967,
+    0.166214272,
+    -0.5683957,
+    -0.129567057
+   ],
+   "scale": [
+    1,
+    1.00000012,
+    1.00000012
+   ]
+  },
+  {
+   "path": "csonti (1)/Armature/spine1/spine2/led.R/calf.R/heelIK.R/foot.R/foot.R_end",
+   "pos": [
+    0,
+    0.00182280131,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "csonti (1)/Armature/spine1/spine2/led.R/calf.R/heelIK.R/foot.R/lower arm1.053",
+   "pos": [
+    -0.00687097758,
+    -0.002715718,
+    -0.00398918
+   ],
+   "rot": [
+    -0.181951046,
+    0.863756359,
+    -0.106341608,
+    -0.4577229
+   ],
+   "scale": [
+    1.00000012,
+    0.9999998,
+    1
+   ],
+   "mesh": {
+    "glb": "res://assets/items/csonti_1/csonti_1.glb",
+    "node": "lower arm1_0532",
+    "unity_name": "lower arm1.053",
+    "match": "dedup suffix",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/surfaces/csernobilfal/csernobilfal.tres"
+   ]
+  },
+  {
+   "path": "csonti (1)/Armature/spine1/spine2/led.R/Cube",
+   "pos": [
+    -0.00106098922,
+    0.0005758142,
+    -0.000103757935
+   ],
+   "rot": [
+    -0.0424468555,
+    0.7086342,
+    -0.700466633,
+    -0.07336537
+   ],
+   "scale": [
+    1.00000155,
+    0.999968231,
+    0.999999046
+   ],
+   "mesh": {
+    "glb": "res://assets/items/csonti_1/csonti_1.glb",
+    "node": "Cube2",
+    "unity_name": "Cube",
+    "match": "dedup suffix",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/surfaces/csernobilfal/csernobilfal.tres"
+   ]
+  },
+  {
+   "path": "csonti (1)/Armature/spine1/spine2/shoulder.L",
+   "pos": [
+    0.000442305784,
+    0.00253845751,
+    0.0006667366
+   ],
+   "rot": [
+    -0.0195126235,
+    0.403635383,
+    -0.520427167,
+    0.752232254
+   ],
+   "scale": [
+    1.00000012,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "csonti (1)/Armature/spine1/spine2/shoulder.L/arm.L",
+   "pos": [
+    -5.58793532e-11,
+    0.00144442916,
+    1.49011609e-10
+   ],
+   "rot": [
+    0.548729539,
+    0.0451741777,
+    -0.477603436,
+    0.684653342
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliders": [
+    {
+     "type": "CapsuleCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0.00155562791,
+      0
+     ],
+     "radius": 0.000777813955,
+     "height": 0.00311125582,
+     "direction": 1
+    }
+   ]
+  },
+  {
+   "path": "csonti (1)/Armature/spine1/spine2/shoulder.L/arm.L/arm.002",
+   "pos": [
+    0.003720482,
+    0.00403204141,
+    0.00167599111
+   ],
+   "rot": [
+    0.346209556,
+    0.732684433,
+    -0.585798264,
+    0.0123644937
+   ],
+   "scale": [
+    1.00000024,
+    1.00000012,
+    1.00000024
+   ],
+   "mesh": {
+    "glb": "res://assets/items/csonti_1/csonti_1.glb",
+    "node": "arm_0022",
+    "unity_name": "arm.002",
+    "match": "dedup suffix",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/surfaces/csernobilfal/csernobilfal.tres"
+   ]
+  },
+  {
+   "path": "csonti (1)/Armature/spine1/spine2/shoulder.L/arm.L/lowerarm.L",
+   "pos": [
+    -4.28408364e-10,
+    0.00311127654,
+    -1.11758706e-10
+   ],
+   "rot": [
+    -0.0887517557,
+    0.00608691247,
+    0.0525369458,
+    0.9946487
+   ],
+   "scale": [
+    1,
+    1,
+    0.9999999
+   ],
+   "colliders": [
+    {
+     "type": "CapsuleCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0.001905696,
+      0
+     ],
+     "radius": 0.0007622784,
+     "height": 0.003811392,
+     "direction": 1
+    }
+   ]
+  },
+  {
+   "path": "csonti (1)/Armature/spine1/spine2/shoulder.L/arm.L/lowerarm.L/hand.L",
+   "pos": [
+    -2.3283063e-11,
+    0.00234524859,
+    1.11758706e-10
+   ],
+   "rot": [
+    0.07397804,
+    -0.0005287829,
+    0.04023667,
+    0.9964477
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "csonti (1)/Armature/spine1/spine2/shoulder.L/arm.L/lowerarm.L/hand.L/hand.L_end",
+   "pos": [
+    0,
+    0.00148725579,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "csonti (1)/Armature/spine1/spine2/shoulder.L/arm.L/lowerarm.L/hand.L/lower arm1.003",
+   "pos": [
+    0.00358880754,
+    -0.00213455362,
+    0.002135811
+   ],
+   "rot": [
+    0.419852734,
+    0.7059787,
+    -0.5691589,
+    -0.03709337
+   ],
+   "scale": [
+    1.00000012,
+    1,
+    1.00000012
+   ],
+   "mesh": {
+    "glb": "res://assets/items/csonti_1/csonti_1.glb",
+    "node": "lower arm1_0032",
+    "unity_name": "lower arm1.003",
+    "match": "dedup suffix",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/surfaces/csernobilfal/csernobilfal.tres"
+   ]
+  },
+  {
+   "path": "csonti (1)/Armature/spine1/spine2/shoulder.L/arm.L/lowerarm.L/lower arm1.004",
+   "pos": [
+    0.00375898182,
+    0.000213492211,
+    0.00182297162
+   ],
+   "rot": [
+    0.3875122,
+    0.762489,
+    -0.516180634,
+    -0.04474763
+   ],
+   "scale": [
+    1,
+    1,
+    1.00000024
+   ],
+   "mesh": {
+    "glb": "res://assets/items/csonti_1/csonti_1.glb",
+    "node": "lower arm1_0042",
+    "unity_name": "lower arm1.004",
+    "match": "dedup suffix",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/surfaces/csernobilfal/csernobilfal.tres"
+   ]
+  },
+  {
+   "path": "csonti (1)/Armature/spine1/spine2/shoulder.L/Cube.004",
+   "pos": [
+    0.00253166026,
+    -0.00180474238,
+    0.000967150554
+   ],
+   "rot": [
+    0.567285538,
+    0.6582879,
+    -0.0205686484,
+    -0.4943897
+   ],
+   "scale": [
+    0.9999999,
+    0.99999994,
+    1
+   ],
+   "mesh": {
+    "glb": "res://assets/items/csonti_1/csonti_1.glb",
+    "node": "Cube_0042",
+    "unity_name": "Cube.004",
+    "match": "dedup suffix",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/surfaces/csernobilfal/csernobilfal.tres"
+   ]
+  },
+  {
+   "path": "csonti (1)/Armature/spine1/spine2/shoulder.R",
+   "pos": [
+    -0.000442305784,
+    0.00253845751,
+    0.0006667366
+   ],
+   "rot": [
+    -0.0195126235,
+    -0.403635383,
+    0.520427167,
+    0.752232254
+   ],
+   "scale": [
+    1.00000012,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "csonti (1)/Armature/spine1/spine2/shoulder.R/arm.R",
+   "pos": [
+    5.58793532e-11,
+    0.00144442916,
+    1.49011609e-10
+   ],
+   "rot": [
+    0.548729539,
+    -0.0451741777,
+    0.477603436,
+    0.684653342
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliders": [
+    {
+     "type": "CapsuleCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0.00155564211,
+      0
+     ],
+     "radius": 0.000777821057,
+     "height": 0.00311128423,
+     "direction": 1
+    }
+   ]
+  },
+  {
+   "path": "csonti (1)/Armature/spine1/spine2/shoulder.R/arm.R/arm",
+   "pos": [
+    -0.003720482,
+    0.00403204141,
+    0.00167599111
+   ],
+   "rot": [
+    -0.346209556,
+    0.732684433,
+    -0.585798264,
+    -0.0123644937
+   ],
+   "scale": [
+    1.00000024,
+    1.00000012,
+    1.00000024
+   ],
+   "mesh": {
+    "glb": "res://assets/items/csonti_1/csonti_1.glb",
+    "node": "arm2",
+    "unity_name": "arm",
+    "match": "dedup suffix",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/surfaces/csernobilfal/csernobilfal.tres"
+   ]
+  },
+  {
+   "path": "csonti (1)/Armature/spine1/spine2/shoulder.R/arm.R/lowerarm.R",
+   "pos": [
+    4.28408364e-10,
+    0.00311127654,
+    -1.11758706e-10
+   ],
+   "rot": [
+    -0.0887517557,
+    -0.00608691247,
+    -0.0525369458,
+    0.9946487
+   ],
+   "scale": [
+    1,
+    1,
+    0.9999999
+   ],
+   "colliders": [
+    {
+     "type": "CapsuleCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0.00190571265,
+      0
+     ],
+     "radius": 0.0007622851,
+     "height": 0.0038114253,
+     "direction": 1
+    }
+   ]
+  },
+  {
+   "path": "csonti (1)/Armature/spine1/spine2/shoulder.R/arm.R/lowerarm.R/hand.R",
+   "pos": [
+    2.3283063e-11,
+    0.00234524859,
+    1.11758706e-10
+   ],
+   "rot": [
+    0.07397804,
+    0.0005287829,
+    -0.04023667,
+    0.9964477
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "csonti (1)/Armature/spine1/spine2/shoulder.R/arm.R/lowerarm.R/hand.R/hand.R_end",
+   "pos": [
+    0,
+    0.00148725579,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "csonti (1)/Armature/spine1/spine2/shoulder.R/arm.R/lowerarm.R/hand.R/lower arm1.006",
+   "pos": [
+    -0.00358880754,
+    -0.00213455362,
+    0.002135811
+   ],
+   "rot": [
+    -0.419852734,
+    0.7059787,
+    -0.5691589,
+    0.03709337
+   ],
+   "scale": [
+    1.00000012,
+    1,
+    1.00000012
+   ],
+   "mesh": {
+    "glb": "res://assets/items/csonti_1/csonti_1.glb",
+    "node": "lower arm1_0062",
+    "unity_name": "lower arm1.006",
+    "match": "dedup suffix",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/surfaces/csernobilfal/csernobilfal.tres"
+   ]
+  },
+  {
+   "path": "csonti (1)/Armature/spine1/spine2/shoulder.R/arm.R/lowerarm.R/lower arm1.002",
+   "pos": [
+    -0.00375898182,
+    0.000213492211,
+    0.00182297162
+   ],
+   "rot": [
+    -0.3875122,
+    0.762489,
+    -0.516180634,
+    0.04474763
+   ],
+   "scale": [
+    1,
+    1,
+    1.00000024
+   ],
+   "mesh": {
+    "glb": "res://assets/items/csonti_1/csonti_1.glb",
+    "node": "lower arm1_0022",
+    "unity_name": "lower arm1.002",
+    "match": "dedup suffix",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/surfaces/csernobilfal/csernobilfal.tres"
+   ]
+  },
+  {
+   "path": "csonti (1)/Armature/spine1/spine2/shoulder.R/Cube.006",
+   "pos": [
+    -0.00253166026,
+    -0.00180474238,
+    0.000967150554
+   ],
+   "rot": [
+    -0.567285538,
+    0.6582879,
+    -0.0205686484,
+    0.4943897
+   ],
+   "scale": [
+    0.9999999,
+    0.99999994,
+    1
+   ],
+   "mesh": {
+    "glb": "res://assets/items/csonti_1/csonti_1.glb",
+    "node": "Cube_0062",
+    "unity_name": "Cube.006",
+    "match": "dedup suffix",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/surfaces/csernobilfal/csernobilfal.tres"
+   ]
+  },
+  {
+   "path": "csonti (1)/Armature/spine1/spine2/spinr3",
+   "pos": [
+    8.271806e-27,
+    0.00136977213,
+    -6.519258e-11
+   ],
+   "rot": [
+    0.03913221,
+    -1.18522791e-18,
+    6.284e-18,
+    0.9992341
+   ],
+   "scale": [
+    1,
+    0.99999994,
+    1
+   ]
+  },
+  {
+   "path": "csonti (1)/Armature/spine1/spine2/spinr3/arm.011",
+   "pos": [
+    -5.363752e-19,
+    -0.00369358342,
+    0.0004028553
+   ],
+   "rot": [
+    -0.7950123,
+    1.90005868e-17,
+    -1.51625647e-16,
+    0.60659343
+   ],
+   "scale": [
+    1,
+    0.99999994,
+    1
+   ],
+   "mesh": {
+    "glb": "res://assets/items/csonti_1/csonti_1.glb",
+    "node": "arm_0112",
+    "unity_name": "arm.011",
+    "match": "dedup suffix",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/surfaces/csernobilfal/csernobilfal.tres"
+   ]
+  },
+  {
+   "path": "csonti (1)/Armature/spine1/spine2/spinr3/arm.012",
+   "pos": [
+    -5.56750558e-19,
+    -0.00365858315,
+    0.0005306828
+   ],
+   "rot": [
+    -0.7950123,
+    1.90005868e-17,
+    -1.51625647e-16,
+    0.60659343
+   ],
+   "scale": [
+    1,
+    0.99999994,
+    1
+   ],
+   "mesh": {
+    "glb": "res://assets/items/csonti_1/csonti_1.glb",
+    "node": "arm_0122",
+    "unity_name": "arm.012",
+    "match": "dedup suffix",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/surfaces/csernobilfal/csernobilfal.tres"
+   ]
+  },
+  {
+   "path": "csonti (1)/Armature/spine1/spine2/spinr3/Plane.002",
+   "pos": [
+    -5.4699174e-19,
+    -0.00367534626,
+    0.000469459657
+   ],
+   "rot": [
+    -0.7950123,
+    1.90005868e-17,
+    -1.51625647e-16,
+    0.60659343
+   ],
+   "scale": [
+    1,
+    0.99999994,
+    1
+   ],
+   "mesh": {
+    "glb": "res://assets/items/csonti_1/csonti_1.glb",
+    "node": "Plane_0022",
+    "unity_name": "Plane.002",
+    "match": "dedup suffix",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/surfaces/csernobilfal/csernobilfal.tres"
+   ]
+  },
+  {
+   "path": "csonti (1)/Armature/spine1/spine2/spinr3/spinr3_end",
+   "pos": [
+    0,
+    0.0019208563,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "csonti (1)/Cube.001",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    -0.7071068,
+    0,
+    0,
+    0.7071067
+   ],
+   "scale": [
+    100,
+    100,
+    100
+   ],
+   "mesh": {
+    "glb": "res://assets/items/csonti_1/csonti_1.glb",
+    "node": "Cube_001",
+    "unity_name": "Cube.001",
+    "match": "parent node (mesh is its child)",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/surfaces/csernobilfal/csernobilfal.tres"
+   ]
+  },
+  {
+   "path": "csonti (1)/lower arm1.001",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    -0.7071068,
+    0,
+    0,
+    0.7071067
+   ],
+   "scale": [
+    100,
+    100,
+    100
+   ],
+   "mesh": {
+    "glb": "res://assets/items/csonti_1/csonti_1.glb",
+    "node": "lower arm1_001",
+    "unity_name": "lower arm1.001",
+    "match": "parent node (mesh is its child)",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/surfaces/csernobilfal/csernobilfal.tres"
+   ]
+  },
+  {
+   "path": "csonti (1)/lower arm1.009",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    -0.7071068,
+    0,
+    0,
+    0.7071067
+   ],
+   "scale": [
+    100,
+    100,
+    100
+   ],
+   "mesh": {
+    "glb": "res://assets/items/csonti_1/csonti_1.glb",
+    "node": "lower arm1_009",
+    "unity_name": "lower arm1.009",
+    "match": "parent node (mesh is its child)",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/surfaces/csernobilfal/csernobilfal.tres"
+   ]
+  },
+  {
+   "path": "csonti (1)/lower arm1.010",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    -0.7071068,
+    0,
+    0,
+    0.7071067
+   ],
+   "scale": [
+    100,
+    100,
+    100
+   ],
+   "mesh": {
+    "glb": "res://assets/items/csonti_1/csonti_1.glb",
+    "node": "lower arm1_010",
+    "unity_name": "lower arm1.010",
+    "match": "parent node (mesh is its child)",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/surfaces/csernobilfal/csernobilfal.tres"
+   ]
+  }
+ ],
+ "script_fields": [
+  {
+   "node": "csonti (1)/Armature/spine1/spine2/led.L/calf.L",
+   "script": "pickupable.cs",
+   "field": "collideSound",
+   "assets": [
+    "res://assets/shared/sounds/blood01.ogg"
+   ]
+  },
+  {
+   "node": "csonti (1)/Armature/spine1/spine2/shoulder.R/arm.R/lowerarm.R",
+   "script": "pickupable.cs",
+   "field": "collideSound",
+   "assets": [
+    "res://assets/shared/sounds/blood01.ogg"
+   ]
+  },
+  {
+   "node": "csonti (1)/Armature/spine1/spine2/shoulder.L/arm.L",
+   "script": "pickupable.cs",
+   "field": "collideSound",
+   "assets": [
+    "res://assets/shared/sounds/blood01.ogg"
+   ]
+  },
+  {
+   "node": "csonti (1)/Armature/head",
+   "script": "pickupable.cs",
+   "field": "collideSound",
+   "assets": [
+    "res://assets/shared/sounds/blood01.ogg"
+   ]
+  },
+  {
+   "node": "csonti (1)/Armature/spine1/spine2/led.R",
+   "script": "pickupable.cs",
+   "field": "collideSound",
+   "assets": [
+    "res://assets/shared/sounds/blood01.ogg"
+   ]
+  },
+  {
+   "node": "csonti (1)/Armature/spine1/spine2/led.R/calf.R",
+   "script": "pickupable.cs",
+   "field": "collideSound",
+   "assets": [
+    "res://assets/shared/sounds/blood01.ogg"
+   ]
+  },
+  {
+   "node": "csonti (1)/Armature/spine1/spine2/shoulder.R/arm.R",
+   "script": "pickupable.cs",
+   "field": "collideSound",
+   "assets": [
+    "res://assets/shared/sounds/blood01.ogg"
+   ]
+  },
+  {
+   "node": "csonti (1)/Armature/spine1/spine2/led.L",
+   "script": "pickupable.cs",
+   "field": "collideSound",
+   "assets": [
+    "res://assets/shared/sounds/blood01.ogg"
+   ]
+  },
+  {
+   "node": "csonti (1)/Armature/spine1",
+   "script": "pickupable.cs",
+   "field": "collideSound",
+   "assets": [
+    "res://assets/shared/sounds/blood01.ogg"
+   ]
+  },
+  {
+   "node": "csonti (1)/Armature/spine1/spine2/shoulder.L/arm.L/lowerarm.L",
+   "script": "pickupable.cs",
+   "field": "collideSound",
+   "assets": [
+    "res://assets/shared/sounds/blood01.ogg"
+   ]
+  },
+  {
+   "node": "csonti (1)/Armature/spine1/spine2",
+   "script": "pickupable.cs",
+   "field": "collideSound",
+   "assets": [
+    "res://assets/shared/sounds/blood01.ogg"
+   ]
+  }
+ ],
+ "other_refs": [
+  {
+   "node": "csonti (1)",
+   "component": "Animator",
+   "field": "m_Avatar",
+   "assets": [
+    "res://assets/items/csonti_1/csonti_1.glb"
+   ]
+  }
+ ]
+}

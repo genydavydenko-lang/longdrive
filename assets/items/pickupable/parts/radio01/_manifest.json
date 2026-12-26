@@ -1,0 +1,602 @@
+{
+ "unity_source": "Assets/prefabs/pickupable/parts/Radio01.prefab",
+ "format": 2,
+ "note": "Resolved from Unity export. Nodes inside a nested prefab are listed only where they differ from it (\"override\"). Nodes inside a nested model (glb) are listed in full.",
+ "nodes": [
+  {
+   "path": "Radio01",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Radio01/Radiobj",
+   "pos": [
+    -0.0193588883,
+    0.009950422,
+    -0.07803237
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Radio01/Radiobj/SradioSoundStatic",
+   "pos": [
+    0.0193588883,
+    -0.009950422,
+    0.07803237
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    0.01,
+    0.01,
+    0.01
+   ],
+   "layer": "stimul",
+   "colliders": [
+    {
+     "type": "SphereCollider",
+     "enabled": true,
+     "trigger": true,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "radius": 4
+    }
+   ]
+  },
+  {
+   "path": "Radio01/Radiobj/SradioSound",
+   "pos": [
+    0.0193588883,
+    -0.009950422,
+    0.07803237
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    0.01,
+    0.01,
+    0.01
+   ],
+   "layer": "stimul",
+   "colliders": [
+    {
+     "type": "SphereCollider",
+     "enabled": true,
+     "trigger": true,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "radius": 4
+    }
+   ]
+  },
+  {
+   "path": "Radio01/Radiobj/SradioSound2",
+   "pos": [
+    0.0193588883,
+    -0.009950422,
+    0.07803237
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    0.01,
+    0.01,
+    0.01
+   ],
+   "layer": "stimul",
+   "colliders": [
+    {
+     "type": "SphereCollider",
+     "enabled": true,
+     "trigger": true,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "radius": 4
+    }
+   ]
+  },
+  {
+   "path": "Radio01/Collider",
+   "pos": [
+    0,
+    -0.0018,
+    0.016
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "ContainsMetal",
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      0.2,
+      0.055,
+      0.12
+     ]
+    }
+   ]
+  },
+  {
+   "path": "Radio01/RadioColVolume",
+   "pos": [
+    -0.0771,
+    -0.0017,
+    -0.0452
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "layer": "ray",
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      0.04,
+      0.06,
+      0.03
+     ]
+    }
+   ]
+  },
+  {
+   "path": "Radio01/RadioColTune",
+   "pos": [
+    0.0771,
+    -0.0017,
+    -0.0452
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "layer": "ray",
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      0.04,
+      0.06,
+      0.03
+     ]
+    }
+   ]
+  },
+  {
+   "path": "Radio01/ST1",
+   "pos": [
+    -0.0447960272,
+    0.006479875,
+    -0.0452397428
+   ],
+   "rot": [
+    -1.37678768e-07,
+    0.7071068,
+    0.707106769,
+    1.37678782e-07
+   ],
+   "scale": [
+    100,
+    100,
+    100
+   ]
+  },
+  {
+   "path": "Radio01/ST2",
+   "pos": [
+    0.0401439741,
+    0.006479875,
+    -0.045239713
+   ],
+   "rot": [
+    -1.37678768e-07,
+    0.7071068,
+    0.707106769,
+    1.37678782e-07
+   ],
+   "scale": [
+    100,
+    100,
+    100
+   ]
+  },
+  {
+   "path": "Radio01/radio01",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "instance_of": "res://assets/shared/meshes/radio01.glb"
+  },
+  {
+   "path": "Radio01/radio01/Cube",
+   "pos": [
+    -0.002296026,
+    0.006479875,
+    -0.0452397279
+   ],
+   "rot": [
+    -1.37678768e-07,
+    0.7071068,
+    0.707106769,
+    1.37678782e-07
+   ],
+   "scale": [
+    100,
+    100,
+    100
+   ],
+   "inside_instance": "Radio01/radio01",
+   "mesh": {
+    "glb": "res://assets/shared/meshes/radio01.glb",
+    "node": "Cube",
+    "unity_name": "Cube",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/mutato_red.tres"
+   ]
+  },
+  {
+   "path": "Radio01/radio01/kijelzo",
+   "pos": [
+    3.66708264e-09,
+    -0.0022488758,
+    0.02075249
+   ],
+   "rot": [
+    -1.37678768e-07,
+    0.7071068,
+    0.707106769,
+    1.37678782e-07
+   ],
+   "scale": [
+    100,
+    100,
+    100
+   ],
+   "inside_instance": "Radio01/radio01",
+   "mesh": {
+    "glb": "res://assets/shared/meshes/radio01.glb",
+    "node": "kijelzo",
+    "unity_name": "kijelzo",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/radio_off.tres"
+   ]
+  },
+  {
+   "path": "Radio01/radio01/plexi",
+   "pos": [
+    3.783498e-09,
+    -0.00224887067,
+    0.0194976777
+   ],
+   "rot": [
+    -1.37678768e-07,
+    0.7071068,
+    0.707106769,
+    1.37678782e-07
+   ],
+   "scale": [
+    100,
+    100,
+    100
+   ],
+   "inside_instance": "Radio01/radio01",
+   "mesh": {
+    "glb": "res://assets/shared/meshes/radio01.glb",
+    "node": "plexi",
+    "unity_name": "plexi",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/pleximaterial.tres"
+   ]
+  },
+  {
+   "path": "Radio01/radio01/Radio",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    -1.37678768e-07,
+    0.7071068,
+    0.707106769,
+    1.37678782e-07
+   ],
+   "scale": [
+    100,
+    100,
+    100
+   ],
+   "inside_instance": "Radio01/radio01",
+   "mesh": {
+    "glb": "res://assets/shared/meshes/radio01.glb",
+    "node": "Radio",
+    "unity_name": "Radio",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/darkmetal0_new.tres"
+   ]
+  },
+  {
+   "path": "Radio01/RadioAMFMChange",
+   "pos": [
+    0,
+    -0.016,
+    -0.0537
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "layer": "ray",
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      -1.11758709e-08,
+      0.004234683
+     ],
+     "size": [
+      0.113836251,
+      0.02573834,
+      0.0215306357
+     ]
+    }
+   ]
+  }
+ ],
+ "script_fields": [
+  {
+   "node": "Radio01/RadioAMFMChange",
+   "script": "usablescript.cs",
+   "field": "img",
+   "assets": [
+    "res://assets/shared/textures/radio_tune.png"
+   ]
+  },
+  {
+   "node": "Radio01/Radiobj",
+   "script": "radioscript.cs",
+   "field": "Cturned",
+   "assets": [
+    "res://assets/shared/sounds/radiobutton.ogg"
+   ]
+  },
+  {
+   "node": "Radio01/Radiobj",
+   "script": "radioscript.cs",
+   "field": "SOff",
+   "assets": [
+    "res://assets/shared/materials/radio_off.tres"
+   ]
+  },
+  {
+   "node": "Radio01/Radiobj",
+   "script": "radioscript.cs",
+   "field": "SOn",
+   "assets": [
+    "res://assets/items/pickupable/parts/radio01/radio_on.tres"
+   ]
+  },
+  {
+   "node": "Radio01/Radiobj",
+   "script": "radioscript.cs",
+   "field": "MutatoOff",
+   "assets": [
+    "res://assets/shared/materials/mutato_red.tres"
+   ]
+  },
+  {
+   "node": "Radio01/Radiobj",
+   "script": "radioscript.cs",
+   "field": "MutatoOn",
+   "assets": [
+    "res://assets/items/pickupable/parts/_shared/mutato_red_on.tres"
+   ]
+  },
+  {
+   "node": "Radio01",
+   "script": "pickupable.cs",
+   "field": "invImg",
+   "assets": [
+    "res://assets/shared/textures/radio.png"
+   ]
+  },
+  {
+   "node": "Radio01",
+   "script": "pickupable.cs",
+   "field": "collideSound",
+   "assets": [
+    "res://assets/shared/sounds/collide06.ogg"
+   ]
+  },
+  {
+   "node": "Radio01/RadioColVolume",
+   "script": "usablescript.cs",
+   "field": "img",
+   "assets": [
+    "res://assets/shared/textures/radio_volume.png"
+   ]
+  },
+  {
+   "node": "Radio01/RadioColTune",
+   "script": "usablescript.cs",
+   "field": "img",
+   "assets": [
+    "res://assets/shared/textures/radio_tune.png"
+   ]
+  }
+ ],
+ "other_refs": [
+  {
+   "node": "Radio01/Radiobj/SradioSound",
+   "component": "AudioSource",
+   "field": "OutputAudioMixerGroup",
+   "assets": [
+    "unity:Assets/Mixer.mixer"
+   ]
+  },
+  {
+   "node": "Radio01/Radiobj/SradioSound",
+   "component": "AudioSource",
+   "field": "m_audioClip",
+   "assets": [
+    "res://assets/items/pickupable/parts/_shared/radiostatic.ogg"
+   ]
+  },
+  {
+   "node": "Radio01/Radiobj/SradioSoundStatic",
+   "component": "AudioSource",
+   "field": "OutputAudioMixerGroup",
+   "assets": [
+    "unity:Assets/Mixer.mixer"
+   ]
+  },
+  {
+   "node": "Radio01/Radiobj/SradioSoundStatic",
+   "component": "AudioSource",
+   "field": "m_audioClip",
+   "assets": [
+    "res://assets/items/pickupable/parts/_shared/radiostatic.ogg"
+   ]
+  },
+  {
+   "node": "Radio01/Radiobj/SradioSound2",
+   "component": "AudioSource",
+   "field": "OutputAudioMixerGroup",
+   "assets": [
+    "unity:Assets/Mixer.mixer"
+   ]
+  },
+  {
+   "node": "Radio01/Radiobj/SradioSound2",
+   "component": "AudioSource",
+   "field": "m_audioClip",
+   "assets": [
+    "res://assets/items/pickupable/parts/_shared/radiostatic.ogg"
+   ]
+  }
+ ]
+}

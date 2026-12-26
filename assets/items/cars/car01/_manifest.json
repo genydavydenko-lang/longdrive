@@ -1,0 +1,9603 @@
+{
+ "unity_source": "Assets/prefabs/cars/Car01.prefab",
+ "format": 2,
+ "note": "Resolved from Unity export. Nodes inside a nested prefab are listed only where they differ from it (\"override\"). Nodes inside a nested model (glb) are listed in full.",
+ "nodes": [
+  {
+   "path": "Car01",
+   "pos": [
+	1.75799835,
+	2.24,
+	9.850025
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": true,
+	 "center": [
+	  0,
+	  0.7056458,
+	  -0.2685156
+	 ],
+	 "size": [
+	  0.405197322,
+	  0.0339040756,
+	  0.462968826
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/LLPos",
+   "pos": [
+	-0.3238,
+	-0.2273,
+	0.7839
+   ],
+   "rot": [
+	0.428526729,
+	-3.402012e-18,
+	8.719143e-17,
+	-0.903529167
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ]
+  },
+  {
+   "path": "Car01/RLPos",
+   "pos": [
+	-0.100437284,
+	-0.251,
+	0.8162
+   ],
+   "rot": [
+	0.614985943,
+	-2.23061478e-17,
+	8.43584861e-17,
+	-0.788538158
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ]
+  },
+  {
+   "path": "Car01/ChildMetalObjs",
+   "pos": [
+	0,
+	0,
+	0
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ]
+  },
+  {
+   "path": "Car01/ChildKarpitObjs",
+   "pos": [
+	0,
+	0,
+	0
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ]
+  },
+  {
+   "path": "Car01/ChildLeatherObjs",
+   "pos": [
+	0,
+	0,
+	0
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ]
+  },
+  {
+   "path": "Car01/ChildcoloredLeatherObjs",
+   "pos": [
+	0,
+	0,
+	0
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ]
+  },
+  {
+   "path": "Car01/ChildDarkMetalObjs",
+   "pos": [
+	0,
+	0,
+	0
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ]
+  },
+  {
+   "path": "Car01/particles",
+   "pos": [
+	0,
+	0,
+	0
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "layer": "skystuff"
+  },
+  {
+   "path": "Car01/particles/Smoke",
+   "pos": [
+	-0.304999948,
+	-0.302000046,
+	-2.277
+   ],
+   "rot": [
+	0,
+	1,
+	0,
+	0
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "instance_of": "res://assets/items/cars/smoke/"
+  },
+  {
+   "path": "Car01/particles/dust",
+   "pos": [
+	0.59356904,
+	-0.488,
+	-1.35200012
+   ],
+   "rot": [
+	0,
+	1,
+	0,
+	0
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ]
+  },
+  {
+   "path": "Car01/particles/dust/GrassTrailSkoda",
+   "pos": [
+	0,
+	0,
+	0
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "layer": "displacement"
+  },
+  {
+   "path": "Car01/particles/dust/SpringSource",
+   "pos": [
+	0,
+	0,
+	0
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "layer": "skystuff"
+  },
+  {
+   "path": "Car01/particles/dust/slideSource",
+   "pos": [
+	0,
+	0,
+	0
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "layer": "skystuff"
+  },
+  {
+   "path": "Car01/particles/dust (1)",
+   "pos": [
+	-0.593569,
+	-0.488000035,
+	-1.35200012
+   ],
+   "rot": [
+	0,
+	1,
+	0,
+	0
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ]
+  },
+  {
+   "path": "Car01/particles/dust (1)/GrassTrailSkoda",
+   "pos": [
+	0,
+	0,
+	0
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "layer": "displacement"
+  },
+  {
+   "path": "Car01/particles/dust (1)/SpringSource",
+   "pos": [
+	0,
+	0,
+	0
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "layer": "skystuff"
+  },
+  {
+   "path": "Car01/particles/dust (1)/slideSource",
+   "pos": [
+	0,
+	0,
+	0
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "layer": "skystuff"
+  },
+  {
+   "path": "Car01/particles/dust (2)",
+   "pos": [
+	0.59356904,
+	-0.488000035,
+	1.367
+   ],
+   "rot": [
+	0,
+	1,
+	0,
+	0
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ]
+  },
+  {
+   "path": "Car01/particles/dust (2)/GrassTrailSkoda",
+   "pos": [
+	0,
+	0,
+	0
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "layer": "displacement"
+  },
+  {
+   "path": "Car01/particles/dust (2)/SpringSource",
+   "pos": [
+	0,
+	0,
+	0
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "layer": "skystuff"
+  },
+  {
+   "path": "Car01/particles/dust (2)/slideSource",
+   "pos": [
+	0,
+	0,
+	0
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "layer": "skystuff"
+  },
+  {
+   "path": "Car01/particles/dust (3)",
+   "pos": [
+	-0.593569,
+	-0.488000035,
+	1.367
+   ],
+   "rot": [
+	0,
+	1,
+	0,
+	0
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ]
+  },
+  {
+   "path": "Car01/particles/dust (3)/GrassTrailSkoda",
+   "pos": [
+	0,
+	0,
+	0
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "layer": "displacement"
+  },
+  {
+   "path": "Car01/particles/dust (3)/SpringSource",
+   "pos": [
+	0,
+	0,
+	0
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "layer": "skystuff"
+  },
+  {
+   "path": "Car01/particles/dust (3)/slideSource",
+   "pos": [
+	0,
+	0,
+	0
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "layer": "skystuff"
+  },
+  {
+   "path": "Car01/particles/GrassTrailSkoda (1)",
+   "pos": [
+	0.011,
+	-0.048,
+	-2.2
+   ],
+   "rot": [
+	0,
+	1,
+	0,
+	0
+   ],
+   "scale": [
+	2,
+	2,
+	2
+   ],
+   "active": false,
+   "layer": "displacement"
+  },
+  {
+   "path": "Car01/particles/GrassTrailSkoda (2)",
+   "pos": [
+	-0.039,
+	-0.048,
+	1.77
+   ],
+   "rot": [
+	0,
+	1,
+	0,
+	0
+   ],
+   "scale": [
+	2,
+	2,
+	2
+   ],
+   "active": false,
+   "layer": "displacement"
+  },
+  {
+   "path": "Car01/Slots",
+   "pos": [
+	0,
+	0,
+	0
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ]
+  },
+  {
+   "path": "Car01/Slots/KMHMeterSlot",
+   "pos": [
+	-0.260599971,
+	0.246000051,
+	0.6178999
+   ],
+   "rot": [
+	0,
+	0.998993039,
+	-0.04486604,
+	0
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ]
+  },
+  {
+   "path": "Car01/Slots/KMHMeterSlot/KMHMeterSlotCollider",
+   "pos": [
+	2.98023224e-08,
+	0.0039,
+	-0.0091
+   ],
+   "rot": [
+	-0.043635983,
+	0,
+	0,
+	0.9990475
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "layer": "ray",
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  0,
+	  2.054523e-10,
+	  0.0200128332
+	 ],
+	 "size": [
+	  0.3,
+	  0.1,
+	  0.0599743575
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Slots/KMHMeterSlot/DT",
+   "pos": [
+	0,
+	0.0185,
+	0.0771
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ]
+  },
+  {
+   "path": "Car01/Slots/HeadLightLeft",
+   "pos": [
+	-0.5955583,
+	-0.00473403931,
+	1.635191
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ]
+  },
+  {
+   "path": "Car01/Slots/HeadLightLeft/DT",
+   "pos": [
+	0,
+	-0.015,
+	0.099
+   ],
+   "rot": [
+	0,
+	0,
+	-1.49011612e-08,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ]
+  },
+  {
+   "path": "Car01/Slots/HeadLightLeft/PartCollider",
+   "pos": [
+	0,
+	0,
+	0
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "layer": "ray",
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  0,
+	  0,
+	  0
+	 ],
+	 "size": [
+	  0.2,
+	  0.2,
+	  0.1
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Slots/HeadLightLeft/SimliSlotParent",
+   "pos": [
+	0,
+	0,
+	0
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ]
+  },
+  {
+   "path": "Car01/Slots/HeadLightLeft/SimliSlotParent/SimliSlot",
+   "pos": [
+	0,
+	0.062,
+	0.0229
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ]
+  },
+  {
+   "path": "Car01/Slots/HeadLightLeft/SimliSlotParent/SimliSlot/DT",
+   "pos": [
+	0,
+	0,
+	0.167
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ]
+  },
+  {
+   "path": "Car01/Slots/HeadLightLeft/SimliSlotParent/SimliSlot/SimliLeftSlotCollider",
+   "pos": [
+	0,
+	0.033400096,
+	0.0104995817
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "layer": "ray",
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  0,
+	  0,
+	  0
+	 ],
+	 "size": [
+	  0.15,
+	  0.0220783874,
+	  0.05
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Slots/HeadLightRightT",
+   "pos": [
+	0.5955583,
+	-0.00473403931,
+	1.635191
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ]
+  },
+  {
+   "path": "Car01/Slots/HeadLightRightT/DT",
+   "pos": [
+	0,
+	-0.0150002018,
+	0.09899998
+   ],
+   "rot": [
+	0,
+	0,
+	-1.49011612e-08,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ]
+  },
+  {
+   "path": "Car01/Slots/HeadLightRightT/PartCollider",
+   "pos": [
+	0,
+	0,
+	0
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "layer": "ray",
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  0,
+	  0,
+	  0
+	 ],
+	 "size": [
+	  0.2,
+	  0.2,
+	  0.1
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Slots/HeadLightRightT/SimliSlotParent",
+   "pos": [
+	0,
+	0,
+	0
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ]
+  },
+  {
+   "path": "Car01/Slots/HeadLightRightT/SimliSlotParent/SimliSlot",
+   "pos": [
+	0,
+	0.062,
+	0.0229
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ]
+  },
+  {
+   "path": "Car01/Slots/HeadLightRightT/SimliSlotParent/SimliSlot/DT",
+   "pos": [
+	0,
+	0,
+	0.167
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ]
+  },
+  {
+   "path": "Car01/Slots/HeadLightRightT/SimliSlotParent/SimliSlot/SimliRightSlotCollider",
+   "pos": [
+	0,
+	0.033400096,
+	0.0104995817
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "layer": "ray",
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  0,
+	  0,
+	  0
+	 ],
+	 "size": [
+	  0.15,
+	  0.0220783874,
+	  0.05
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Slots/FrontBumperSlot",
+   "pos": [
+	-0.00300037861,
+	-0.184000015,
+	1.67199993
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ]
+  },
+  {
+   "path": "Car01/Slots/FrontBumperSlot/PartCollider",
+   "pos": [
+	0,
+	0.001,
+	0.055
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "layer": "ray",
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": true,
+	 "center": [
+	  0,
+	  0,
+	  0
+	 ],
+	 "size": [
+	  1.6,
+	  0.2,
+	  0.1
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Slots/FrontBumperSlot/DT",
+   "pos": [
+	0,
+	-0.03,
+	0.16
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ]
+  },
+  {
+   "path": "Car01/Slots/RearBumperSlot",
+   "pos": [
+	-0.00300037861,
+	-0.167000055,
+	-2.105
+   ],
+   "rot": [
+	0,
+	-1,
+	0,
+	2.80880272e-07
+   ],
+   "scale": [
+	99.99991,
+	99.99991,
+	100
+   ]
+  },
+  {
+   "path": "Car01/Slots/RearBumperSlot/RearBumperSlotCollider",
+   "pos": [
+	0.00053,
+	3e-05,
+	0.00031
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "layer": "ray",
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  0,
+	  0,
+	  0
+	 ],
+	 "size": [
+	  0.015,
+	  0.002,
+	  0.001
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Slots/RearBumperSlot/DT",
+   "pos": [
+	0,
+	0.00013,
+	0.00212
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ]
+  },
+  {
+   "path": "Car01/Slots/FrontMirrorCraft",
+   "pos": [
+	0,
+	0.697399855,
+	0.442799568
+   ],
+   "rot": [
+	0,
+	1,
+	0,
+	0
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ]
+  },
+  {
+   "path": "Car01/Slots/FrontMirrorCraft/FrontMirrorCraftCollider",
+   "pos": [
+	0,
+	-0.0126,
+	0.0171
+   ],
+   "rot": [
+	-0.0977764651,
+	0,
+	0,
+	0.995208442
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "layer": "ray",
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  0,
+	  0,
+	  0
+	 ],
+	 "size": [
+	  0.1,
+	  0.02,
+	  0.1
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Slots/FrontMirrorCraft/Cube",
+   "pos": [
+	0,
+	-0.01298,
+	-0.00223
+   ],
+   "rot": [
+	-0.395615458,
+	-0.345822871,
+	0.163869217,
+	0.8348903
+   ],
+   "scale": [
+	0.013,
+	0.003,
+	0.013
+   ],
+   "mesh": {
+	"builtin": "Cube"
+   },
+   "materials": [
+    "res://assets/shared/materials/black.tres"
+   ]
+  },
+  {
+   "path": "Car01/Slots/RadioSlot",
+   "pos": [
+	0.008900046,
+	0.173399925,
+	0.651499748
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ]
+  },
+  {
+   "path": "Car01/Slots/RadioSlot/DT",
+   "pos": [
+	0,
+	0,
+	-0.138399988
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	100,
+	99.99997,
+	99.99997
+   ]
+  },
+  {
+   "path": "Car01/Slots/RadioSlot/RadioSlotCollider",
+   "pos": [
+	0,
+	-0.0112999137,
+	0.002899949
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	100,
+	99.99997,
+	99.99997
+   ],
+   "layer": "ray",
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  0,
+	  0,
+	  0
+	 ],
+	 "size": [
+	  0.003,
+	  0.001,
+	  0.001
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Slots/NapellenzoLeftSlot",
+   "pos": [
+	-0.489600062,
+	0.661200047,
+	0.3473997
+   ],
+   "rot": [
+	0,
+	1,
+	0,
+	0
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ]
+  },
+  {
+   "path": "Car01/Slots/NapellenzoLeftSlot/NapellenzoLeftSlotCollider",
+   "pos": [
+	-0.1095,
+	0.0095,
+	-0.0421
+   ],
+   "rot": [
+	-0.228957221,
+	0,
+	0,
+	0.973436534
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "layer": "ray",
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  0,
+	  0,
+	  0
+	 ],
+	 "size": [
+	  0.4,
+	  0.02,
+	  0.1
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Slots/NapellenzoRightSlot",
+   "pos": [
+	0.489600062,
+	0.6600001,
+	0.3473997
+   ],
+   "rot": [
+	0,
+	1,
+	0,
+	0
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ]
+  },
+  {
+   "path": "Car01/Slots/NapellenzoRightSlot/NapellenzoRightSlotCollider",
+   "pos": [
+	0.1615,
+	0.016,
+	-0.0098
+   ],
+   "rot": [
+	-0.172130018,
+	0,
+	0,
+	0.9850743
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "layer": "ray",
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  0,
+	  0,
+	  0
+	 ],
+	 "size": [
+	  0.4,
+	  0.02,
+	  0.1
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Slots/FRDoorSlot",
+   "pos": [
+	0.7316693,
+	-0.03984809,
+	0.6416664
+   ],
+   "rot": [
+	0,
+	1,
+	0,
+	0
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ]
+  },
+  {
+   "path": "Car01/Slots/FRDoorSlot/FRDoorCollider",
+   "pos": [
+	0.005,
+	0.028,
+	0.056
+   ],
+   "rot": [
+	0,
+	0,
+	0.642658532,
+	0.7661528
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "layer": "ray",
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  0,
+	  0,
+	  0
+	 ],
+	 "size": [
+	  0.5,
+	  0.1,
+	  0.1
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Slots/FRDoorSlot/DT",
+   "pos": [
+	-0.169,
+	0,
+	-0.081
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ]
+  },
+  {
+   "path": "Car01/Slots/RLDoorSlot",
+   "pos": [
+	-0.7265092,
+	-0.04085946,
+	-0.214777
+   ],
+   "rot": [
+	0,
+	1,
+	0,
+	0
+   ],
+   "scale": [
+	100,
+	100,
+	100
+   ]
+  },
+  {
+   "path": "Car01/Slots/RLDoorSlot/RLDoorSlotCollider",
+   "pos": [
+	-3e-05,
+	0.00025,
+	0.00024
+   ],
+   "rot": [
+	0,
+	0,
+	0.732557654,
+	0.6807051
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "layer": "ray",
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  0,
+	  0,
+	  0
+	 ],
+	 "size": [
+	  0.005,
+	  0.001,
+	  0.001
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Slots/RLDoorSlot/DT",
+   "pos": [
+	0.00095,
+	0,
+	0.00066
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ]
+  },
+  {
+   "path": "Car01/Slots/FLDoorSlot",
+   "pos": [
+	-0.725272655,
+	-0.03984666,
+	0.6409111
+   ],
+   "rot": [
+	0,
+	1,
+	0,
+	0
+   ],
+   "scale": [
+	100,
+	100,
+	100
+   ]
+  },
+  {
+   "path": "Car01/Slots/FLDoorSlot/FLDoorSlotCollider",
+   "pos": [
+	-0.00017,
+	0.00028,
+	0.0002
+   ],
+   "rot": [
+	0,
+	0,
+	0.732557654,
+	0.6807051
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "layer": "ray",
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  0,
+	  0,
+	  0
+	 ],
+	 "size": [
+	  0.005,
+	  0.001,
+	  0.001
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Slots/FLDoorSlot/DT",
+   "pos": [
+	0.00123,
+	0,
+	0.00123
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ]
+  },
+  {
+   "path": "Car01/Slots/RRDoorSlot",
+   "pos": [
+	0.7340082,
+	-0.0379157066,
+	-0.214777
+   ],
+   "rot": [
+	0,
+	1,
+	0,
+	0
+   ],
+   "scale": [
+	100,
+	100,
+	100
+   ]
+  },
+  {
+   "path": "Car01/Slots/RRDoorSlot/RRDoorSlotCollider",
+   "pos": [
+	0.00036,
+	-4e-05,
+	-6e-05
+   ],
+   "rot": [
+	0,
+	0,
+	0.67949456,
+	0.733680546
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "layer": "ray",
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  0,
+	  0,
+	  0
+	 ],
+	 "size": [
+	  0.005,
+	  0.001,
+	  0.001
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Slots/RRDoorSlot/DT",
+   "pos": [
+	-0.0012,
+	0,
+	0.0003
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ]
+  },
+  {
+   "path": "Car01/Slots/HoodSlot",
+   "pos": [
+	0,
+	0.2446177,
+	0.8945093
+   ],
+   "rot": [
+	0,
+	0,
+	0.7071066,
+	0.707107067
+   ],
+   "scale": [
+	100.000061,
+	100.000061,
+	100
+   ]
+  },
+  {
+   "path": "Car01/Slots/HoodSlot/HoodSlotCollider",
+   "pos": [
+	0.00028,
+	0.00031,
+	0
+   ],
+   "rot": [
+	0.7071068,
+	0,
+	0,
+	0.7071068
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "layer": "ray",
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  0,
+	  0,
+	  0
+	 ],
+	 "size": [
+	  0.001,
+	  0.001,
+	  0.014
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Slots/HoodSlot/DT",
+   "pos": [
+	0.00092,
+	0,
+	0.00127
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ]
+  },
+  {
+   "path": "Car01/Slots/TrunkSlot",
+   "pos": [
+	0,
+	0.251015425,
+	-1.57437325
+   ],
+   "rot": [
+	0.7071068,
+	0.7071068,
+	0,
+	0
+   ],
+   "scale": [
+	100.000061,
+	100.000061,
+	100.000092
+   ]
+  },
+  {
+   "path": "Car01/Slots/TrunkSlot/TrunkSlotCollider",
+   "pos": [
+	0.00024,
+	2e-05,
+	0
+   ],
+   "rot": [
+	0.5,
+	0.5,
+	-0.5,
+	0.5
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "layer": "ray",
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  0.000242627008,
+	  9.177173e-05,
+	  1.79833509e-11
+	 ],
+	 "size": [
+	  0.0005147463,
+	  0.0011835437,
+	  0.014
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Slots/TrunkSlot/DT",
+   "pos": [
+	0.00075,
+	0,
+	0
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ]
+  },
+  {
+   "path": "Car01/Slots/KesztyutartoSlot",
+   "pos": [
+	0.2686714,
+	0.1440816,
+	0.6154251
+   ],
+   "rot": [
+	2.18556941e-08,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	100,
+	100,
+	100
+   ]
+  },
+  {
+   "path": "Car01/Slots/KesztyutartoSlot/KesztyutartoSlotCollider",
+   "pos": [
+	0,
+	2.6e-05,
+	2.1e-05
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "layer": "ray",
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  0,
+	  0,
+	  0
+	 ],
+	 "size": [
+	  0.0025,
+	  0.0005,
+	  0.0005
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Slots/KesztyutartoSlot/DT",
+   "pos": [
+	0,
+	0,
+	-0.000341
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ]
+  },
+  {
+   "path": "Car01/Slots/CoolantSlot",
+   "pos": [
+	-0.2743,
+	0.0399463177,
+	-1.7535
+   ],
+   "rot": [
+	0,
+	-1,
+	0,
+	4.768371e-07
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ]
+  },
+  {
+   "path": "Car01/Slots/CoolantSlot/CoolantSlotCollider",
+   "pos": [
+	0.0344,
+	0,
+	-0.0243
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "layer": "ray",
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": true,
+	 "center": [
+	  0.0379136,
+	  0,
+	  0.00313970074
+	 ],
+	 "size": [
+	  0.06119249,
+	  0.2,
+	  0.1937206
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Slots/EngineSlot",
+   "pos": [
+	0.100999951,
+	0.03699994,
+	-1.65200043
+   ],
+   "rot": [
+	0,
+	1,
+	0,
+	0
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ]
+  },
+  {
+   "path": "Car01/Slots/EngineSlot/EngineSlotCollider",
+   "pos": [
+	0.0130000114,
+	-0.174000025,
+	0.118000031
+   ],
+   "rot": [
+	0,
+	-0.7071068,
+	0,
+	-0.7071068
+   ],
+   "scale": [
+	1.10000193,
+	1.2,
+	1.40000188
+   ],
+   "layer": "ray",
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": true,
+	 "center": [
+	  0.04251278,
+	  0.03735602,
+	  -0.0332596861
+	 ],
+	 "size": [
+	  0.2158975,
+	  0.0611392632,
+	  0.145157814
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Slots/EngineSlot/Muffler",
+   "pos": [
+	0,
+	0,
+	0
+   ],
+   "rot": [
+	0,
+	-0.7071068,
+	0,
+	-0.7071068
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ]
+  },
+  {
+   "path": "Car01/Slots/EngineSlot/Muffler/muffler",
+   "pos": [
+	-0.0976,
+	-0.3171,
+	0.4034
+   ],
+   "rot": [
+	0,
+	0.7071068,
+	0,
+	0.7071068
+   ],
+   "scale": [
+	100.000031,
+	100,
+	100.000031
+   ],
+   "mesh": {
+	"glb": "res://assets/shared/meshes/car01kipufugo.glb",
+	"node": "muffler",
+	"unity_name": "muffler",
+	"match": "exact",
+	"submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/feketefem.tres"
+   ]
+  },
+  {
+   "path": "Car01/Slots/EngineSlot/Muffler/Capsule",
+   "pos": [
+	-0.41546,
+	-0.3445,
+	0.4039
+   ],
+   "rot": [
+	0.5,
+	0.5,
+	-0.5,
+	0.5
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "colliders": [
+	{
+	 "type": "CapsuleCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  0,
+	  0,
+	  0
+	 ],
+	 "radius": 0.025,
+	 "height": 0.2912622,
+	 "direction": 1
+	}
+   ]
+  },
+  {
+   "path": "Car01/Slots/RearLicensePlate",
+   "pos": [
+	0,
+	0.029263258,
+	-2.15860558
+   ],
+   "rot": [
+	-0.0697795,
+	0,
+	0,
+	0.997562468
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  0,
+	  0,
+	  0
+	 ],
+	 "size": [
+	  0.44228375,
+	  0.10848169,
+	  0.04460475
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Colliders",
+   "pos": [
+	0,
+	0,
+	0
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ]
+  },
+  {
+   "path": "Car01/Colliders/Seat",
+   "pos": [
+	-0.268,
+	-0.157799959,
+	0.0229997635
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "layer": "ray"
+  },
+  {
+   "path": "Car01/Colliders/Seat/NewSitPos",
+   "pos": [
+	-0.03,
+	0.025,
+	0.06
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "layer": "ray"
+  },
+  {
+   "path": "Car01/Colliders/Seat/SitPos",
+   "pos": [
+	-0.015,
+	0.041,
+	0.042
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "layer": "ray"
+  },
+  {
+   "path": "Car01/Colliders/Seat (1)",
+   "pos": [
+	0.268,
+	-0.157799959,
+	0.0229997635
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "layer": "ray"
+  },
+  {
+   "path": "Car01/Colliders/Seat (1)/SitPos",
+   "pos": [
+	0,
+	0,
+	0
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "layer": "ray"
+  },
+  {
+   "path": "Car01/Colliders/Seat (2)",
+   "pos": [
+	0.3680998,
+	-0.102,
+	-0.8199997
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "layer": "ray"
+  },
+  {
+   "path": "Car01/Colliders/Seat (2)/SitPos",
+   "pos": [
+	0,
+	-0.1,
+	0
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "layer": "ray"
+  },
+  {
+   "path": "Car01/Colliders/Seat (3)",
+   "pos": [
+	-0.368099928,
+	-0.102,
+	-0.8199997
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "layer": "ray"
+  },
+  {
+   "path": "Car01/Colliders/Seat (3)/SitPos",
+   "pos": [
+	0,
+	-0.1,
+	0
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "layer": "ray"
+  },
+  {
+   "path": "Car01/Colliders/Seat (4)",
+   "pos": [
+	0,
+	-0.102,
+	-0.8199997
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "layer": "ray"
+  },
+  {
+   "path": "Car01/Colliders/Seat (4)/SitPos",
+   "pos": [
+	0,
+	-0.1,
+	0
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "layer": "ray"
+  },
+  {
+   "path": "Car01/Colliders/seatcol (3)",
+   "pos": [
+	-0.32400012,
+	0.06559992,
+	-0.189100266
+   ],
+   "rot": [
+	0.5461822,
+	0,
+	0,
+	0.837666452
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  0,
+	  -1.00277923e-07,
+	  0.047398068
+	 ],
+	 "size": [
+	  0.3,
+	  0.1,
+	  0.505203664
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Colliders/seatcol (5)",
+   "pos": [
+	0.328799844,
+	0.06559992,
+	-0.189100266
+   ],
+   "rot": [
+	0.5461822,
+	0,
+	0,
+	0.837666452
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  0,
+	  -2.75332059e-08,
+	  0.04702875
+	 ],
+	 "size": [
+	  0.3,
+	  0.1,
+	  0.505942464
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Colliders/seatcol (6)",
+   "pos": [
+	0.328800082,
+	-0.250999928,
+	0.131999969
+   ],
+   "rot": [
+	-0.173878238,
+	0,
+	0,
+	0.9847672
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  0,
+	  0.06243624,
+	  0.08834698
+	 ],
+	 "size": [
+	  0.5,
+	  0.125128552,
+	  0.423307061
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Colliders/seatcol",
+   "pos": [
+	0,
+	-0.240999937,
+	-0.666000366
+   ],
+   "rot": [
+	-0.140472487,
+	0,
+	0,
+	0.9900846
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  0,
+	  0.04566904,
+	  0.0229601283
+	 ],
+	 "size": [
+	  0.433333337,
+	  0.139765665,
+	  0.404081583
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Colliders/seatcol (1)",
+   "pos": [
+	0,
+	-0.05529976,
+	-1.01320076
+   ],
+   "rot": [
+	0.5424756,
+	0,
+	0,
+	0.840071559
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  0,
+	  9.851379e-08,
+	  -0.050275214
+	 ],
+	 "size": [
+	  0.433333337,
+	  0.15,
+	  0.599449754
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Colliders/seatcol (7)",
+   "pos": [
+	-0.440999985,
+	-0.240999818,
+	-0.666000366
+   ],
+   "rot": [
+	-0.140472487,
+	0,
+	0,
+	0.9900846
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  0,
+	  0.04631067,
+	  0.0245741624
+	 ],
+	 "size": [
+	  0.433333337,
+	  0.14368093,
+	  0.400853664
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Colliders/seatcol (8)",
+   "pos": [
+	-0.440999985,
+	-0.0552999973,
+	-1.01319885
+   ],
+   "rot": [
+	0.5424756,
+	0,
+	0,
+	0.840071559
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  0,
+	  9.81874138e-08,
+	  -0.0504848026
+	 ],
+	 "size": [
+	  0.433333337,
+	  0.15,
+	  0.599030435
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Colliders/seatcol (9)",
+   "pos": [
+	0.4410001,
+	-0.240999818,
+	-0.666000366
+   ],
+   "rot": [
+	-0.140472487,
+	0,
+	0,
+	0.9900846
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  0,
+	  0.0440624654,
+	  0.0263077486
+	 ],
+	 "size": [
+	  0.433333337,
+	  0.141898572,
+	  0.397386968
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Colliders/seatcol (10)",
+   "pos": [
+	0.4410001,
+	-0.0552999973,
+	-1.01319885
+   ],
+   "rot": [
+	0.5424756,
+	0,
+	0,
+	0.840071559
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  0,
+	  9.193512e-08,
+	  -0.0502302
+	 ],
+	 "size": [
+	  0.433333337,
+	  0.15,
+	  0.599539638
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Colliders/seatcol (11)",
+   "pos": [
+	-0.328799963,
+	-0.250999928,
+	0.131999969
+   ],
+   "rot": [
+	-0.173878238,
+	0,
+	0,
+	0.9847672
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  0,
+	  0.06230475,
+	  0.08955828
+	 ],
+	 "size": [
+	  0.5,
+	  0.125391528,
+	  0.420884222
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Colliders/Kesztyutartocollider (1)",
+   "pos": [
+	0.2686714,
+	0.144500017,
+	0.7495003
+   ],
+   "rot": [
+	1,
+	0,
+	0,
+	-0.000212907762
+   ],
+   "scale": [
+	100,
+	100.000092,
+	100.000092
+   ],
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  0.001095751,
+	  0.000220478265,
+	  4.15362156e-05
+	 ],
+	 "size": [
+	  0.005191501,
+	  0.000590956653,
+	  0.00256971037
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Colliders/Kesztyutartocollider (2)",
+   "pos": [
+	0.4245001,
+	0.213500023,
+	0.7616997
+   ],
+   "rot": [
+	-0.5,
+	0.5,
+	0.5,
+	0.5
+   ],
+   "scale": [
+	100,
+	100.000061,
+	100.000061
+   ],
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  0.000190536084,
+	  -0.0009863962,
+	  -5.69696022e-05
+	 ],
+	 "size": [
+	  0.002618926,
+	  0.00212279288,
+	  0.0012860616
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Colliders/Kesztyutartocollider (3)",
+   "pos": [
+	0.267730832,
+	0.315863371,
+	0.7495022
+   ],
+   "rot": [
+	0.9999092,
+	-0.0134720122,
+	-2.868296e-06,
+	-0.000212888423
+   ],
+   "scale": [
+	100,
+	100.000046,
+	100.000031
+   ],
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  0.00109701336,
+	  -1.932008e-16,
+	  4.153622e-05
+	 ],
+	 "size": [
+	  0.005194026,
+	  0.00015,
+	  0.00256971037
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Colliders/MűszerfalCol (1)",
+   "pos": [
+	0,
+	-0.288,
+	0.8830004
+   ],
+   "rot": [
+	0.708830059,
+	0,
+	0,
+	0.7053793
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  0.00315189362,
+	  0.0416969433,
+	  -0.165231824
+	 ],
+	 "size": [
+	  1.30630374,
+	  0.147703022,
+	  0.464409053
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Colliders/Kesztyutartocollider (4)",
+   "pos": [
+	0.267730832,
+	0.205600023,
+	0.8760996
+   ],
+   "rot": [
+	0.7071068,
+	0,
+	0,
+	0.7071068
+   ],
+   "scale": [
+	100,
+	100.000122,
+	100.000122
+   ],
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  0,
+	  0,
+	  0
+	 ],
+	 "size": [
+	  0.004,
+	  0.0002,
+	  0.002
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Colliders/Collider",
+   "pos": [
+	0.356000066,
+	-0.0230000019,
+	1.64799976
+   ],
+   "rot": [
+	0,
+	0.0860278159,
+	0,
+	0.99629277
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "tag": "Metal",
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  0,
+	  -0.05,
+	  0
+	 ],
+	 "size": [
+	  0.7,
+	  0.4,
+	  0.1
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Colliders/Collider (1)",
+   "pos": [
+	0,
+	0.0299999714,
+	-2.14799976
+   ],
+   "rot": [
+	-0.119298734,
+	0,
+	0,
+	0.9928584
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "tag": "Metal",
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  0,
+	  -0.05,
+	  0
+	 ],
+	 "size": [
+	  1.3,
+	  0.4,
+	  0.05
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Colliders/Collider (2)",
+   "pos": [
+	0,
+	0.7279999,
+	-0.3529997
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "tag": "Metal",
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  0,
+	  0,
+	  0
+	 ],
+	 "size": [
+	  1.1,
+	  0.05,
+	  1.5
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Colliders/Collider (3)",
+   "pos": [
+	0,
+	-0.296999931,
+	-0.218999863
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "tag": "Metal",
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  0,
+	  0,
+	  0.04063034
+	 ],
+	 "size": [
+	  1.4,
+	  0.05,
+	  2.33043861
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Colliders/Collider (4)",
+   "pos": [
+	0.6420001,
+	0.0380001068,
+	1.16100025
+   ],
+   "rot": [
+	0.04691401,
+	0.705548763,
+	0.0469140038,
+	0.705548763
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "tag": "Metal",
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  0,
+	  -0.05,
+	  0
+	 ],
+	 "size": [
+	  1,
+	  0.4,
+	  0.1
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Colliders/Collider (5)",
+   "pos": [
+	-0.6420001,
+	0.0380001068,
+	1.16100025
+   ],
+   "rot": [
+	0.04691401,
+	0.705548763,
+	0.0469140038,
+	0.705548763
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "tag": "Metal",
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  0,
+	  -0.05,
+	  0
+	 ],
+	 "size": [
+	  1,
+	  0.4,
+	  0.1
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Colliders/Collider (6)",
+   "pos": [
+	0.644996762,
+	0.05499983,
+	-1.60998535
+   ],
+   "rot": [
+	-0.0167616475,
+	0.733538449,
+	-0.0155214546,
+	0.679263949
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "tag": "Metal",
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  0,
+	  -0.05,
+	  0
+	 ],
+	 "size": [
+	  1.1,
+	  0.4,
+	  0.1
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Colliders/Collider (7)",
+   "pos": [
+	-0.639000058,
+	0.0550000668,
+	-1.60999966
+   ],
+   "rot": [
+	-0.0155214546,
+	0.679263949,
+	-0.0167616475,
+	0.733538449
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "tag": "Metal",
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  0,
+	  -0.05,
+	  0
+	 ],
+	 "size": [
+	  1.1,
+	  0.4,
+	  0.1
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Colliders/Collider (9)",
+   "pos": [
+	0,
+	0.22300005,
+	-0.3739996
+   ],
+   "rot": [
+	0.009910792,
+	0,
+	0,
+	0.9999509
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "tag": "Metal",
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  0,
+	  2.11092388e-08,
+	  -0.9578736
+	 ],
+	 "size": [
+	  1.3,
+	  0.05,
+	  0.431528449
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Colliders/Collider (11)",
+   "pos": [
+	-0.606700063,
+	0.439800024,
+	-0.222000122
+   ],
+   "rot": [
+	0,
+	0,
+	0.644629836,
+	0.764494956
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "tag": "Metal",
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  -0.00972195,
+	  -0.0143195773,
+	  0
+	 ],
+	 "size": [
+	  0.469825625,
+	  0.0213608686,
+	  0.0656646341
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Colliders/Collider (12)",
+   "pos": [
+	0.598800063,
+	0.454,
+	-0.222000122
+   ],
+   "rot": [
+	0,
+	0,
+	-0.6348575,
+	0.7726293
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "tag": "Metal",
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  0.0239774156,
+	  -0.0143196369,
+	  0
+	 ],
+	 "size": [
+	  0.470616668,
+	  0.0213608686,
+	  0.0607839227
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Colliders/Collider (13)",
+   "pos": [
+	-0.577999949,
+	0.40899992,
+	0.5120001
+   ],
+   "rot": [
+	0.048659768,
+	0.360841751,
+	0.479937434,
+	0.798176348
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "tag": "Metal",
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  0.0302974153,
+	  2.58792016e-10,
+	  -3.39049429e-08
+	 ],
+	 "size": [
+	  0.5144957,
+	  0.05,
+	  0.0983349457
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Colliders/Collider (14)",
+   "pos": [
+	0.564200044,
+	0.4763,
+	0.458299637
+   ],
+   "rot": [
+	0.0146446247,
+	-0.3689754,
+	-0.4915619,
+	0.7886759
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "tag": "Metal",
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  0.0243476238,
+	  -5.337905e-10,
+	  -6.75451639e-10
+	 ],
+	 "size": [
+	  0.5222719,
+	  0.05,
+	  0.0983349457
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Colliders/Collider (15)",
+   "pos": [
+	-0.606700063,
+	0.4577999,
+	-1.06299973
+   ],
+   "rot": [
+	0.202452019,
+	-0.17070964,
+	0.6216156,
+	0.737201154
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "tag": "Metal",
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  -0.03730201,
+	  -0.0143196061,
+	  -0.0107642328
+	 ],
+	 "size": [
+	  0.5249857,
+	  0.0213608686,
+	  0.205063716
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Colliders/Collider (16)",
+   "pos": [
+	0.598800063,
+	0.471999884,
+	-1.06299973
+   ],
+   "rot": [
+	0.204606056,
+	0.168121725,
+	-0.612192333,
+	0.745045
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "tag": "Metal",
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  0.05164854,
+	  -0.0603061467,
+	  -0.0101901889
+	 ],
+	 "size": [
+	  0.5259589,
+	  0,
+	  0.226674125
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Colliders/Collider (17)",
+   "pos": [
+	-0.26,
+	0.175499916,
+	0.5418997
+   ],
+   "rot": [
+	0.207358852,
+	0,
+	0,
+	0.9782649
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "tag": "Metal",
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  0,
+	  0.00341432984,
+	  -0.009483724
+	 ],
+	 "size": [
+	  0.203858614,
+	  0.067369625,
+	  0.283663541
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Colliders/Collider (8)",
+   "pos": [
+	-0.356000066,
+	-0.0230000019,
+	1.64799976
+   ],
+   "rot": [
+	0,
+	-0.0860254839,
+	0,
+	0.996292949
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "tag": "Metal",
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  0,
+	  -0.05,
+	  0
+	 ],
+	 "size": [
+	  0.7,
+	  0.4,
+	  0.1
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Colliders/windowcol",
+   "pos": [
+	-0.006000042,
+	0.529000044,
+	0.5970001
+   ],
+   "rot": [
+	0.425149471,
+	0,
+	0,
+	0.9051232
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "layer": "Glass",
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  0,
+	  0,
+	  0
+	 ],
+	 "size": [
+	  0.4,
+	  0.05,
+	  0.5
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Colliders/windowcol (1)",
+   "pos": [
+	-0.357,
+	0.529000044,
+	0.5609999
+   ],
+   "rot": [
+	0.420836568,
+	-0.128595829,
+	0.06040331,
+	0.8959415
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "layer": "Glass",
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  0,
+	  0,
+	  0
+	 ],
+	 "size": [
+	  0.4,
+	  0.05,
+	  0.5
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Colliders/windowcol (2)",
+   "pos": [
+	0.357,
+	0.529000044,
+	0.5609999
+   ],
+   "rot": [
+	0.420834661,
+	0.128596544,
+	-0.0604033135,
+	0.89594233
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "layer": "Glass",
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  0,
+	  0,
+	  0
+	 ],
+	 "size": [
+	  0.4,
+	  0.05,
+	  0.5
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Colliders/windowcol (3)",
+   "pos": [
+	0.00599074364,
+	0.496000051,
+	-1.30308819
+   ],
+   "rot": [
+	5.362555e-05,
+	-0.9051231,
+	0.42514962,
+	0.00011391937
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "layer": "Glass",
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  0,
+	  0,
+	  0
+	 ],
+	 "size": [
+	  0.4,
+	  0.05,
+	  0.5
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Colliders/windowcol (4)",
+   "pos": [
+	0.35699904,
+	0.496000051,
+	-1.26717567
+   ],
+   "rot": [
+	-0.0603503734,
+	-0.895957649,
+	0.420844257,
+	-0.128482968
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "layer": "Glass",
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  0,
+	  0,
+	  0
+	 ],
+	 "size": [
+	  0.5,
+	  0.05,
+	  0.5
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Colliders/Collider (10)",
+   "pos": [
+	0,
+	-0.296999931,
+	-0.218999863
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  0,
+	  0.00926411152,
+	  0.22343111
+	 ],
+	 "size": [
+	  0.16,
+	  0.09216237,
+	  1.7351675
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Colliders/MűszerfalCol",
+   "pos": [
+	0.00199997425,
+	0.0250000954,
+	0.6800003
+   ],
+   "rot": [
+	0.708812,
+	0.00502466,
+	0.00504924171,
+	0.7053615
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  -0.368192822,
+	  0.06410022,
+	  -0.137274086
+	 ],
+	 "size": [
+	  0.5636149,
+	  0.2782029,
+	  0.1049262
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Colliders/MűszerfalCol (2)",
+   "pos": [
+	0.00199997425,
+	0.0250000954,
+	0.6800003
+   ],
+   "rot": [
+	0.708812,
+	0.00502466,
+	0.00504924171,
+	0.7053615
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  0.107751064,
+	  0.06212308,
+	  -0.136768535
+	 ],
+	 "size": [
+	  0.01784158,
+	  0.2742489,
+	  0.10391745
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Colliders/MűszerfalCol (3)",
+   "pos": [
+	0.0011,
+	0.0863,
+	0.6803
+   ],
+   "rot": [
+	0.708812,
+	0.00502466,
+	0.00504924171,
+	0.7053615
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  0.006293416,
+	  0.0625510961,
+	  -0.20671761
+	 ],
+	 "size": [
+	  0.146841511,
+	  0.275107265,
+	  0.0638695061
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Colliders/MűszerfalCol (4)",
+   "pos": [
+	0.00199997425,
+	0.0250000954,
+	0.6800003
+   ],
+   "rot": [
+	0.708812,
+	0.00502466,
+	0.00504924171,
+	0.7053615
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  0.00730719464,
+	  0.06465352,
+	  -0.104188517
+	 ],
+	 "size": [
+	  0.218732238,
+	  0.279308558,
+	  0.0387546271
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Colliders/MűszerfalCol (5)",
+   "pos": [
+	0.00199997425,
+	0.0250000954,
+	0.6800003
+   ],
+   "rot": [
+	0.708812,
+	0.00502466,
+	0.00504924171,
+	0.7053615
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  -0.00511817,
+	  0.06051744,
+	  -0.183229044
+	 ],
+	 "size": [
+	  0.173388079,
+	  0.271039039,
+	  0.0168906748
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Colliders/MűszerfalCol (7)",
+   "pos": [
+	0.00199997425,
+	0.0250000954,
+	0.6800003
+   ],
+   "rot": [
+	0.708812,
+	0.00502466,
+	0.00504924171,
+	0.7053615
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  0.09733851,
+	  0.06384036,
+	  -0.238647386
+	 ],
+	 "size": [
+	  0.0386667,
+	  0.277683735,
+	  0.122703314
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Colliders/MűszerfalCol (8)",
+   "pos": [
+	0.00199997425,
+	0.0250000954,
+	0.6800003
+   ],
+   "rot": [
+	0.708812,
+	0.00502466,
+	0.00504924171,
+	0.7053615
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  -0.278634936,
+	  0.1302642,
+	  -0.223559886
+	 ],
+	 "size": [
+	  0.7427607,
+	  0.177652717,
+	  0.09552452
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Colliders/MűszerfalCol (9)",
+   "pos": [
+	0.00199997425,
+	0.0250000954,
+	0.6800003
+   ],
+   "rot": [
+	0.708812,
+	0.00502466,
+	0.00504924171,
+	0.7053615
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  -0.0341791846,
+	  0.177516818,
+	  -0.131741047
+	 ],
+	 "size": [
+	  0.253849745,
+	  0.0411097854,
+	  0.08696595
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Colliders/MűszerfalCol (6)",
+   "pos": [
+	0.00199997425,
+	0.0250000954,
+	0.6800003
+   ],
+   "rot": [
+	0.708812,
+	0.00502466,
+	0.00504924171,
+	0.7053615
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  -0.357004136,
+	  0.0583036244,
+	  -0.2873555
+	 ],
+	 "size": [
+	  0.5859923,
+	  0.2666092,
+	  0.0252870321
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Colliders/MűszerfalCol (10)",
+   "pos": [
+	0.00199997425,
+	0.0250000954,
+	0.6800003
+   ],
+   "rot": [
+	0.708812,
+	0.00502466,
+	0.00504924171,
+	0.7053615
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  -0.525785148,
+	  0.0583034866,
+	  -0.238690212
+	 ],
+	 "size": [
+	  0.2484335,
+	  0.2666092,
+	  0.119848177
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Colliders/MűszerfalCol (11)",
+   "pos": [
+	0.00199997425,
+	0.0250000954,
+	0.6800003
+   ],
+   "rot": [
+	0.708812,
+	0.00502466,
+	0.00504924171,
+	0.7053615
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  -0.0908971,
+	  0.05830353,
+	  -0.235205
+	 ],
+	 "size": [
+	  0.0537776873,
+	  0.2666092,
+	  0.112878233
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Colliders/Cube",
+   "pos": [
+	0.17876,
+	-0.25145,
+	-1.69973
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "tag": "Metal",
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  0,
+	  0,
+	  0
+	 ],
+	 "size": [
+	  0.04192149,
+	  0.04157669,
+	  0.5667325
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Colliders/Mount (1)",
+   "pos": [
+	0.005118966,
+	0.235990047,
+	0.6656208
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": false,
+	 "trigger": false,
+	 "center": [
+	  -0.172982633,
+	  -0.0156728029,
+	  0.0175933838
+	 ],
+	 "size": [
+	  0.5349952,
+	  0.167337179,
+	  0.102752686
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Colliders/Cube (1)",
+   "pos": [
+	-0.1741,
+	-0.25145,
+	-1.69973
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "tag": "Metal",
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  0,
+	  0,
+	  0
+	 ],
+	 "size": [
+	  0.0419214852,
+	  0.0415766947,
+	  0.5667325
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Colliders/Cube (2)",
+   "pos": [
+	-0.42152,
+	-0.2457,
+	-1.89988
+   ],
+   "rot": [
+	0,
+	-0.511891961,
+	0,
+	0.859049857
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "tag": "Metal",
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  0,
+	  0,
+	  0
+	 ],
+	 "size": [
+	  0.0419214852,
+	  0.0415766947,
+	  0.392269582
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Colliders/Cube (3)",
+   "pos": [
+	0.40356,
+	-0.2457,
+	-1.90162
+   ],
+   "rot": [
+	0,
+	0.529938757,
+	0,
+	0.8480359
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "tag": "Metal",
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  0,
+	  0,
+	  0
+	 ],
+	 "size": [
+	  0.0419214852,
+	  0.0415766947,
+	  0.427507162
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Colliders/Cube (4)",
+   "pos": [
+	0.10022,
+	-0.2457,
+	-2.01146
+   ],
+   "rot": [
+	0,
+	0.643741667,
+	0,
+	0.765242934
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "tag": "Metal",
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  0,
+	  0,
+	  0
+	 ],
+	 "size": [
+	  0.0419214852,
+	  0.0415766947,
+	  0.2600013
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Colliders/Cube (5)",
+   "pos": [
+	-0.1357,
+	-0.2457,
+	-2.0104
+   ],
+   "rot": [
+	0,
+	-0.643743157,
+	0,
+	0.7652417
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "tag": "Metal",
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  0,
+	  0,
+	  0
+	 ],
+	 "size": [
+	  0.0419214852,
+	  0.0415766947,
+	  0.2600013
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Colliders/Cube (6)",
+   "pos": [
+	-0.37863,
+	-0.20195,
+	-1.7266
+   ],
+   "rot": [
+	0,
+	-0.723436236,
+	0,
+	0.6903912
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "tag": "Metal",
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  0,
+	  0,
+	  0
+	 ],
+	 "size": [
+	  0.234539375,
+	  0.00747552747,
+	  0.262653172
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Colliders/Cube (7)",
+   "pos": [
+	0.3884,
+	-0.20195,
+	-1.7203
+   ],
+   "rot": [
+	0,
+	-0.6167756,
+	0,
+	0.787139058
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "tag": "Metal",
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  0,
+	  0,
+	  0
+	 ],
+	 "size": [
+	  0.234539375,
+	  0.00747552747,
+	  0.226774737
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Colliders/Cube (8)",
+   "pos": [
+	-0.30406,
+	-0.27794,
+	-1.75894
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "tag": "Metal",
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  0,
+	  0,
+	  0
+	 ],
+	 "size": [
+	  0.186007872,
+	  0.109963164,
+	  0.390523046
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Colliders/Collider (18)",
+   "pos": [
+	0,
+	-0.275,
+	1.341
+   ],
+   "rot": [
+	-0.07104393,
+	0,
+	0,
+	0.99747324
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "tag": "Metal",
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  0,
+	  1.272878e-10,
+	  -0.0125197032
+	 ],
+	 "size": [
+	  1.4,
+	  0.05,
+	  0.7660794
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Colliders/Collider (19)",
+   "pos": [
+	0.6420001,
+	-0.0450000763,
+	1.11999989
+   ],
+   "rot": [
+	-0.0451338328,
+	0.705664933,
+	-0.04513384,
+	0.705664933
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "tag": "Metal",
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  0.007795811,
+	  -0.102108628,
+	  7.98342449e-17
+	 ],
+	 "size": [
+	  0.9844084,
+	  0.295782745,
+	  0.1
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Colliders/Collider (20)",
+   "pos": [
+	-0.6420001,
+	-0.045,
+	1.12
+   ],
+   "rot": [
+	-0.0451338328,
+	0.705664933,
+	-0.04513384,
+	0.705664933
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "tag": "Metal",
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  0.00897072349,
+	  -0.09755549,
+	  2.101947e-16
+	 ],
+	 "size": [
+	  0.9820585,
+	  0.304889023,
+	  0.1
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/centerofmass",
+   "pos": [
+	0,
+	-0.369,
+	-0.6
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ]
+  },
+  {
+   "path": "Car01/CarCanvas",
+   "pos": [
+	-0.05,
+	0.242,
+	0.391
+   ],
+   "rot": [
+	0.0217721835,
+	0,
+	0,
+	0.999763
+   ],
+   "scale": [
+	0.0005,
+	0.0005,
+	1
+   ],
+   "active": false,
+   "layer": "UI",
+   "instance_of": "res://assets/items/cars/car_canvas/"
+  },
+  {
+   "path": "Car01/car1",
+   "pos": [
+	0,
+	0,
+	0
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ]
+  },
+  {
+   "path": "Car01/car1/SteeringWheel",
+   "pos": [
+	-0.260586858,
+	0.2788782,
+	0.3604374
+   ],
+   "rot": [
+	0.6681271,
+	0.6681275,
+	0.231529444,
+	-0.231529564
+   ],
+   "scale": [
+	100.000046,
+	100.000076,
+	100.000031
+   ]
+  },
+  {
+   "path": "Car01/car1/SteeringWheel/steering wheel",
+   "pos": [
+	0,
+	0,
+	0
+   ],
+   "rot": [
+	0,
+	-1.872535e-07,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "mesh": {
+	"glb": "res://assets/shared/meshes/car01.glb",
+	"node": "steering wheel",
+	"unity_name": "steering wheel",
+	"match": "exact",
+	"submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/darkrubber.tres"
+   ]
+  },
+  {
+   "path": "Car01/car1/SteeringWheel/steering wheel/CockpitBlood (1)",
+   "pos": [
+	-0.000147,
+	1.3e-05,
+	0.001525
+   ],
+   "rot": [
+	-0.881148934,
+	-0.4691289,
+	-0.05218141,
+	-0.0277818646
+   ],
+   "scale": [
+	0.009999995,
+	0.009999997,
+	0.009999999
+   ],
+   "active": false
+  },
+  {
+   "path": "Car01/car1/SteeringWheel/steering wheel/LH",
+   "pos": [
+	5e-05,
+	-0.00185,
+	-0.00017
+   ],
+   "rot": [
+	0.960803449,
+	-5.96046377e-08,
+	0.277230561,
+	7.450591e-09
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ]
+  },
+  {
+   "path": "Car01/car1/SteeringWheel/steering wheel/RH",
+   "pos": [
+	5e-05,
+	0.00185,
+	-0.00017
+   ],
+   "rot": [
+	0,
+	0.9608034,
+	0,
+	0.27723068
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ]
+  },
+  {
+   "path": "Car01/car1/SteeringWheel/steering wheel/PushGripHandPos",
+   "pos": [
+	0.00184287783,
+	0,
+	1.61453845e-05
+   ],
+   "rot": [
+	-0.7032708,
+	-0.7032711,
+	-0.0735527351,
+	-0.0735529438
+   ],
+   "scale": [
+	0.009999996,
+	0.01,
+	0.0100000026
+   ]
+  },
+  {
+   "path": "Car01/car1/TRRROT",
+   "pos": [
+	0.59356916,
+	-0.429999948,
+	-1.35200024
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ]
+  },
+  {
+   "path": "Car01/car1/TRRROT/TRR",
+   "pos": [
+	0,
+	0,
+	0
+   ],
+   "rot": [
+	0,
+	1,
+	0,
+	0
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ]
+  },
+  {
+   "path": "Car01/car1/TRRROT/TRR/RRWheelSlotScript",
+   "pos": [
+	0,
+	0,
+	0
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	-1,
+	1,
+	1
+   ],
+   "layer": "ray",
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": true,
+	 "center": [
+	  0,
+	  0,
+	  0
+	 ],
+	 "size": [
+	  0.2,
+	  0.4,
+	  0.4
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/car1/TRRROT/TRR/DT",
+   "pos": [
+	-0.167,
+	0,
+	0
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	-1,
+	1,
+	1
+   ]
+  },
+  {
+   "path": "Car01/car1/TRRROT/tire2kerekagyblend",
+   "pos": [
+	0,
+	0,
+	0
+   ],
+   "rot": [
+	0,
+	1,
+	0,
+	0
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "instance_of": "res://assets/shared/meshes/tire2kerekagyblend.glb"
+  },
+  {
+   "path": "Car01/car1/TRRROT/tire2kerekagyblend/Cylinder.004",
+   "pos": [
+	-0.07944136,
+	7.634662e-08,
+	-4.584217e-07
+   ],
+   "rot": [
+	-0.5,
+	-0.49999997,
+	0.5,
+	0.50000006
+   ],
+   "scale": [
+	118.164536,
+	118.164536,
+	118.164536
+   ],
+   "inside_instance": "Car01/car1/TRRROT/tire2kerekagyblend",
+   "mesh": {
+	"glb": "res://assets/shared/meshes/tire2kerekagyblend.glb",
+	"node": "screw",
+	"unity_name": "Cylinder.004",
+	"match": "normalized",
+	"submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/fem4.tres"
+   ]
+  },
+  {
+   "path": "Car01/car1/TRRROT/tire2kerekagyblend/kerekagy",
+   "pos": [
+	0,
+	0,
+	0
+   ],
+   "rot": [
+	-0.7071068,
+	0,
+	0,
+	0.7071067
+   ],
+   "scale": [
+	100,
+	100,
+	100
+   ],
+   "inside_instance": "Car01/car1/TRRROT/tire2kerekagyblend",
+   "mesh": {
+	"glb": "res://assets/shared/meshes/tire2kerekagyblend.glb",
+	"node": "kerekagy",
+	"unity_name": "kerekagy",
+	"match": "exact",
+	"submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/fem5nemcsillog.tres"
+   ]
+  },
+  {
+   "path": "Car01/car1/TRRROT/tire2kerekagyblend/screw",
+   "pos": [
+	0.16381979,
+	0,
+	0
+   ],
+   "rot": [
+	-0.7071068,
+	0,
+	0,
+	0.7071067
+   ],
+   "scale": [
+	100,
+	100,
+	100
+   ],
+   "inside_instance": "Car01/car1/TRRROT/tire2kerekagyblend",
+   "mesh": {
+	"glb": "res://assets/shared/meshes/tire2kerekagyblend.glb",
+	"node": "screw",
+	"unity_name": "screw",
+	"match": "exact",
+	"submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/fem5.tres"
+   ]
+  },
+  {
+   "path": "Car01/car1/TFRROT",
+   "pos": [
+	0.6420001,
+	-0.429999948,
+	1.06299973
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ]
+  },
+  {
+   "path": "Car01/car1/TFRROT/TFR",
+   "pos": [
+	0,
+	0,
+	0
+   ],
+   "rot": [
+	0,
+	1,
+	0,
+	0
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ]
+  },
+  {
+   "path": "Car01/car1/TFRROT/TFR/FRWheelSlotScript",
+   "pos": [
+	0,
+	0,
+	0
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "layer": "ray",
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": true,
+	 "center": [
+	  0,
+	  0,
+	  0
+	 ],
+	 "size": [
+	  0.2,
+	  0.4,
+	  0.4
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/car1/TFRROT/TFR/DT",
+   "pos": [
+	-0.228,
+	0,
+	0
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ]
+  },
+  {
+   "path": "Car01/car1/TFRROT/tire2kerekagyblend",
+   "pos": [
+	0,
+	0,
+	0
+   ],
+   "rot": [
+	0,
+	1,
+	0,
+	0
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "instance_of": "res://assets/shared/meshes/tire2kerekagyblend.glb"
+  },
+  {
+   "path": "Car01/car1/TFRROT/tire2kerekagyblend/Cylinder.004",
+   "pos": [
+	-0.07944136,
+	7.634662e-08,
+	-4.584217e-07
+   ],
+   "rot": [
+	-0.5,
+	-0.49999997,
+	0.5,
+	0.50000006
+   ],
+   "scale": [
+	118.164536,
+	118.164536,
+	118.164536
+   ],
+   "inside_instance": "Car01/car1/TFRROT/tire2kerekagyblend",
+   "mesh": {
+	"glb": "res://assets/shared/meshes/tire2kerekagyblend.glb",
+	"node": "screw",
+	"unity_name": "Cylinder.004",
+	"match": "normalized",
+	"submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/fem4.tres"
+   ]
+  },
+  {
+   "path": "Car01/car1/TFRROT/tire2kerekagyblend/kerekagy",
+   "pos": [
+	0,
+	0,
+	0
+   ],
+   "rot": [
+	-0.7071068,
+	0,
+	0,
+	0.7071067
+   ],
+   "scale": [
+	100,
+	100,
+	100
+   ],
+   "inside_instance": "Car01/car1/TFRROT/tire2kerekagyblend",
+   "mesh": {
+	"glb": "res://assets/shared/meshes/tire2kerekagyblend.glb",
+	"node": "kerekagy",
+	"unity_name": "kerekagy",
+	"match": "exact",
+	"submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/fem5nemcsillog.tres"
+   ]
+  },
+  {
+   "path": "Car01/car1/TFRROT/tire2kerekagyblend/screw",
+   "pos": [
+	0.16381979,
+	0,
+	0
+   ],
+   "rot": [
+	-0.7071068,
+	0,
+	0,
+	0.7071067
+   ],
+   "scale": [
+	100,
+	100,
+	100
+   ],
+   "inside_instance": "Car01/car1/TFRROT/tire2kerekagyblend",
+   "mesh": {
+	"glb": "res://assets/shared/meshes/tire2kerekagyblend.glb",
+	"node": "screw",
+	"unity_name": "screw",
+	"match": "exact",
+	"submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/fem5.tres"
+   ]
+  },
+  {
+   "path": "Car01/car1/TRLROT",
+   "pos": [
+	-0.59356916,
+	-0.429999948,
+	-1.35200024
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ]
+  },
+  {
+   "path": "Car01/car1/TRLROT/TRL",
+   "pos": [
+	0,
+	0,
+	0
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ]
+  },
+  {
+   "path": "Car01/car1/TRLROT/TRL/RLWheelSlotScript",
+   "pos": [
+	0,
+	0,
+	0
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	-1,
+	1,
+	1
+   ],
+   "layer": "ray",
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": true,
+	 "center": [
+	  0,
+	  0,
+	  0
+	 ],
+	 "size": [
+	  0.2,
+	  0.4,
+	  0.4
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/car1/TRLROT/TRL/DT",
+   "pos": [
+	-0.281,
+	0,
+	0
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	-1,
+	1,
+	1
+   ]
+  },
+  {
+   "path": "Car01/car1/TRLROT/tire2kerekagyblend",
+   "pos": [
+	0,
+	0,
+	0
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "instance_of": "res://assets/shared/meshes/tire2kerekagyblend.glb"
+  },
+  {
+   "path": "Car01/car1/TRLROT/tire2kerekagyblend/Cylinder.004",
+   "pos": [
+	-0.07944136,
+	7.634662e-08,
+	-4.584217e-07
+   ],
+   "rot": [
+	-0.5,
+	-0.49999997,
+	0.5,
+	0.50000006
+   ],
+   "scale": [
+	118.164536,
+	118.164536,
+	118.164536
+   ],
+   "inside_instance": "Car01/car1/TRLROT/tire2kerekagyblend",
+   "mesh": {
+	"glb": "res://assets/shared/meshes/tire2kerekagyblend.glb",
+	"node": "screw",
+	"unity_name": "Cylinder.004",
+	"match": "normalized",
+	"submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/fem4.tres"
+   ]
+  },
+  {
+   "path": "Car01/car1/TRLROT/tire2kerekagyblend/kerekagy",
+   "pos": [
+	0,
+	0,
+	0
+   ],
+   "rot": [
+	-0.7071068,
+	0,
+	0,
+	0.7071067
+   ],
+   "scale": [
+	100,
+	100,
+	100
+   ],
+   "inside_instance": "Car01/car1/TRLROT/tire2kerekagyblend",
+   "mesh": {
+	"glb": "res://assets/shared/meshes/tire2kerekagyblend.glb",
+	"node": "kerekagy",
+	"unity_name": "kerekagy",
+	"match": "exact",
+	"submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/fem5nemcsillog.tres"
+   ]
+  },
+  {
+   "path": "Car01/car1/TRLROT/tire2kerekagyblend/screw",
+   "pos": [
+	0.16381979,
+	0,
+	0
+   ],
+   "rot": [
+	-0.7071068,
+	0,
+	0,
+	0.7071067
+   ],
+   "scale": [
+	100,
+	100,
+	100
+   ],
+   "inside_instance": "Car01/car1/TRLROT/tire2kerekagyblend",
+   "mesh": {
+	"glb": "res://assets/shared/meshes/tire2kerekagyblend.glb",
+	"node": "screw",
+	"unity_name": "screw",
+	"match": "exact",
+	"submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/fem5.tres"
+   ]
+  },
+  {
+   "path": "Car01/car1/TFLROT",
+   "pos": [
+	-0.6420001,
+	-0.429999948,
+	1.06299973
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ]
+  },
+  {
+   "path": "Car01/car1/TFLROT/TFL",
+   "pos": [
+	0,
+	0,
+	0
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ]
+  },
+  {
+   "path": "Car01/car1/TFLROT/TFL/FLWheelSlotScript",
+   "pos": [
+	0,
+	0,
+	0
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	-1,
+	1,
+	1
+   ],
+   "layer": "ray",
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": true,
+	 "center": [
+	  0,
+	  0,
+	  0
+	 ],
+	 "size": [
+	  0.2,
+	  0.4,
+	  0.4
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/car1/TFLROT/TFL/DT",
+   "pos": [
+	-0.298,
+	0,
+	0
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	-1,
+	1,
+	1
+   ]
+  },
+  {
+   "path": "Car01/car1/TFLROT/tire2kerekagyblend",
+   "pos": [
+	0,
+	0,
+	0
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "instance_of": "res://assets/shared/meshes/tire2kerekagyblend.glb"
+  },
+  {
+   "path": "Car01/car1/TFLROT/tire2kerekagyblend/Cylinder.004",
+   "pos": [
+	-0.07944136,
+	7.634662e-08,
+	-4.584217e-07
+   ],
+   "rot": [
+	-0.5,
+	-0.49999997,
+	0.5,
+	0.50000006
+   ],
+   "scale": [
+	118.164536,
+	118.164536,
+	118.164536
+   ],
+   "inside_instance": "Car01/car1/TFLROT/tire2kerekagyblend",
+   "mesh": {
+	"glb": "res://assets/shared/meshes/tire2kerekagyblend.glb",
+	"node": "screw",
+	"unity_name": "Cylinder.004",
+	"match": "normalized",
+	"submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/fem4.tres"
+   ]
+  },
+  {
+   "path": "Car01/car1/TFLROT/tire2kerekagyblend/kerekagy",
+   "pos": [
+	0,
+	0,
+	0
+   ],
+   "rot": [
+	-0.7071068,
+	0,
+	0,
+	0.7071067
+   ],
+   "scale": [
+	100,
+	100,
+	100
+   ],
+   "inside_instance": "Car01/car1/TFLROT/tire2kerekagyblend",
+   "mesh": {
+	"glb": "res://assets/shared/meshes/tire2kerekagyblend.glb",
+	"node": "kerekagy",
+	"unity_name": "kerekagy",
+	"match": "exact",
+	"submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/fem5nemcsillog.tres"
+   ]
+  },
+  {
+   "path": "Car01/car1/TFLROT/tire2kerekagyblend/screw",
+   "pos": [
+	0.16381979,
+	0,
+	0
+   ],
+   "rot": [
+	-0.7071068,
+	0,
+	0,
+	0.7071067
+   ],
+   "scale": [
+	100,
+	100,
+	100
+   ],
+   "inside_instance": "Car01/car1/TFLROT/tire2kerekagyblend",
+   "mesh": {
+	"glb": "res://assets/shared/meshes/tire2kerekagyblend.glb",
+	"node": "screw",
+	"unity_name": "screw",
+	"match": "exact",
+	"submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/fem5.tres"
+   ]
+  },
+  {
+   "path": "Car01/car1/RR",
+   "pos": [
+	0.59356916,
+	-0.129999876,
+	-1.35200024
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "layer": "wheel",
+   "colliders": [
+	{
+	 "type": "WheelCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  0,
+	  0,
+	  0
+	 ],
+	 "radius": 0.3
+	}
+   ]
+  },
+  {
+   "path": "Car01/car1/FR",
+   "pos": [
+	0.6420001,
+	-0.129999876,
+	1.06299973
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "layer": "wheel",
+   "colliders": [
+	{
+	 "type": "WheelCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  0,
+	  0,
+	  0
+	 ],
+	 "radius": 0.3
+	}
+   ]
+  },
+  {
+   "path": "Car01/car1/RL",
+   "pos": [
+	-0.59356916,
+	-0.129999876,
+	-1.35200024
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "layer": "wheel",
+   "colliders": [
+	{
+	 "type": "WheelCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  0,
+	  0,
+	  0
+	 ],
+	 "radius": 0.3
+	}
+   ]
+  },
+  {
+   "path": "Car01/car1/FL",
+   "pos": [
+	-0.6420001,
+	-0.129999876,
+	1.06299973
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "layer": "wheel",
+   "colliders": [
+	{
+	 "type": "WheelCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  0,
+	  0,
+	  0
+	 ],
+	 "radius": 0.3
+	}
+   ]
+  },
+  {
+   "path": "Car01/car1/Sounds",
+   "pos": [
+	0,
+	0,
+	-1.77700043
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ]
+  },
+  {
+   "path": "Car01/car1/HornSound",
+   "pos": [
+	0,
+	0,
+	1.38599968
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "instance_of": "res://assets/items/horn_sound/"
+  },
+  {
+   "path": "Car01/car1/valtoSOund",
+   "pos": [
+	0,
+	-0.384000063,
+	0.156999588
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ]
+  },
+  {
+   "path": "Car01/car1/InteractLight",
+   "pos": [
+	-0.4942,
+	0.170099974,
+	0.6014004
+   ],
+   "rot": [
+	2.18556941e-08,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "instance_of": "res://assets/items/cars/interact_light/",
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": true,
+	 "center": [
+	  0,
+	  0,
+	  0
+	 ],
+	 "size": [
+	  0.1,
+	  0.1,
+	  0.1
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/car1/InteractIgnition",
+   "pos": [
+	-0.108100057,
+	0.103800058,
+	0.6014004
+   ],
+   "rot": [
+	2.18556941e-08,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "instance_of": "res://assets/items/cars/interact_ignition/",
+   "colliders": [
+	{
+	 "type": "SphereCollider",
+	 "enabled": true,
+	 "trigger": true,
+	 "center": [
+	  0,
+	  0,
+	  0
+	 ],
+	 "radius": 0.05
+	}
+   ]
+  },
+  {
+   "path": "Car01/car1/InteractHandbrake",
+   "pos": [
+	-0.02530229,
+	-0.244837284,
+	0.0266819
+   ],
+   "rot": [
+	-0.8036338,
+	0,
+	0,
+	0.5951241
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "instance_of": "res://assets/items/cars/interact_handbrake/",
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": true,
+	 "center": [
+	  0,
+	  -0.122734487,
+	  0.0502507873
+	 ],
+	 "size": [
+	  0.09295374,
+	  0.249567911,
+	  0.185467288
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/car1/InteractHorn",
+   "pos": [
+	-0.260586858,
+	0.23977232,
+	0.410085678
+   ],
+   "rot": [
+	-0.327432,
+	-9.034836e-08,
+	-2.38418579e-07,
+	-0.9448748
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "instance_of": "res://assets/items/cars/interact_horn/",
+   "colliders": [
+	{
+	 "type": "SphereCollider",
+	 "enabled": true,
+	 "trigger": true,
+	 "center": [
+	  0,
+	  0,
+	  0
+	 ],
+	 "radius": 0.05
+	}
+   ]
+  },
+  {
+   "path": "Car01/CamRot",
+   "pos": [
+	0,
+	0.6,
+	0
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "layer": "Ignore Raycast"
+  },
+  {
+   "path": "Car01/CamRot/CarCamera",
+   "pos": [
+	0,
+	0,
+	-5
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "layer": "Ignore Raycast"
+  },
+  {
+   "path": "Car01/interior",
+   "pos": [
+	-0.0034,
+	0.1474,
+	-0.2843
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "layer": "interior",
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  0,
+	  -0.2244376,
+	  0.02129674
+	 ],
+	 "size": [
+	  1.15,
+	  0.5511248,
+	  3.75191832
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/interior (1)",
+   "pos": [
+	-0.0034,
+	0.701,
+	-0.2843
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "layer": "interior",
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  0,
+	  -0.268669844,
+	  -0.0753593445
+	 ],
+	 "size": [
+	  1.15,
+	  0.4626603,
+	  2.11041069
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/InteriorLight",
+   "pos": [
+	-0.5282,
+	0.5873,
+	-0.2224
+   ],
+   "rot": [
+	-0.535128,
+	-0.4622101,
+	0.462210178,
+	0.535127759
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "layer": "ray",
+   "instance_of": "res://assets/items/cars/interior_light/",
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  0,
+	  0,
+	  0.01542845
+	 ],
+	 "size": [
+	  0.1117277,
+	  0.07131348,
+	  0.03540766
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/brakeSound",
+   "pos": [
+	0,
+	-0.35,
+	1.101
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ]
+  },
+  {
+   "path": "Car01/ReverseSound",
+   "pos": [
+	0,
+	-0.368,
+	-0.352
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ]
+  },
+  {
+   "path": "Car01/RLamp",
+   "pos": [
+	0.304,
+	0.044,
+	-2.209
+   ],
+   "rot": [
+	0,
+	0.999669135,
+	-0.0257249773,
+	0
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "active": false
+  },
+  {
+   "path": "Car01/RLamp",
+   "pos": [
+	-0.302,
+	0.044,
+	-2.209
+   ],
+   "rot": [
+	0,
+	0.999669135,
+	-0.0257249773,
+	0
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "active": false
+  },
+  {
+   "path": "Car01/FLamp (1)",
+   "pos": [
+	0.412,
+	0.044,
+	-2.209
+   ],
+   "rot": [
+	0,
+	0.99998945,
+	0.004591041,
+	0
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "active": false
+  },
+  {
+   "path": "Car01/FLamp (2)",
+   "pos": [
+	-0.412,
+	0.044,
+	-2.209
+   ],
+   "rot": [
+	0,
+	0.99998945,
+	0.004591041,
+	0
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "active": false
+  },
+  {
+   "path": "Car01/TankCap",
+   "pos": [
+	0.7254,
+	0.061,
+	1.417
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ]
+  },
+  {
+   "path": "Car01/TankCap/TankCap",
+   "pos": [
+	-0.0105,
+	0,
+	0
+   ],
+   "rot": [
+	0,
+	0.7071068,
+	0,
+	0.7071068
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "layer": "tankcap",
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  -6.3379955e-17,
+	  0,
+	  0.0267900247
+	 ],
+	 "size": [
+	  0.15,
+	  0.15,
+	  0.09641997
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/TankCap/TankCap/Particle System",
+   "pos": [
+	0,
+	0,
+	0.0325
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "layer": "Water"
+  },
+  {
+   "path": "Car01/TankCap/TankCap/Particle System/SubEmitter0",
+   "pos": [
+	0,
+	0,
+	0
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "active": false,
+   "layer": "Water"
+  },
+  {
+   "path": "Car01/TankCap/ClosedPos",
+   "pos": [
+	-0.00400006771,
+	0.0214000829,
+	0
+   ],
+   "rot": [
+	0.00474327,
+	-0.0350317769,
+	0.1340909,
+	0.9903383
+   ],
+   "scale": [
+	0.0200000014,
+	0.099999994,
+	0.100000016
+   ]
+  },
+  {
+   "path": "Car01/TankCap/OpenPos",
+   "pos": [
+	0.0389000177,
+	0.0331998952,
+	0.06490016
+   ],
+   "rot": [
+	0.09964334,
+	-0.7359232,
+	0.08985584,
+	0.6636371
+   ],
+   "scale": [
+	0.0199999958,
+	0.09999999,
+	0.09999999
+   ]
+  },
+  {
+   "path": "Car01/TankCap/Cap",
+   "pos": [
+	-0.004,
+	0.0214,
+	0
+   ],
+   "rot": [
+	0.00474327,
+	-0.0350317769,
+	0.1340909,
+	0.9903383
+   ],
+   "scale": [
+	0.02,
+	0.1,
+	0.1
+   ],
+   "mesh": {
+	"glb": "res://assets/shared/meshes/defcube.glb",
+	"node": "DefCube",
+	"unity_name": "DefCube",
+	"match": "exact",
+	"submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/lada1_used.tres"
+   ]
+  },
+  {
+   "path": "Car01/TankCap/Hole",
+   "pos": [
+	-0.004,
+	0.0214,
+	0
+   ],
+   "rot": [
+	0.00474327,
+	-0.0350317769,
+	0.1340909,
+	0.9903383
+   ],
+   "scale": [
+	0.019,
+	0.09,
+	0.09
+   ],
+   "mesh": {
+	"glb": "res://assets/shared/meshes/defcube.glb",
+	"node": "DefCube",
+	"unity_name": "DefCube",
+	"match": "exact",
+	"submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/black.tres"
+   ]
+  },
+  {
+   "path": "Car01/TankCap/Collider (8)",
+   "pos": [
+	-0.0194,
+	-0.01879993,
+	0.00309979916
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	0.6006,
+	1,
+	1
+   ],
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  0,
+	  0,
+	  0
+	 ],
+	 "size": [
+	  0.1,
+	  0.02,
+	  0.1
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/HandBrakeRot",
+   "pos": [
+	-0.02530229,
+	-0.244837284,
+	0.0266819
+   ],
+   "rot": [
+	-0.7071068,
+	0,
+	0,
+	0.7071067
+   ],
+   "scale": [
+	100,
+	99.99994,
+	99.99994
+   ]
+  },
+  {
+   "path": "Car01/HandBrakeRot/HandBrake",
+   "pos": [
+	0,
+	0,
+	0
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ]
+  },
+  {
+   "path": "Car01/HandBrakeRot/HandBrake/hand brake",
+   "pos": [
+	0,
+	0,
+	0
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "mesh": {
+	"glb": "res://assets/shared/meshes/car01.glb",
+	"node": "hand brake",
+	"unity_name": "hand brake",
+	"match": "exact",
+	"submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/fem2.tres"
+   ]
+  },
+  {
+   "path": "Car01/HandBrakeRot/HandBrake/HandBrakeHandPos",
+   "pos": [
+	0,
+	-0.00204400183,
+	0.000155000482
+   ],
+   "rot": [
+	0.7071067,
+	0.707106948,
+	-2.98023224e-08,
+	-5.96046448e-08
+   ],
+   "scale": [
+	0.01,
+	0.0100000035,
+	0.0100000035
+   ]
+  },
+  {
+   "path": "Car01/BrakePedalRot",
+   "pos": [
+	-0.220692277,
+	-0.117661476,
+	0.919951439
+   ],
+   "rot": [
+	0.9280944,
+	-6.170058e-17,
+	6.17005533e-17,
+	-0.372345
+   ],
+   "scale": [
+	100,
+	100,
+	100
+   ]
+  },
+  {
+   "path": "Car01/BrakePedalRot/BrakePedal",
+   "pos": [
+	0,
+	0,
+	0
+   ],
+   "rot": [
+	0,
+	-3.30872245e-24,
+	-1.323489e-23,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ]
+  },
+  {
+   "path": "Car01/BrakePedalRot/BrakePedal/brake pedal",
+   "pos": [
+	0,
+	0,
+	0
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "mesh": {
+	"glb": "res://assets/shared/meshes/car01.glb",
+	"node": "brake pedal",
+	"unity_name": "brake pedal",
+	"match": "exact",
+	"submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/pedal.tres"
+   ]
+  },
+  {
+   "path": "Car01/BrakePedalRot/BrakePedal/BrakePos",
+   "pos": [
+	-1.50001042e-05,
+	0.00173299934,
+	0.000225999655
+   ],
+   "rot": [
+	0.679000556,
+	-1.81933413e-24,
+	7.469608e-24,
+	0.7341378
+   ],
+   "scale": [
+	0.01,
+	0.0100000035,
+	0.0100000035
+   ]
+  },
+  {
+   "path": "Car01/Clutch",
+   "pos": [
+	-0.3245387,
+	-0.117661476,
+	0.919951439
+   ],
+   "rot": [
+	0.9280944,
+	-6.170058e-17,
+	6.17005533e-17,
+	-0.372345
+   ],
+   "scale": [
+	100,
+	100,
+	100
+   ]
+  },
+  {
+   "path": "Car01/Clutch/ClutchPedal",
+   "pos": [
+	0,
+	0,
+	0
+   ],
+   "rot": [
+	0,
+	-3.30872245e-24,
+	-1.323489e-23,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ]
+  },
+  {
+   "path": "Car01/Clutch/ClutchPedal/couple pedal",
+   "pos": [
+	0,
+	0,
+	0
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "mesh": {
+	"glb": "res://assets/shared/meshes/car01.glb",
+	"node": "couple pedal",
+	"unity_name": "couple pedal",
+	"match": "exact",
+	"submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/pedal.tres"
+   ]
+  },
+  {
+   "path": "Car01/Clutch/ClutchPedal/ClutchPos",
+   "pos": [
+	0,
+	0.0017326849,
+	0.0002255088
+   ],
+   "rot": [
+	0.679000556,
+	-1.81933413e-24,
+	7.469608e-24,
+	0.7341378
+   ],
+   "scale": [
+	0.01,
+	0.0100000026,
+	0.0100000026
+   ]
+  },
+  {
+   "path": "Car01/GasPedalRot",
+   "pos": [
+	-0.100437284,
+	-0.329483032,
+	0.7922993
+   ],
+   "rot": [
+	0.9280944,
+	-6.170058e-17,
+	6.17005533e-17,
+	-0.372345
+   ],
+   "scale": [
+	100,
+	100,
+	100
+   ]
+  },
+  {
+   "path": "Car01/GasPedalRot/GasPedal",
+   "pos": [
+	0,
+	0,
+	0
+   ],
+   "rot": [
+	0,
+	-3.30872245e-24,
+	-1.323489e-23,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ]
+  },
+  {
+   "path": "Car01/GasPedalRot/GasPedal/gas pedal",
+   "pos": [
+	0,
+	0,
+	0
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "mesh": {
+	"glb": "res://assets/shared/meshes/car01.glb",
+	"node": "gas pedal",
+	"unity_name": "gas pedal",
+	"match": "exact",
+	"submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/pedal.tres"
+   ]
+  },
+  {
+   "path": "Car01/GasPedalRot/GasPedal/GasPos",
+   "pos": [
+	0,
+	-0.000732401735,
+	0.000369693356
+   ],
+   "rot": [
+	0.5028509,
+	-4.1102e-25,
+	1.80478974e-23,
+	0.864373267
+   ],
+   "scale": [
+	0.01,
+	0.0100000054,
+	0.0100000054
+   ]
+  },
+  {
+   "path": "Car01/CockpitBlood",
+   "pos": [
+	-0.2739,
+	0.3321,
+	0.4436
+   ],
+   "rot": [
+	0.259203345,
+	-0.07909267,
+	0.280931264,
+	0.9206713
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "active": false
+  },
+  {
+   "path": "Car01/Hamutarto",
+   "pos": [
+	0.005118966,
+	0.235990047,
+	0.6656208
+   ],
+   "rot": [
+	2.18556941e-08,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	100,
+	100,
+	100
+   ]
+  },
+  {
+   "path": "Car01/Hamutarto/cockpit.002",
+   "pos": [
+	0,
+	0,
+	0
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "mesh": {
+	"glb": "res://assets/shared/meshes/car01.glb",
+	"node": "cockpit_002",
+	"unity_name": "cockpit.002",
+	"match": "normalized",
+	"submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/darkrubber.tres"
+   ]
+  },
+  {
+   "path": "Car01/Hamutarto/HamutatoCollider",
+   "pos": [
+	0,
+	1.9e-05,
+	2.8e-05
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  0,
+	  5.68479256e-19,
+	  -0.000605335168
+	 ],
+	 "size": [
+	  0.00145,
+	  0.0005,
+	  0.000139329466
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Hamutarto/HamutatoCollider/HamutatoCollider (1)",
+   "pos": [
+	0,
+	0,
+	0
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  0,
+	  -0.000229970916,
+	  3.959071e-05
+	 ],
+	 "size": [
+	  0.00145,
+	  4.00577665e-05,
+	  0.00124745362
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Hamutarto/HamutatoCollider/HamutatoCollider (2)",
+   "pos": [
+	0,
+	0,
+	0
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  0.0006962654,
+	  -9.185996e-21,
+	  3.959071e-05
+	 ],
+	 "size": [
+	  5.74678161e-05,
+	  0.0005,
+	  0.00124745362
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Hamutarto/HamutatoCollider/HamutatoCollider (3)",
+   "pos": [
+	0,
+	0,
+	0
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  -0.000705635233,
+	  -9.185996e-21,
+	  3.959071e-05
+	 ],
+	 "size": [
+	  3.872819e-05,
+	  0.0005,
+	  0.00124745362
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Hamutarto/HamutatoCollider/HamutatoCollider (4)",
+   "pos": [
+	0,
+	0,
+	0
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  0,
+	  3.193645e-19,
+	  0.000645621854
+	 ],
+	 "size": [
+	  0.00145,
+	  0.0005,
+	  3.539033e-05
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/Hamutarto/Mount",
+   "pos": [
+	0,
+	0,
+	0
+   ],
+   "rot": [
+	-2.18556941e-08,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	0.01,
+	0.01,
+	0.01
+   ],
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": false,
+	 "trigger": false,
+	 "center": [
+	  0.000115156174,
+	  0.00459063053,
+	  0.005487919
+	 ],
+	 "size": [
+	  0.139937639,
+	  0.05218339,
+	  0.126963615
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/HamutartoClosed",
+   "pos": [
+	0.005118966,
+	0.235990047,
+	0.6656208
+   ],
+   "rot": [
+	2.18556941e-08,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	100,
+	100,
+	100
+   ]
+  },
+  {
+   "path": "Car01/HamutartoOpen",
+   "pos": [
+	0.005118966,
+	0.235990047,
+	0.5775
+   ],
+   "rot": [
+	2.18556941e-08,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	100,
+	100,
+	100
+   ]
+  },
+  {
+   "path": "Car01/skoda-2019-04-24-kesz applizott",
+   "pos": [
+	0,
+	-2.202,
+	-2.62
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ]
+  },
+  {
+   "path": "Car01/skoda-2019-04-24-kesz applizott/switch.004",
+   "pos": [
+	0.06924702,
+	2.373032,
+	3.23411036
+   ],
+   "rot": [
+	2.18556941e-08,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	100,
+	100,
+	100
+   ],
+   "mesh": {
+	"glb": "res://assets/shared/meshes/car01.glb",
+	"node": "switch_004",
+	"unity_name": "switch.004",
+	"match": "normalized",
+	"submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/pedal.tres"
+   ]
+  },
+  {
+   "path": "Car01/skoda-2019-04-24-kesz applizott/brake light",
+   "pos": [
+	8.98444e-09,
+	3.04102373,
+	2.69840145
+   ],
+   "rot": [
+	-0.5,
+	-0.49999997,
+	0.5,
+	0.50000006
+   ],
+   "scale": [
+	100,
+	100,
+	100
+   ],
+   "mesh": {
+	"glb": "res://assets/shared/meshes/car01.glb",
+	"node": "brake light",
+	"unity_name": "brake light",
+	"match": "exact",
+	"submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/surfaces/red_lamp_off/red_lamp_off.tres"
+   ]
+  },
+  {
+   "path": "Car01/skoda-2019-04-24-kesz applizott/choke 2",
+   "pos": [
+	0.007996142,
+	1.96748,
+	2.66826344
+   ],
+   "rot": [
+	0.9280944,
+	-6.170058e-17,
+	6.17005533e-17,
+	-0.372345
+   ],
+   "scale": [
+	100,
+	100,
+	100
+   ],
+   "mesh": {
+	"glb": "res://assets/shared/meshes/car01.glb",
+	"node": "choke 2",
+	"unity_name": "choke 2",
+	"match": "exact",
+	"submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/fem2.tres"
+   ]
+  },
+  {
+   "path": "Car01/skoda-2019-04-24-kesz applizott/chrome line",
+   "pos": [
+	0,
+	3.3427,
+	2.66793966
+   ],
+   "rot": [
+	-0.5001039,
+	-0.499896079,
+	0.499896079,
+	0.5001039
+   ],
+   "scale": [
+	100,
+	100,
+	100
+   ],
+   "mesh": {
+	"glb": "res://assets/shared/meshes/car01.glb",
+	"node": "chrome line",
+	"unity_name": "chrome line",
+	"match": "exact",
+	"submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/fem2.tres"
+   ]
+  },
+  {
+   "path": "Car01/skoda-2019-04-24-kesz applizott/cockpit",
+   "pos": [
+	-0.429164082,
+	2.30179763,
+	3.50111055
+   ],
+   "rot": [
+	2.18556941e-08,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	100,
+	100,
+	100
+   ],
+   "mesh": {
+	"glb": "res://assets/shared/meshes/car01.glb",
+	"node": "cockpit",
+	"unity_name": "cockpit",
+	"match": "exact",
+	"submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/darkrubber_2.tres"
+   ]
+  },
+  {
+   "path": "Car01/skoda-2019-04-24-kesz applizott/cockpit.006",
+   "pos": [
+	0.510594,
+	2.44271731,
+	3.24449372
+   ],
+   "rot": [
+	2.18556941e-08,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	100,
+	100,
+	100
+   ],
+   "mesh": {
+	"glb": "res://assets/shared/meshes/car01.glb",
+	"node": "cockpit_006",
+	"unity_name": "cockpit.006",
+	"match": "normalized",
+	"submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/darkrubber.tres"
+   ]
+  },
+  {
+   "path": "Car01/skoda-2019-04-24-kesz applizott/cockpit.007",
+   "pos": [
+	-0.429164082,
+	2.31130385,
+	3.4647634
+   ],
+   "rot": [
+	2.18556941e-08,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	100,
+	100,
+	100
+   ],
+   "materials": [
+    "unity:Resources/unity_builtin_extra"
+   ]
+  },
+  {
+   "path": "Car01/skoda-2019-04-24-kesz applizott/TransmissionPaths",
+   "pos": [
+	0,
+	1.94857132,
+	3.10593033
+   ],
+   "rot": [
+	-0.7071068,
+	0,
+	0,
+	0.7071067
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ]
+  },
+  {
+   "path": "Car01/skoda-2019-04-24-kesz applizott/TransmissionPaths/TransmissionPath12",
+   "pos": [
+	0,
+	0,
+	0
+   ],
+   "rot": [
+	0.00751498342,
+	-0.125818565,
+	-0.034737248,
+	0.991416454
+   ],
+   "scale": [
+	100.000015,
+	100.000092,
+	100.000076
+   ]
+  },
+  {
+   "path": "Car01/skoda-2019-04-24-kesz applizott/TransmissionPaths/TransmissionPathN34",
+   "pos": [
+	0,
+	0,
+	0
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	99.99998,
+	99.99997,
+	99.9999847
+   ]
+  },
+  {
+   "path": "Car01/skoda-2019-04-24-kesz applizott/TransmissionPaths/TransmissionPathR",
+   "pos": [
+	0,
+	0,
+	0
+   ],
+   "rot": [
+	0.004295647,
+	0.112754919,
+	0.0657520145,
+	0.9914356
+   ],
+   "scale": [
+	99.99996,
+	100.0001,
+	100.000114
+   ]
+  },
+  {
+   "path": "Car01/skoda-2019-04-24-kesz applizott/TransmissionR",
+   "pos": [
+	0,
+	1.94857132,
+	3.10593033
+   ],
+   "rot": [
+	-0.858616054,
+	0.113038793,
+	-0.06526298,
+	0.495723248
+   ],
+   "scale": [
+	99.9999847,
+	100.000038,
+	100.000046
+   ]
+  },
+  {
+   "path": "Car01/skoda-2019-04-24-kesz applizott/TransmissionN",
+   "pos": [
+	0,
+	1.94857132,
+	3.10593033
+   ],
+   "rot": [
+	-0.7071068,
+	0,
+	0,
+	0.7071067
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ]
+  },
+  {
+   "path": "Car01/skoda-2019-04-24-kesz applizott/Transmission1",
+   "pos": [
+	0,
+	1.94857132,
+	3.10593033
+   ],
+   "rot": [
+	-0.6035537,
+	-0.0794592,
+	0.103553168,
+	0.786565959
+   ],
+   "scale": [
+	99.9999847,
+	100.000023,
+	100.000046
+   ]
+  },
+  {
+   "path": "Car01/skoda-2019-04-24-kesz applizott/Transmission2",
+   "pos": [
+	0,
+	1.94857132,
+	3.10593033
+   ],
+   "rot": [
+	-0.7865663,
+	-0.103553236,
+	0.07945911,
+	0.6035532
+   ],
+   "scale": [
+	99.9999847,
+	100,
+	100.000023
+   ]
+  },
+  {
+   "path": "Car01/skoda-2019-04-24-kesz applizott/Transmission3",
+   "pos": [
+	0,
+	1.94857132,
+	3.10593033
+   ],
+   "rot": [
+	-0.6087613,
+	0,
+	0,
+	0.7933535
+   ],
+   "scale": [
+	100,
+	100.000031,
+	100.000031
+   ]
+  },
+  {
+   "path": "Car01/skoda-2019-04-24-kesz applizott/Transmission4",
+   "pos": [
+	0,
+	1.94857132,
+	3.10593033
+   ],
+   "rot": [
+	-0.793352962,
+	0,
+	0,
+	0.608762
+   ],
+   "scale": [
+	100,
+	100.000053,
+	100.000053
+   ]
+  },
+  {
+   "path": "Car01/skoda-2019-04-24-kesz applizott/Transmission",
+   "pos": [
+	0,
+	1.94857132,
+	3.10593033
+   ],
+   "rot": [
+	-0.7071068,
+	0,
+	0,
+	0.7071068
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ]
+  },
+  {
+   "path": "Car01/skoda-2019-04-24-kesz applizott/Transmission/Cylinder",
+   "pos": [
+	0,
+	0,
+	0
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	100,
+	100.000183,
+	100.000183
+   ],
+   "mesh": {
+	"glb": "res://assets/shared/meshes/car01.glb",
+	"node": "Cylinder",
+	"unity_name": "Cylinder",
+	"match": "exact",
+	"submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/fem5nemcsillog.tres"
+   ]
+  },
+  {
+   "path": "Car01/skoda-2019-04-24-kesz applizott/Transmission/TransMissionHandPos",
+   "pos": [
+	0,
+	0,
+	0.2121
+   ],
+   "rot": [
+	0.7071068,
+	0,
+	0,
+	0.7071068
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ]
+  },
+  {
+   "path": "Car01/skoda-2019-04-24-kesz applizott/fender stb",
+   "pos": [
+	0,
+	3.04102373,
+	2.66793728
+   ],
+   "rot": [
+	-0.5,
+	-0.49999997,
+	0.5,
+	0.50000006
+   ],
+   "scale": [
+	100,
+	100,
+	100
+   ],
+   "mesh": {
+	"glb": "res://assets/shared/meshes/car01.glb",
+	"node": "fender stb",
+	"unity_name": "fender stb",
+	"match": "exact",
+	"submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/lada1_used.tres"
+   ]
+  },
+  {
+   "path": "Car01/skoda-2019-04-24-kesz applizott/windowcol (5)",
+   "pos": [
+	-0.35699904,
+	2.698,
+	1.35299969
+   ],
+   "rot": [
+	0.06045627,
+	-0.8959261,
+	0.420827031,
+	0.128709435
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "layer": "Glass",
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  0,
+	  0,
+	  0
+	 ],
+	 "size": [
+	  0.5,
+	  0.05,
+	  0.5
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/skoda-2019-04-24-kesz applizott/reaer panel cage.001",
+   "pos": [
+	0,
+	3.04102373,
+	2.66793752
+   ],
+   "rot": [
+	-0.5,
+	-0.49999997,
+	0.5,
+	0.50000006
+   ],
+   "scale": [
+	100,
+	100,
+	100
+   ],
+   "mesh": {
+	"glb": "res://assets/shared/meshes/car01.glb",
+	"node": "reaer panel cage_001",
+	"unity_name": "reaer panel cage.001",
+	"match": "normalized",
+	"submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/gold.tres"
+   ]
+  },
+  {
+   "path": "Car01/skoda-2019-04-24-kesz applizott/rear index light",
+   "pos": [
+	8.98444e-09,
+	3.04102373,
+	2.69840145
+   ],
+   "rot": [
+	-0.5,
+	-0.49999997,
+	0.5,
+	0.50000006
+   ],
+   "scale": [
+	100,
+	100,
+	100
+   ],
+   "mesh": {
+	"glb": "res://assets/shared/meshes/car01.glb",
+	"node": "rear index light",
+	"unity_name": "rear index light",
+	"match": "exact",
+	"submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/index.tres"
+   ]
+  },
+  {
+   "path": "Car01/skoda-2019-04-24-kesz applizott/rear light.002",
+   "pos": [
+	8.98444e-09,
+	3.04102373,
+	2.69840145
+   ],
+   "rot": [
+	-0.5,
+	-0.49999997,
+	0.5,
+	0.50000006
+   ],
+   "scale": [
+	100,
+	100,
+	100
+   ],
+   "mesh": {
+	"glb": "res://assets/shared/meshes/car01.glb",
+	"node": "rear light_002",
+	"unity_name": "rear light.002",
+	"match": "normalized",
+	"submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/surfaces/red_lamp_off/red_lamp_off.tres"
+   ]
+  },
+  {
+   "path": "Car01/skoda-2019-04-24-kesz applizott/rear light.004",
+   "pos": [
+	8.98444e-09,
+	3.04102373,
+	2.69840145
+   ],
+   "rot": [
+	-0.5,
+	-0.49999997,
+	0.5,
+	0.50000006
+   ],
+   "scale": [
+	100,
+	100,
+	100
+   ],
+   "mesh": {
+	"glb": "res://assets/shared/meshes/car01.glb",
+	"node": "rear light_004",
+	"unity_name": "rear light.004",
+	"match": "normalized",
+	"submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/surfaces/red_lamp_off/red_lamp_off.tres"
+   ]
+  },
+  {
+   "path": "Car01/skoda-2019-04-24-kesz applizott/seat",
+   "pos": [
+	8.98444e-09,
+	3.04102373,
+	2.66793752
+   ],
+   "rot": [
+	-0.5,
+	-0.49999997,
+	0.5,
+	0.50000006
+   ],
+   "scale": [
+	100,
+	100,
+	100
+   ],
+   "mesh": {
+	"glb": "res://assets/shared/meshes/car01.glb",
+	"node": "seat",
+	"unity_name": "seat",
+	"match": "exact",
+	"submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/darkrubber_1.tres"
+   ]
+  },
+  {
+   "path": "Car01/skoda-2019-04-24-kesz applizott/roof.002",
+   "pos": [
+	0,
+	3.04102,
+	2.66793919
+   ],
+   "rot": [
+	-0.5,
+	-0.49999997,
+	0.5,
+	0.50000006
+   ],
+   "scale": [
+	100,
+	100,
+	100
+   ],
+   "mesh": {
+	"glb": "res://assets/shared/meshes/car01.glb",
+	"node": "roof_002",
+	"unity_name": "roof.002",
+	"match": "normalized",
+	"submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/darkrubber_2.tres"
+   ]
+  },
+  {
+   "path": "Car01/skoda-2019-04-24-kesz applizott/GameObject",
+   "pos": [
+	0,
+	3.04102,
+	2.66793919
+   ],
+   "rot": [
+	-0.5,
+	-0.49999997,
+	0.5,
+	0.50000006
+   ],
+   "scale": [
+	100,
+	100,
+	100
+   ],
+   "layer": "Glass"
+  },
+  {
+   "path": "Car01/skoda-2019-04-24-kesz applizott/GameObject/rear windshield",
+   "pos": [
+	0,
+	0,
+	0
+   ],
+   "rot": [
+	0,
+	0,
+	-1.49011612e-08,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "mesh": {
+	"glb": "res://assets/shared/meshes/car01.glb",
+	"node": "rear windshield",
+	"unity_name": "rear windshield",
+	"match": "exact",
+	"submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/glass.tres"
+   ],
+   "cast_shadows": "Off"
+  },
+  {
+   "path": "Car01/skoda-2019-04-24-kesz applizott/GameObject/front windshield.001",
+   "pos": [
+	0,
+	0,
+	0
+   ],
+   "rot": [
+	0,
+	0,
+	-1.49011612e-08,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "mesh": {
+	"glb": "res://assets/shared/meshes/car01.glb",
+	"node": "front windshield_001",
+	"unity_name": "front windshield.001",
+	"match": "normalized",
+	"submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/glass_no_reflection.tres"
+   ],
+   "cast_shadows": "Off"
+  },
+  {
+   "path": "Car01/skoda-2019-04-24-kesz applizott/GameObject/rubber2",
+   "pos": [
+	0,
+	0,
+	0
+   ],
+   "rot": [
+	0,
+	0,
+	-1.49011612e-08,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "mesh": {
+	"glb": "res://assets/shared/meshes/car01.glb",
+	"node": "rubber2",
+	"unity_name": "rubber2",
+	"match": "exact",
+	"submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/darkrubber.tres"
+   ]
+  },
+  {
+   "path": "Car01/skoda-2019-04-24-kesz applizott/EngineStay",
+   "pos": [
+	0,
+	0,
+	0
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ]
+  },
+  {
+   "path": "Car01/skoda-2019-04-24-kesz applizott/EngineStay/Cylinder.002",
+   "pos": [
+	-0.05842471,
+	2.32688046,
+	0.940379143
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "mesh": {
+	"glb": "res://assets/shared/meshes/car01_engine2.glb",
+	"node": "tarcsa 3",
+	"unity_name": "Cylinder.002",
+	"match": "normalized",
+	"submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/darkmetal3_old.tres"
+   ]
+  },
+  {
+   "path": "Car01/skoda-2019-04-24-kesz applizott/EngineStay/Cylinder.007",
+   "pos": [
+	-0.05842471,
+	2.32688046,
+	0.940379143
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "mesh": {
+	"glb": "res://assets/shared/meshes/car01_engine2.glb",
+	"node": "engine cap",
+	"unity_name": "Cylinder.007",
+	"match": "normalized",
+	"submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/darkmetal0_new.tres"
+   ]
+  },
+  {
+   "path": "Car01/skoda-2019-04-24-kesz applizott/EngineStay/Cylinder.014",
+   "pos": [
+	-0.05842471,
+	2.32688046,
+	0.940379143
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "mesh": {
+	"glb": "res://assets/shared/meshes/car01_engine2.glb",
+	"node": "Cylinder_014",
+	"unity_name": "Cylinder.014",
+	"match": "normalized",
+	"submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/fem2.tres"
+   ]
+  },
+  {
+   "path": "Car01/skoda-2019-04-24-kesz applizott/car01Engine2",
+   "pos": [
+	0,
+	0,
+	0
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ]
+  },
+  {
+   "path": "Car01/ReflectionProbe",
+   "pos": [
+	0,
+	0.254,
+	0.029
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "instance_of": "res://assets/items/reflection_probe/"
+  },
+  {
+   "path": "Car01/Cube",
+   "pos": [
+	0,
+	0.1931,
+	-0.2315
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1.40714383,
+	1.26668942,
+	3.43427467
+   ],
+   "layer": "displacement",
+   "mesh": {
+	"builtin": "Cube"
+   },
+   "materials": [
+    "res://assets/shared/materials/grass_displacement_red.tres"
+   ],
+   "cast_shadows": "Off"
+  },
+  {
+   "path": "Car01/Steam",
+   "pos": [
+	-0.34,
+	-0.289,
+	-1.832
+   ],
+   "rot": [
+	-0.996623,
+	0,
+	0,
+	0.08211364
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "instance_of": "res://assets/items/steam/"
+  },
+  {
+   "path": "Car01/HelpText",
+   "pos": [
+	-0.2594,
+	0.1121,
+	0.4552
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "layer": "ray",
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  0,
+	  0,
+	  0
+	 ],
+	 "size": [
+	  0.293538928,
+	  0.109014273,
+	  0.08279991
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/InteriorSens",
+   "pos": [
+	0,
+	-0.128,
+	-1.522
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "layer": "interior",
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": true,
+	 "center": [
+	  0,
+	  0,
+	  0
+	 ],
+	 "size": [
+	  1,
+	  1,
+	  1
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/VonoHorog",
+   "pos": [
+	0,
+	-0.2411,
+	-2.2588
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "instance_of": "res://assets/items/vono_horog/"
+  },
+  {
+   "path": "Car01/WashTrigger",
+   "pos": [
+	-0.26,
+	0.297,
+	0.568
+   ],
+   "rot": [
+	-0.343482673,
+	0,
+	0,
+	0.939159036
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "layer": "bloodLayer1",
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": true,
+	 "center": [
+	  0,
+	  0,
+	  0
+	 ],
+	 "size": [
+	  0.4,
+	  0.4,
+	  0.4
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/PushGrip",
+   "pos": [
+	-0.261,
+	0.2208,
+	0.4352
+   ],
+   "rot": [
+	0.227370426,
+	0,
+	0,
+	0.9738084
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": true,
+	 "trigger": true,
+	 "center": [
+	  -0.0211924314,
+	  0,
+	  0
+	 ],
+	 "size": [
+	  0.207615137,
+	  0.08119427,
+	  0.1
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/PlusWheelToKeepAwake",
+   "pos": [
+	-1.75799835,
+	-2.24,
+	-9.850025
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ],
+   "layer": "skystuff",
+   "instance_of": "res://assets/items/plus_wheel_to_keep_awake/",
+   "colliders": [
+	{
+	 "type": "WheelCollider",
+	 "enabled": true,
+	 "trigger": false,
+	 "center": [
+	  0,
+	  0,
+	  0
+	 ],
+	 "radius": 0.1
+	}
+   ]
+  },
+  {
+   "path": "Car01/GloveStoreMount",
+   "pos": [
+	0.2706,
+	0.2082,
+	0.7057
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ]
+  },
+  {
+   "path": "Car01/GloveStoreMount/Cube",
+   "pos": [
+	0,
+	0.007170923,
+	0.03921795
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	0.3201053,
+	0.1489361,
+	0.2581673
+   ],
+   "mesh": {
+	"builtin": "Cube"
+   },
+   "materials": [
+    "unity:Resources/unity_builtin_extra"
+   ],
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": false,
+	 "trigger": false,
+	 "center": [
+	  0,
+	  0,
+	  0
+	 ],
+	 "size": [
+	  1,
+	  1,
+	  1
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/TrunkMount",
+   "pos": [
+	0,
+	0.18,
+	1.215
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ]
+  },
+  {
+   "path": "Car01/TrunkMount/Cube",
+   "pos": [
+	0,
+	-0.29199,
+	0.11513
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1.17068923,
+	0.4094953,
+	0.7000361
+   ],
+   "mesh": {
+	"builtin": "Cube"
+   },
+   "materials": [
+    "unity:Resources/unity_builtin_extra"
+   ],
+   "renderer_enabled": false,
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": false,
+	 "trigger": false,
+	 "center": [
+	  0,
+	  0,
+	  0
+	 ],
+	 "size": [
+	  1,
+	  1,
+	  1
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/TrunkMount (1)",
+   "pos": [
+	0,
+	0.18,
+	1.215
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ]
+  },
+  {
+   "path": "Car01/TrunkMount (1)/Cube",
+   "pos": [
+	0,
+	-0.04786,
+	0.02648
+   ],
+   "rot": [
+	0.08729888,
+	0,
+	0,
+	0.9961822
+   ],
+   "scale": [
+	1.146456,
+	0.126615942,
+	0.7743646
+   ],
+   "mesh": {
+	"builtin": "Cube"
+   },
+   "materials": [
+    "unity:Resources/unity_builtin_extra"
+   ],
+   "renderer_enabled": false,
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": false,
+	 "trigger": false,
+	 "center": [
+	  0,
+	  0,
+	  0
+	 ],
+	 "size": [
+	  1,
+	  1,
+	  1
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/EngineMount",
+   "pos": [
+	0,
+	0.18,
+	-1.824
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ]
+  },
+  {
+   "path": "Car01/EngineMount/Cube",
+   "pos": [
+	0,
+	-0.2301,
+	0.1827
+   ],
+   "rot": [
+	-0.02548151,
+	0,
+	0,
+	0.9996753
+   ],
+   "scale": [
+	1.146456,
+	0.493359029,
+	1.00000024
+   ],
+   "mesh": {
+	"builtin": "Cube"
+   },
+   "materials": [
+    "unity:Resources/unity_builtin_extra"
+   ],
+   "renderer_enabled": false,
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": false,
+	 "trigger": false,
+	 "center": [
+	  0,
+	  0,
+	  0
+	 ],
+	 "size": [
+	  1,
+	  1,
+	  1
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/HideMount",
+   "pos": [
+	-0.26,
+	0.2082,
+	0.7057
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ]
+  },
+  {
+   "path": "Car01/HideMount/Cube",
+   "pos": [
+	0,
+	0.04021,
+	-0.02962
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	0.3201053,
+	0.0828516558,
+	0.120486677
+   ],
+   "mesh": {
+	"builtin": "Cube"
+   },
+   "materials": [
+    "unity:Resources/unity_builtin_extra"
+   ],
+   "renderer_enabled": false,
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": false,
+	 "trigger": false,
+	 "center": [
+	  0,
+	  0,
+	  0
+	 ],
+	 "size": [
+	  1,
+	  1,
+	  1
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/HideMount (1)",
+   "pos": [
+	0.0676,
+	0.125,
+	0.7057
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ]
+  },
+  {
+   "path": "Car01/HideMount (1)/Cube",
+   "pos": [
+	-0.06257,
+	0.04872,
+	0.02838
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	0.19495374,
+	0.06168097,
+	0.236488834
+   ],
+   "mesh": {
+	"builtin": "Cube"
+   },
+   "materials": [
+    "unity:Resources/unity_builtin_extra"
+   ],
+   "renderer_enabled": false,
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": false,
+	 "trigger": false,
+	 "center": [
+	  0,
+	  0,
+	  0
+	 ],
+	 "size": [
+	  1,
+	  1,
+	  1
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/PassengerMount",
+   "pos": [
+	0,
+	0.125,
+	-0.945
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ]
+  },
+  {
+   "path": "Car01/PassengerMount/Cube",
+   "pos": [
+	0,
+	-0.2468,
+	0.89797
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1.308978,
+	0.402297258,
+	1.97573268
+   ],
+   "mesh": {
+	"builtin": "Cube"
+   },
+   "materials": [
+    "unity:Resources/unity_builtin_extra"
+   ],
+   "renderer_enabled": false,
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": false,
+	 "trigger": false,
+	 "center": [
+	  0,
+	  0,
+	  0
+	 ],
+	 "size": [
+	  1,
+	  1,
+	  1
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/PassengerMount (1)",
+   "pos": [
+	0,
+	0.125,
+	-0.945
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ]
+  },
+  {
+   "path": "Car01/PassengerMount (1)/Cube",
+   "pos": [
+	0,
+	0.2564,
+	0.56853
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1.13920355,
+	0.606364965,
+	1.52515113
+   ],
+   "mesh": {
+	"builtin": "Cube"
+   },
+   "materials": [
+    "unity:Resources/unity_builtin_extra"
+   ],
+   "renderer_enabled": false,
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": false,
+	 "trigger": false,
+	 "center": [
+	  0,
+	  0,
+	  0
+	 ],
+	 "size": [
+	  1,
+	  1,
+	  1
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/PassengerMount (2)",
+   "pos": [
+	0,
+	0.125,
+	-0.945
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ]
+  },
+  {
+   "path": "Car01/PassengerMount (2)/Cube",
+   "pos": [
+	0,
+	0.26082,
+	-0.2484
+   ],
+   "rot": [
+	0.322689533,
+	0,
+	0,
+	0.9465049
+   ],
+   "scale": [
+	1.02027071,
+	0.606364965,
+	0.22884509
+   ],
+   "mesh": {
+	"builtin": "Cube"
+   },
+   "materials": [
+    "unity:Resources/unity_builtin_extra"
+   ],
+   "renderer_enabled": false,
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": false,
+	 "trigger": false,
+	 "center": [
+	  0,
+	  0,
+	  0
+	 ],
+	 "size": [
+	  1,
+	  1,
+	  1
+	 ]
+	}
+   ]
+  },
+  {
+   "path": "Car01/PassengerMount (3)",
+   "pos": [
+	0,
+	0.125,
+	-0.945
+   ],
+   "rot": [
+	0,
+	0,
+	0,
+	1
+   ],
+   "scale": [
+	1,
+	1,
+	1
+   ]
+  },
+  {
+   "path": "Car01/PassengerMount (3)/Cube",
+   "pos": [
+	0,
+	0.2881,
+	1.3735
+   ],
+   "rot": [
+	-0.322687,
+	0,
+	0,
+	0.9465057
+   ],
+   "scale": [
+	1.02027071,
+	0.4639257,
+	0.298459053
+   ],
+   "mesh": {
+	"builtin": "Cube"
+   },
+   "materials": [
+    "unity:Resources/unity_builtin_extra"
+   ],
+   "renderer_enabled": false,
+   "colliders": [
+	{
+	 "type": "BoxCollider",
+	 "enabled": false,
+	 "trigger": false,
+	 "center": [
+	  0,
+	  0,
+	  0
+	 ],
+	 "size": [
+	  1,
+	  1,
+	  1
+	 ]
+	}
+   ]
+  }
+ ],
+ "script_fields": [
+  {
+   "node": "Car01",
+   "script": "carscript.cs",
+   "field": "colIndex",
+   "assets": [
+    "res://assets/items/capsule_1/"
+   ]
+  },
+  {
+   "node": "Car01",
+   "script": "carscript.cs",
+   "field": "SBlood01",
+   "assets": [
+    "res://assets/shared/sounds/blood01.ogg"
+   ]
+  },
+  {
+   "node": "Car01",
+   "script": "carscript.cs",
+   "field": "valtoSounds",
+   "assets": [
+	"res://assets/items/cars/_shared/valto01.ogg",
+    "res://assets/items/cars/_shared/valto02.ogg"
+   ]
+  },
+  {
+   "node": "Car01",
+   "script": "carscript.cs",
+   "field": "handbrakeSound",
+   "assets": [
+    "res://assets/items/cars/_shared/handbrake.ogg"
+   ]
+  },
+  {
+   "node": "Car01",
+   "script": "carscript.cs",
+   "field": "rosszvaltoSound",
+   "assets": [
+    "res://assets/items/cars/_shared/rosszvaltas.ogg"
+   ]
+  },
+  {
+   "node": "Car01",
+   "script": "carscript.cs",
+   "field": "turnedRadioSOund",
+   "assets": [
+    "res://assets/items/cars/_shared/loff02.ogg"
+   ]
+  },
+  {
+   "node": "Car01",
+   "script": "carscript.cs",
+   "field": "collideSound",
+   "assets": [
+    "res://assets/shared/sounds/collision.ogg"
+   ]
+  },
+  {
+   "node": "Car01",
+   "script": "partconditionscript.cs",
+   "field": "defNew",
+   "assets": [
+    "res://assets/shared/materials/lada0_new.tres"
+   ]
+  },
+  {
+   "node": "Car01",
+   "script": "partconditionscript.cs",
+   "field": "defUsed",
+   "assets": [
+    "res://assets/shared/materials/lada1_used.tres"
+   ]
+  },
+  {
+   "node": "Car01",
+   "script": "partconditionscript.cs",
+   "field": "defOld",
+   "assets": [
+    "res://assets/shared/materials/lada3_old.tres"
+   ]
+  },
+  {
+   "node": "Car01",
+   "script": "partconditionscript.cs",
+   "field": "defRusty",
+   "assets": [
+    "res://assets/shared/materials/lada4_rusty.tres"
+   ]
+  },
+  {
+   "node": "Car01",
+   "script": "audioBasedOnInteriorsensscript.cs",
+   "field": "GMain",
+   "assets": [
+    "unity:Assets/Mixer.mixer"
+   ]
+  },
+  {
+   "node": "Car01",
+   "script": "audioBasedOnInteriorsensscript.cs",
+   "field": "GOutSide",
+   "assets": [
+    "unity:Assets/Mixer.mixer"
+   ]
+  },
+  {
+   "node": "Car01",
+   "script": "audioBasedOnInteriorsensscript.cs",
+   "field": "GCarSounds",
+   "assets": [
+    "unity:Assets/Mixer.mixer"
+   ]
+  },
+  {
+   "node": "Car01",
+   "script": "rearlights.cs",
+   "field": "HLampOn",
+   "assets": [
+    "res://assets/shared/materials/light_small_red.tres"
+   ]
+  },
+  {
+   "node": "Car01",
+   "script": "rearlights.cs",
+   "field": "HLampOff",
+   "assets": [
+    "res://assets/shared/materials/lamp_off.tres"
+   ]
+  },
+  {
+   "node": "Car01",
+   "script": "rearlights.cs",
+   "field": "FLampOn",
+   "assets": [
+    "res://assets/shared/materials/light_red.tres"
+   ]
+  },
+  {
+   "node": "Car01",
+   "script": "rearlights.cs",
+   "field": "FLampOff",
+   "assets": [
+    "res://assets/shared/surfaces/red_lamp_off/red_lamp_off.tres"
+   ]
+  },
+  {
+   "node": "Car01",
+   "script": "rearlights.cs",
+   "field": "RLampOn",
+   "assets": [
+    "res://assets/shared/materials/kapcsolointeriorizzo.tres"
+   ]
+  },
+  {
+   "node": "Car01",
+   "script": "rearlights.cs",
+   "field": "RLampOff",
+   "assets": [
+    "res://assets/shared/materials/lamp_off.tres"
+   ]
+  },
+  {
+   "node": "Car01/TankCap/TankCap",
+   "script": "tankcapscript.cs",
+   "field": "openSound",
+   "assets": [
+    "res://assets/shared/sounds/open_can.ogg"
+   ]
+  },
+  {
+   "node": "Car01/TankCap/TankCap",
+   "script": "tankcapscript.cs",
+   "field": "closeSound",
+   "assets": [
+    "res://assets/shared/sounds/close_can.ogg"
+   ]
+  },
+  {
+   "node": "Car01/TankCap/TankCap",
+   "script": "tankcapscript.cs",
+   "field": "tekerSound",
+   "assets": [
+    "res://assets/shared/sounds/teker.ogg"
+   ]
+  },
+  {
+   "node": "Car01/TankCap/TankCap",
+   "script": "usablescript.cs",
+   "field": "turnButtons",
+   "assets": [
+	"res://assets/shared/sounds/close_can.ogg",
+    "res://assets/shared/sounds/open_can.ogg"
+   ]
+  }
+ ],
+ "other_refs": [
+  {
+   "node": "Car01/particles/dust (1)/slideSource",
+   "component": "AudioSource",
+   "field": "OutputAudioMixerGroup",
+   "assets": [
+    "unity:Assets/Mixer.mixer"
+   ]
+  },
+  {
+   "node": "Car01/particles/dust (1)/slideSource",
+   "component": "AudioSource",
+   "field": "m_audioClip",
+   "assets": [
+    "res://assets/shared/sounds/slide.ogg"
+   ]
+  },
+  {
+   "node": "Car01/ReverseSound",
+   "component": "AudioSource",
+   "field": "OutputAudioMixerGroup",
+   "assets": [
+    "unity:Assets/Mixer.mixer"
+   ]
+  },
+  {
+   "node": "Car01/ReverseSound",
+   "component": "AudioSource",
+   "field": "m_audioClip",
+   "assets": [
+    "res://assets/items/cars/_shared/reverse.ogg"
+   ]
+  },
+  {
+   "node": "Car01/particles/dust (3)/SpringSource",
+   "component": "AudioSource",
+   "field": "OutputAudioMixerGroup",
+   "assets": [
+    "unity:Assets/Mixer.mixer"
+   ]
+  },
+  {
+   "node": "Car01/particles/dust (3)/SpringSource",
+   "component": "AudioSource",
+   "field": "m_audioClip",
+   "assets": [
+    "res://assets/items/cars/_shared/springsqueak4.ogg"
+   ]
+  },
+  {
+   "node": "Car01/TankCap/TankCap/Particle System",
+   "component": "ParticleSystemRenderer",
+   "field": "m_Materials",
+   "assets": [
+    "res://assets/shared/materials/fluid.tres"
+   ]
+  },
+  {
+   "node": "Car01/CockpitBlood",
+   "component": "class 119",
+   "field": "m_Material",
+   "assets": [
+    "res://assets/shared/surfaces/shotblood/shotblood.tres"
+   ]
+  },
+  {
+   "node": "Car01/particles/dust (1)/SpringSource",
+   "component": "AudioSource",
+   "field": "OutputAudioMixerGroup",
+   "assets": [
+    "unity:Assets/Mixer.mixer"
+   ]
+  },
+  {
+   "node": "Car01/particles/dust (1)/SpringSource",
+   "component": "AudioSource",
+   "field": "m_audioClip",
+   "assets": [
+    "res://assets/items/cars/_shared/springsqueak4.ogg"
+   ]
+  },
+  {
+   "node": "Car01/Slots/CoolantSlot",
+   "component": "AudioSource",
+   "field": "OutputAudioMixerGroup",
+   "assets": [
+    "unity:Assets/Mixer.mixer"
+   ]
+  },
+  {
+   "node": "Car01/Slots/CoolantSlot",
+   "component": "AudioSource",
+   "field": "m_audioClip",
+   "assets": [
+    "res://assets/items/cars/_shared/coolantboil.ogg"
+   ]
+  },
+  {
+   "node": "Car01/RLamp",
+   "component": "Light",
+   "field": "m_Cookie",
+   "assets": [
+    "res://assets/shared/textures/itt_vagyoook.jpg"
+   ]
+  },
+  {
+   "node": "Car01/particles/dust (3)/slideSource",
+   "component": "AudioSource",
+   "field": "OutputAudioMixerGroup",
+   "assets": [
+    "unity:Assets/Mixer.mixer"
+   ]
+  },
+  {
+   "node": "Car01/particles/dust (3)/slideSource",
+   "component": "AudioSource",
+   "field": "m_audioClip",
+   "assets": [
+    "res://assets/shared/sounds/slide.ogg"
+   ]
+  },
+  {
+   "node": "Car01/particles/dust (2)/SpringSource",
+   "component": "AudioSource",
+   "field": "OutputAudioMixerGroup",
+   "assets": [
+    "unity:Assets/Mixer.mixer"
+   ]
+  },
+  {
+   "node": "Car01/particles/dust (2)/SpringSource",
+   "component": "AudioSource",
+   "field": "m_audioClip",
+   "assets": [
+    "res://assets/items/cars/_shared/springsqueak4.ogg"
+   ]
+  },
+  {
+   "node": "Car01/FLamp (2)",
+   "component": "Light",
+   "field": "m_Cookie",
+   "assets": [
+    "res://assets/shared/textures/itt_vagyoook.jpg"
+   ]
+  },
+  {
+   "node": "Car01/brakeSound",
+   "component": "AudioSource",
+   "field": "OutputAudioMixerGroup",
+   "assets": [
+    "unity:Assets/Mixer.mixer"
+   ]
+  },
+  {
+   "node": "Car01/brakeSound",
+   "component": "AudioSource",
+   "field": "m_audioClip",
+   "assets": [
+    "res://assets/items/cars/_shared/brakesound.ogg"
+   ]
+  },
+  {
+   "node": "Car01/particles/dust/slideSource",
+   "component": "AudioSource",
+   "field": "OutputAudioMixerGroup",
+   "assets": [
+    "unity:Assets/Mixer.mixer"
+   ]
+  },
+  {
+   "node": "Car01/particles/dust/slideSource",
+   "component": "AudioSource",
+   "field": "m_audioClip",
+   "assets": [
+    "res://assets/shared/sounds/slide.ogg"
+   ]
+  },
+  {
+   "node": "Car01/particles/dust/SpringSource",
+   "component": "AudioSource",
+   "field": "OutputAudioMixerGroup",
+   "assets": [
+    "unity:Assets/Mixer.mixer"
+   ]
+  },
+  {
+   "node": "Car01/particles/dust/SpringSource",
+   "component": "AudioSource",
+   "field": "m_audioClip",
+   "assets": [
+    "res://assets/items/cars/_shared/springsqueak4.ogg"
+   ]
+  },
+  {
+   "node": "Car01/particles/dust",
+   "component": "ParticleSystemRenderer",
+   "field": "m_Materials",
+   "assets": [
+    "res://assets/items/cars/_shared/dust.tres"
+   ]
+  },
+  {
+   "node": "Car01/particles/dust",
+   "component": "AudioSource",
+   "field": "OutputAudioMixerGroup",
+   "assets": [
+    "unity:Assets/Mixer.mixer"
+   ]
+  },
+  {
+   "node": "Car01/particles/dust",
+   "component": "AudioSource",
+   "field": "m_audioClip",
+   "assets": [
+    "res://assets/items/cars/_shared/onground.ogg"
+   ]
+  },
+  {
+   "node": "Car01/particles/dust (2)",
+   "component": "ParticleSystemRenderer",
+   "field": "m_Materials",
+   "assets": [
+    "res://assets/items/cars/_shared/dust.tres"
+   ]
+  },
+  {
+   "node": "Car01/particles/dust (2)",
+   "component": "AudioSource",
+   "field": "OutputAudioMixerGroup",
+   "assets": [
+    "unity:Assets/Mixer.mixer"
+   ]
+  },
+  {
+   "node": "Car01/particles/dust (2)",
+   "component": "AudioSource",
+   "field": "m_audioClip",
+   "assets": [
+    "res://assets/items/cars/_shared/onground.ogg"
+   ]
+  },
+  {
+   "node": "Car01/car1/valtoSOund",
+   "component": "AudioSource",
+   "field": "OutputAudioMixerGroup",
+   "assets": [
+    "unity:Assets/Mixer.mixer"
+   ]
+  },
+  {
+   "node": "Car01/car1/valtoSOund",
+   "component": "AudioSource",
+   "field": "m_audioClip",
+   "assets": [
+    "res://assets/shared/sounds/duda.ogg"
+   ]
+  },
+  {
+   "node": "Car01/FLamp (1)",
+   "component": "Light",
+   "field": "m_Cookie",
+   "assets": [
+    "res://assets/shared/textures/itt_vagyoook.jpg"
+   ]
+  },
+  {
+   "node": "Car01/particles/GrassTrailSkoda (1)",
+   "component": "ParticleSystemRenderer",
+   "field": "m_Materials",
+   "assets": [
+    "res://assets/shared/surfaces/particle_spark/particle_spark.tres"
+   ]
+  },
+  {
+   "node": "Car01/particles/GrassTrailSkoda (2)",
+   "component": "ParticleSystemRenderer",
+   "field": "m_Materials",
+   "assets": [
+    "res://assets/shared/surfaces/particle_spark/particle_spark.tres"
+   ]
+  },
+  {
+   "node": "Car01/RLamp",
+   "component": "Light",
+   "field": "m_Cookie",
+   "assets": [
+    "res://assets/shared/textures/itt_vagyoook.jpg"
+   ]
+  },
+  {
+   "node": "Car01/car1/Sounds",
+   "component": "AudioSource",
+   "field": "OutputAudioMixerGroup",
+   "assets": [
+    "unity:Assets/Mixer.mixer"
+   ]
+  },
+  {
+   "node": "Car01/car1/SteeringWheel/steering wheel/CockpitBlood (1)",
+   "component": "class 119",
+   "field": "m_Material",
+   "assets": [
+    "res://assets/shared/surfaces/shotblood/shotblood.tres"
+   ]
+  },
+  {
+   "node": "Car01/TankCap/TankCap/Particle System/SubEmitter0",
+   "component": "ParticleSystemRenderer",
+   "field": "m_Materials",
+   "assets": [
+    "res://assets/shared/materials/fluid.tres"
+   ]
+  },
+  {
+   "node": "Car01/particles/dust (3)",
+   "component": "ParticleSystemRenderer",
+   "field": "m_Materials",
+   "assets": [
+    "res://assets/items/cars/_shared/dust.tres"
+   ]
+  },
+  {
+   "node": "Car01/particles/dust (3)",
+   "component": "AudioSource",
+   "field": "OutputAudioMixerGroup",
+   "assets": [
+    "unity:Assets/Mixer.mixer"
+   ]
+  },
+  {
+   "node": "Car01/particles/dust (3)",
+   "component": "AudioSource",
+   "field": "m_audioClip",
+   "assets": [
+    "res://assets/items/cars/_shared/onground.ogg"
+   ]
+  },
+  {
+   "node": "Car01/particles/dust (2)/slideSource",
+   "component": "AudioSource",
+   "field": "OutputAudioMixerGroup",
+   "assets": [
+    "unity:Assets/Mixer.mixer"
+   ]
+  },
+  {
+   "node": "Car01/particles/dust (2)/slideSource",
+   "component": "AudioSource",
+   "field": "m_audioClip",
+   "assets": [
+    "res://assets/shared/sounds/slide.ogg"
+   ]
+  },
+  {
+   "node": "Car01/TankCap/TankCap",
+   "component": "AudioSource",
+   "field": "OutputAudioMixerGroup",
+   "assets": [
+    "unity:Assets/Mixer.mixer"
+   ]
+  },
+  {
+   "node": "Car01/TankCap/TankCap",
+   "component": "AudioSource",
+   "field": "m_audioClip",
+   "assets": [
+    "res://assets/shared/sounds/liquid2.ogg"
+   ]
+  },
+  {
+   "node": "Car01/particles/dust (1)",
+   "component": "ParticleSystemRenderer",
+   "field": "m_Materials",
+   "assets": [
+    "res://assets/items/cars/_shared/dust.tres"
+   ]
+  },
+  {
+   "node": "Car01/particles/dust (1)",
+   "component": "AudioSource",
+   "field": "OutputAudioMixerGroup",
+   "assets": [
+    "unity:Assets/Mixer.mixer"
+   ]
+  },
+  {
+   "node": "Car01/particles/dust (1)",
+   "component": "AudioSource",
+   "field": "m_audioClip",
+   "assets": [
+    "res://assets/items/cars/_shared/onground.ogg"
+   ]
+  }
+ ]
+}

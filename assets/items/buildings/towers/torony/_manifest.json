@@ -1,0 +1,1646 @@
+{
+ "unity_source": "Assets/prefabs/buildings/towers/Torony.prefab",
+ "format": 2,
+ "note": "Resolved from Unity export. Nodes inside a nested prefab are listed only where they differ from it (\"override\"). Nodes inside a nested model (glb) are listed in full.",
+ "nodes": [
+  {
+   "path": "Torony",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Torony/Ladder",
+   "pos": [
+    -1.77000046,
+    2.88,
+    0.400001526
+   ],
+   "rot": [
+    0.07276695,
+    0.7033527,
+    -0.07276697,
+    0.7033527
+   ],
+   "scale": [
+    0.6796879,
+    8.774731,
+    0.211590216
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": true,
+     "center": [
+      3.11297181e-17,
+      -0.0113133974,
+      -9.710566e-09
+     ],
+     "size": [
+      0.9999999,
+      0.9773728,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "path": "Torony/torony2",
+   "pos": [
+    0,
+    0.214,
+    0
+   ],
+   "rot": [
+    0,
+    0.7071068,
+    0,
+    0.7071068
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Wood",
+   "instance_of": "res://assets/items/buildings/towers/torony/torony2.glb",
+   "mesh": {
+    "glb": "res://assets/items/buildings/towers/torony/torony2.glb",
+    "node": "Torony",
+    "unity_name": "Torony",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/items/buildings/towers/torony/torony.tres"
+   ],
+   "colliders": [
+    {
+     "type": "MeshCollider",
+     "enabled": true,
+     "trigger": false,
+     "convex": false,
+     "mesh": {
+      "glb": "res://assets/items/buildings/towers/torony/torony2.glb",
+      "node": "Torony",
+      "unity_name": "Torony",
+      "match": "exact",
+      "submeshes": 1
+     }
+    }
+   ]
+  },
+  {
+   "path": "Torony/Spawn",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Torony/Spawn/FluidSpawn",
+   "pos": [
+    0.0241835229,
+    9.555712,
+    -0.2402807
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Torony/Spawn/FluidSpawn/beerpoint",
+   "pos": [
+    -0.34,
+    -1.67,
+    -0.5778
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Torony/Spawn/FluidSpawn/beerpoint (1)",
+   "pos": [
+    0.5,
+    -1.67,
+    -0.5778
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Torony/Spawn/FluidSpawn/beerpoint (2)",
+   "pos": [
+    0.8,
+    -1.67,
+    -0.356
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Torony/Spawn/FluidSpawn/beerpoint (3)",
+   "pos": [
+    0.8,
+    -1.67,
+    0.083
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Torony/Spawn/FluidSpawn/beerpoint (4)",
+   "pos": [
+    -0.332,
+    -5.54,
+    -0.965
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Torony/Spawn/FluidSpawn/beerpoint (5)",
+   "pos": [
+    0.564,
+    -1.67,
+    1.032
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Torony/Spawn/FluidSpawn/beerpoint (6)",
+   "pos": [
+    0.304,
+    -2.436,
+    -0.162
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Torony/Spawn/FluidSpawn/beerpoint (7)",
+   "pos": [
+    -0.019,
+    -0.59,
+    0.705
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Torony/Spawn/FluidSpawn/beerpoint (8)",
+   "pos": [
+    -0.019,
+    -0.59,
+    -0.2164
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Torony/Spawn/FluidSpawn/oilpoint",
+   "pos": [
+    -0.147,
+    -1.67,
+    -0.5778
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Torony/Spawn/FluidSpawn/oilpoint",
+   "pos": [
+    0.043,
+    -3.821,
+    1.333
+   ],
+   "rot": [
+    0,
+    0,
+    -0.273882031,
+    0.9617633
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Torony/Spawn/FluidSpawn/oilpoint",
+   "pos": [
+    0.8,
+    -1.67,
+    -0.356
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Torony/Spawn/FluidSpawn/oilpoint",
+   "pos": [
+    -0.468,
+    -1.606,
+    0.083
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Torony/Spawn/FluidSpawn/oilpoint",
+   "pos": [
+    1.233,
+    -5.443,
+    0.636
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Torony/Spawn/FluidSpawn/oilpoint",
+   "pos": [
+    -0.036,
+    0.439,
+    0.29
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Torony/Spawn/FluidSpawn/oilpoint",
+   "pos": [
+    0.001,
+    -3.8352,
+    -0.8235
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Torony/Spawn/FluidSpawn/oilpoint",
+   "pos": [
+    -0.019,
+    -0.5635,
+    0.3715
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Torony/Spawn/FluidSpawn/oilpoint",
+   "pos": [
+    -0.019,
+    -0.5531,
+    -0.0126
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Torony/Spawn/BinocularSpawn",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Torony/Spawn/BinocularSpawn/BinocularSpawnPoint",
+   "pos": [
+    -0.819,
+    7.9053,
+    -0.163
+   ],
+   "rot": [
+    0.5,
+    0.5,
+    -0.5,
+    0.5
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Torony/Spawn/BinocularSpawn/BinocularSpawnPoint (1)",
+   "pos": [
+    0.249,
+    7.9053,
+    0.836
+   ],
+   "rot": [
+    0.7071068,
+    0,
+    0,
+    0.7071068
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Torony/Spawn/BinocularSpawn/BinocularSpawnPoint (2)",
+   "pos": [
+    -0.4146,
+    7.9053,
+    0.836
+   ],
+   "rot": [
+    0.7071068,
+    0,
+    0,
+    0.7071068
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Torony/Spawn/BinocularSpawn/BinocularSpawnPoint (3)",
+   "pos": [
+    0.143,
+    7.9053,
+    -0.8042
+   ],
+   "rot": [
+    0.7071068,
+    0,
+    0,
+    0.7071068
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Torony/Spawn/BinocularSpawn/BinocularSpawnPoint (4)",
+   "pos": [
+    0.83,
+    7.9053,
+    0.124
+   ],
+   "rot": [
+    0.5,
+    -0.5,
+    0.5,
+    0.5
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Torony/Spawn/BinocularSpawn/BinocularSpawnPoint (5)",
+   "pos": [
+    0.093,
+    7.857,
+    0.009
+   ],
+   "rot": [
+    0.208015665,
+    -0.466755956,
+    0.8050076,
+    0.3013821
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Torony/Spawn/BinocularSpawn/BinocularSpawnPoint (6)",
+   "pos": [
+    0.123,
+    9.814,
+    -0.123
+   ],
+   "rot": [
+    0.208015665,
+    -0.466755956,
+    0.8050076,
+    0.3013821
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Torony/Spawn/LampSpawn",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Torony/Spawn/LampSpawn/LampSpawnPoint",
+   "pos": [
+    -0.819,
+    7.844,
+    -0.541
+   ],
+   "rot": [
+    0,
+    -0.7071068,
+    0,
+    0.7071068
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Torony/Spawn/LampSpawn/LampSpawnPoint",
+   "pos": [
+    -0.082,
+    7.9053,
+    0.836
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Torony/Spawn/LampSpawn/LampSpawnPoint",
+   "pos": [
+    0.81,
+    7.9053,
+    -0.465
+   ],
+   "rot": [
+    0,
+    0.7071068,
+    0,
+    0.7071068
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Torony/Spawn/LampSpawn/LampSpawnPoint",
+   "pos": [
+    -0.556,
+    7.9053,
+    -0.8042
+   ],
+   "rot": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Torony/Spawn/LampSpawn/LampSpawnPoint",
+   "pos": [
+    1.055,
+    5.591,
+    -0.033
+   ],
+   "rot": [
+    0.5,
+    -0.5,
+    0.5,
+    0.5
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Torony/Spawn/LampSpawn/LampSpawnPoint",
+   "pos": [
+    -0.105,
+    7.857,
+    -0.309
+   ],
+   "rot": [
+    0.208015665,
+    -0.466755956,
+    0.8050076,
+    0.3013821
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Torony/Spawn/LampSpawn/LampSpawnPoint",
+   "pos": [
+    0.123,
+    9.814,
+    -0.123
+   ],
+   "rot": [
+    0.208015665,
+    -0.466755956,
+    0.8050076,
+    0.3013821
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Torony/Spawn/BusSpawn",
+   "pos": [
+    0.228230715,
+    2.657219,
+    -14.8271418
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Torony/Spawn/BusSpawn/pos1",
+   "pos": [
+    6.54,
+    -1.59,
+    11.7
+   ],
+   "rot": [
+    0,
+    -0.948129952,
+    0,
+    0.3178831
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Torony/Spawn/BusSpawn/pos1 (1)",
+   "pos": [
+    -9.24,
+    -1.59,
+    20.42
+   ],
+   "rot": [
+    0,
+    0.34004885,
+    0,
+    0.940407753
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Torony/Spawn/BusSpawn/pos1 (2)",
+   "pos": [
+    5.22,
+    -1.59,
+    23.24
+   ],
+   "rot": [
+    0,
+    -0.478560716,
+    0,
+    0.8780545
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Torony/Spawn/BusSpawn/pos1 (3)",
+   "pos": [
+    -5.93,
+    -1.59,
+    7.56
+   ],
+   "rot": [
+    0,
+    -0.4177032,
+    0,
+    0.9085836
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Torony/Spawn/BusSpawn/pos1 (4)",
+   "pos": [
+    -12.29,
+    -1.59,
+    14.49
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Torony/Spawn/BusSpawn/pos1 (5)",
+   "pos": [
+    8.99,
+    -1.59,
+    17.1
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Torony/Spawn/BusSpawn/pos1 (6)",
+   "pos": [
+    -4.06,
+    -1.59,
+    28.85
+   ],
+   "rot": [
+    0,
+    0.700844944,
+    0,
+    0.7133137
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Torony/Spawn/BusSpawn/pos1 (7)",
+   "pos": [
+    0.87,
+    -1.59,
+    6.61
+   ],
+   "rot": [
+    0,
+    -0.7078061,
+    0,
+    0.706406832
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Torony/Spawn/BusSpawn/pos1 (8)",
+   "pos": [
+    13.68,
+    -1.59,
+    17.14
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Torony/Spawn/BusSpawn/pos1 (9)",
+   "pos": [
+    -17.1,
+    -1.59,
+    17.65
+   ],
+   "rot": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Torony/Spawn/BusSpawn/pos1 (10)",
+   "pos": [
+    -2.38,
+    -1.59,
+    5.2
+   ],
+   "rot": [
+    0,
+    0.729196,
+    0,
+    0.6843049
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Torony/Spawn/BusSpawn/pos1 (11)",
+   "pos": [
+    -0.44,
+    -1.59,
+    28.94
+   ],
+   "rot": [
+    0,
+    0.705496967,
+    0,
+    -0.708712935
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Torony/Spawn/BusSpawn/pos1 (12)",
+   "pos": [
+    -4.15,
+    -1.59,
+    6.23
+   ],
+   "rot": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Torony/Spawn/BusSpawn/pos1 (13)",
+   "pos": [
+    4.84,
+    -1.59,
+    33.2
+   ],
+   "rot": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Torony/Spawn/BusSpawn/pos1 (14)",
+   "pos": [
+    -11,
+    -1.59,
+    10.19
+   ],
+   "rot": [
+    0,
+    0.9390301,
+    0,
+    -0.343835056
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Torony/Spawn/BusSpawn/pos1 (15)",
+   "pos": [
+    6.61,
+    -1.59,
+    31.16
+   ],
+   "rot": [
+    0,
+    0.813348234,
+    0,
+    0.5817772
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Torony/Spawn/BusSpawn/pos1 (16)",
+   "pos": [
+    -8.99,
+    -1.59,
+    28.58
+   ],
+   "rot": [
+    0,
+    0.971039,
+    0,
+    -0.2389212
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Torony/Spawn/BusSpawn/pos1 (17)",
+   "pos": [
+    9.6,
+    -1.59,
+    9.22
+   ],
+   "rot": [
+    0,
+    0.9531503,
+    0,
+    -0.3024972
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Torony/Impostor",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "mesh": {
+    "unity": "Assets/Impostors/Torony_Impostor.asset",
+    "unity_name": "Torony_Impostor"
+   },
+   "materials": [
+    "unity:Assets/Impostors/Torony_Impostor.asset"
+   ]
+  },
+  {
+   "path": "Torony/1Underground",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "instance_of": "res://assets/items/buildings/buildings_road_desert/1_underground/"
+  }
+ ],
+ "script_fields": [
+  {
+   "node": "Torony/Spawn/BusSpawn/pos1 (8)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/cars/full/bus01_full/"
+   ]
+  },
+  {
+   "node": "Torony/Spawn/FluidSpawn/beerpoint (6)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/beer/"
+   ]
+  },
+  {
+   "node": "Torony/Spawn/LampSpawn/LampSpawnPoint",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/lights/ujlamp/"
+   ]
+  },
+  {
+   "node": "Torony/Spawn/FluidSpawn/oilpoint",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/oil_can/"
+   ]
+  },
+  {
+   "node": "Torony/Spawn/LampSpawn",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/lights/ujlamp/",
+    "res://assets/items/pickupable/firearm/revolver/"
+   ]
+  },
+  {
+   "node": "Torony/Spawn/BusSpawn/pos1 (2)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/cars/full/bus01_full/"
+   ]
+  },
+  {
+   "node": "Torony/Spawn/LampSpawn/LampSpawnPoint",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/lights/ujlamp/"
+   ]
+  },
+  {
+   "node": "Torony/Spawn/BusSpawn/pos1",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/cars/full/bus01_full/"
+   ]
+  },
+  {
+   "node": "Torony/Spawn/FluidSpawn",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/oil_can/",
+    "res://assets/items/pickupable/cans/beer/"
+   ]
+  },
+  {
+   "node": "Torony/Spawn/LampSpawn/LampSpawnPoint",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/lights/ujlamp/"
+   ]
+  },
+  {
+   "node": "Torony/Spawn/FluidSpawn/beerpoint (5)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/beer/"
+   ]
+  },
+  {
+   "node": "Torony/Spawn/FluidSpawn/oilpoint",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/oil_can/"
+   ]
+  },
+  {
+   "node": "Torony/Spawn/BusSpawn/pos1 (14)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/cars/full/bus01_full/"
+   ]
+  },
+  {
+   "node": "Torony/Spawn/LampSpawn/LampSpawnPoint",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/lights/ujlamp/"
+   ]
+  },
+  {
+   "node": "Torony/Spawn/BusSpawn/pos1 (15)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/cars/full/bus01_full/"
+   ]
+  },
+  {
+   "node": "Torony/Spawn/LampSpawn/LampSpawnPoint",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/lights/ujlamp/"
+   ]
+  },
+  {
+   "node": "Torony/Spawn/BinocularSpawn/BinocularSpawnPoint",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/tavcso/"
+   ]
+  },
+  {
+   "node": "Torony/Spawn/BinocularSpawn",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/tavcso/",
+    "res://assets/items/pickupable/firearm/revolver/"
+   ]
+  },
+  {
+   "node": "Torony/Spawn/BusSpawn/pos1 (12)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/cars/full/bus01_full/"
+   ]
+  },
+  {
+   "node": "Torony/Spawn/FluidSpawn/beerpoint",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/beer/"
+   ]
+  },
+  {
+   "node": "Torony/Spawn/BusSpawn/pos1 (16)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/cars/full/bus01_full/"
+   ]
+  },
+  {
+   "node": "Torony/Spawn/BinocularSpawn/BinocularSpawnPoint (2)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/tavcso/"
+   ]
+  },
+  {
+   "node": "Torony/Spawn/FluidSpawn/beerpoint (4)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/beer/"
+   ]
+  },
+  {
+   "node": "Torony/Spawn/FluidSpawn/oilpoint",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/oil_can/"
+   ]
+  },
+  {
+   "node": "Torony/Spawn/BusSpawn/pos1 (6)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/cars/full/bus01_full/"
+   ]
+  },
+  {
+   "node": "Torony/Spawn/FluidSpawn/oilpoint",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/oil_can/"
+   ]
+  },
+  {
+   "node": "Torony/Spawn/BinocularSpawn/BinocularSpawnPoint (3)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/tavcso/"
+   ]
+  },
+  {
+   "node": "Torony/Spawn/FluidSpawn/beerpoint (2)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/beer/"
+   ]
+  },
+  {
+   "node": "Torony/Spawn/BusSpawn/pos1 (3)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/cars/full/bus01_full/"
+   ]
+  },
+  {
+   "node": "Torony/Spawn/BinocularSpawn/BinocularSpawnPoint (1)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/tavcso/"
+   ]
+  },
+  {
+   "node": "Torony/Spawn/FluidSpawn/oilpoint",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/oil_can/"
+   ]
+  },
+  {
+   "node": "Torony/Spawn/BusSpawn/pos1 (17)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/cars/full/bus01_full/"
+   ]
+  },
+  {
+   "node": "Torony/Spawn/FluidSpawn/beerpoint (8)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/beer/"
+   ]
+  },
+  {
+   "node": "Torony/Spawn/BusSpawn/pos1 (13)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/cars/full/bus01_full/"
+   ]
+  },
+  {
+   "node": "Torony/Spawn/FluidSpawn/beerpoint (1)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/beer/"
+   ]
+  },
+  {
+   "node": "Torony/Spawn/LampSpawn/LampSpawnPoint",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/lights/ujlamp/"
+   ]
+  },
+  {
+   "node": "Torony/Spawn/BusSpawn/pos1 (11)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/cars/full/bus01_full/"
+   ]
+  },
+  {
+   "node": "Torony/Spawn/BusSpawn/pos1 (7)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/cars/full/bus01_full/"
+   ]
+  },
+  {
+   "node": "Torony/Spawn/FluidSpawn/beerpoint (3)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/beer/"
+   ]
+  },
+  {
+   "node": "Torony/Spawn/FluidSpawn/oilpoint",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/oil_can/"
+   ]
+  },
+  {
+   "node": "Torony/Spawn/BusSpawn/pos1 (1)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/cars/full/bus01_full/"
+   ]
+  },
+  {
+   "node": "Torony/Spawn/BusSpawn/pos1 (9)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/cars/full/bus01_full/"
+   ]
+  },
+  {
+   "node": "Torony/Spawn/BinocularSpawn/BinocularSpawnPoint (6)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/tavcso/"
+   ]
+  },
+  {
+   "node": "Torony/Spawn/BinocularSpawn/BinocularSpawnPoint (5)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/tavcso/"
+   ]
+  },
+  {
+   "node": "Torony/Spawn/FluidSpawn/oilpoint",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/oil_can/"
+   ]
+  },
+  {
+   "node": "Torony/Spawn/BusSpawn/pos1 (5)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/cars/full/bus01_full/"
+   ]
+  },
+  {
+   "node": "Torony/Spawn/FluidSpawn/oilpoint",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/oil_can/"
+   ]
+  },
+  {
+   "node": "Torony/Spawn/FluidSpawn/oilpoint",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/oil_can/"
+   ]
+  },
+  {
+   "node": "Torony/Spawn/BinocularSpawn/BinocularSpawnPoint (4)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/tavcso/"
+   ]
+  },
+  {
+   "node": "Torony/Spawn/BusSpawn/pos1 (4)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/cars/full/bus01_full/"
+   ]
+  },
+  {
+   "node": "Torony/Spawn/FluidSpawn/beerpoint (7)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/beer/"
+   ]
+  },
+  {
+   "node": "Torony/Spawn/BusSpawn/pos1 (10)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/cars/full/bus01_full/"
+   ]
+  },
+  {
+   "node": "Torony/Spawn/LampSpawn/LampSpawnPoint",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/lights/ujlamp/"
+   ]
+  }
+ ],
+ "other_refs": [
+  {
+   "node": "Torony",
+   "component": "AmplifyImpostor.cs",
+   "field": "m_data",
+   "assets": [
+    "unity:Assets/Impostors/Torony_Impostor.asset"
+   ]
+  },
+  {
+   "node": "?",
+   "component": "MeshCollider",
+   "field": "m_Mesh",
+   "assets": [
+    "res://assets/items/buildings/towers/torony/torony2.glb"
+   ]
+  }
+ ]
+}

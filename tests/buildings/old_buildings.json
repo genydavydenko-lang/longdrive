@@ -1,0 +1,12067 @@
+{
+ "_from": "oldTLD-beta (tld_old_buildings.py)",
+ "benzinkut01": {
+  "doors": [],
+  "placed": {
+   "1Underground": 1,
+   "?": 1,
+   "RandomBatSmall": 1
+  },
+  "spawns": {
+   "Spawn/MiscSpawn (4)": {
+    "chance": 0.2,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/MiscSpawn (6)": {
+    "chance": 0.2,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/MiscSpawn (2)": {
+    "chance": 0.2,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/ammospawn": {
+    "chance": 0.5,
+    "items": [
+     "G:BBGunAmmo"
+    ]
+   },
+   "Spawn/MiscSpawn": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/WheelStuffSpawn2": {
+    "chance": 0.3,
+    "items": [
+     "cat:wheelstuff"
+    ]
+   },
+   "Spawn/GasSpawn": {
+    "chance": 1.0,
+    "items": [
+     "G:benzineskanna",
+     "G:OilCan"
+    ]
+   },
+   "Spawn/MiscSpawn (9)": {
+    "chance": 0.2,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/MiscSpawn (13)": {
+    "chance": 0.2,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/BusSpawn": {
+    "chance": 0.2,
+    "items": [
+     "cat:bus"
+    ]
+   },
+   "Spawn/GoldTurdSpawn": {
+    "chance": 0.5,
+    "items": [
+     "cat:turd",
+     "G:Attachable04",
+     "G:gold",
+     "G:Beer"
+    ]
+   },
+   "Spawn/MiscSpawn (3)": {
+    "chance": 0.2,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/BeerSpawn": {
+    "chance": 0.5,
+    "items": [
+     "G:Beer",
+     "G:OilCan"
+    ]
+   },
+   "Spawn/MiscSpawn (10)": {
+    "chance": 0.2,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/MiscSpawn (11)": {
+    "chance": 0.2,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/MiscSpawn (16)": {
+    "chance": 0.2,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/MiscSpawn (5)": {
+    "chance": 0.2,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/MiscSpawn (1)": {
+    "chance": 0.2,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/CigiAttachSpawn": {
+    "chance": 0.3,
+    "items": [
+     "G:Cigi",
+     "G:Attachable01"
+    ]
+   },
+   "Spawn/MiscSpawn (15)": {
+    "chance": 0.2,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/MagazinSpawn": {
+    "chance": 0.4,
+    "items": [
+     "cat:magazin"
+    ]
+   },
+   "Spawn/WheelStuffSpawn": {
+    "chance": 0.3,
+    "items": [
+     "cat:wheelstuff"
+    ]
+   },
+   "Spawn/WaterSpawn": {
+    "chance": 0.75,
+    "items": [
+     "G:OilCan",
+     "G:Beer",
+     "G:Vodor"
+    ]
+   },
+   "Spawn/BikeSpawn": {
+    "chance": 0.7,
+    "items": [
+     "cat:bike"
+    ]
+   },
+   "Spawn/MiscSpawn (12)": {
+    "chance": 0.2,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/MiscSpawn (8)": {
+    "chance": 0.2,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/MiscSpawn (7)": {
+    "chance": 0.2,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/MiscSpawn (17)": {
+    "chance": 0.2,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/OlajSpawn": {
+    "chance": 0.5,
+    "items": [
+     "G:Beer",
+     "G:OilCan",
+     "G:benzineskanna",
+     "G:Vodor"
+    ]
+   },
+   "Spawn/MiscSpawn (14)": {
+    "chance": 0.2,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/WheelStuffSpawn3": {
+    "chance": 0.3,
+    "items": [
+     "cat:wheelstuff"
+    ]
+   }
+  },
+  "switches": {}
+ },
+ "buszmegallo": {
+  "doors": [],
+  "placed": {
+   "1Underground": 1,
+   "?": 1,
+   "CobWeb": 6,
+   "RandomBatSmall": 1
+  },
+  "spawns": {
+   "Spawn/TurdSpawn": {
+    "chance": 0.5,
+    "items": [
+     "cat:turd"
+    ]
+   },
+   "Spawn/RubberWomanSpawn": {
+    "chance": 0.3,
+    "items": [
+     "G:RubberWoman"
+    ]
+   },
+   "Spawn/CoolantLeszivoSpawn": {
+    "chance": 0.55,
+    "items": [
+     "G:Leszivocso",
+     "cat:coolant"
+    ]
+   },
+   "Spawn/MagazinSpawn": {
+    "chance": 0.5,
+    "items": [
+     "cat:magazin"
+    ]
+   },
+   "Spawn/BottleSpawn": {
+    "chance": 0.5,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/BottleSpawn2": {
+    "chance": 0.5,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/CigiToltenySpawn": {
+    "chance": 0.75,
+    "items": [
+     "G:Cigi",
+     "G:BBGunAmmo"
+    ]
+   },
+   "Spawn/SpawnGinlamp": {
+    "chance": 0.15,
+    "items": [
+     "G:GinLamp"
+    ]
+   },
+   "Spawn/BusSpawn": {
+    "chance": 0.7,
+    "items": [
+     "cat:bus"
+    ]
+   },
+   "Spawn/BottleSpawn3": {
+    "chance": 0.5,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/MagazinSpawn2": {
+    "chance": 0.5,
+    "items": [
+     "cat:magazin"
+    ]
+   },
+   "Spawn/AttachableSpawn": {
+    "chance": 0.4,
+    "items": [
+     "cat:attachable"
+    ]
+   },
+   "Spawn/GoldTurdSpawn": {
+    "chance": 0.3,
+    "items": [
+     "G:Turd",
+     "G:gold"
+    ]
+   }
+  },
+  "switches": {}
+ },
+ "legjobb_benzinkut": {
+  "doors": [],
+  "placed": {
+   "1Underground": 1,
+   "?": 2,
+   "Button": 1,
+   "CobWeb": 16,
+   "Izzo": 1,
+   "RandomBatSmall": 1,
+   "ReflectionProbe": 1
+  },
+  "spawns": {
+   "Spawn/DoorSpawn1": {
+    "chance": 0.55,
+    "items": [
+     "cat:door"
+    ]
+   },
+   "Spawn/TurdSpawn1": {
+    "chance": 0.6,
+    "items": [
+     "cat:turd"
+    ]
+   },
+   "Spawn/BedSpawn": {
+    "chance": 0.5,
+    "items": [
+     "cat:beds",
+     "cat:beds"
+    ]
+   },
+   "Spawn/Cuccok,OlajSpawn1": {
+    "chance": 0.5,
+    "items": [
+     "G:OilCan",
+     "G:Beer",
+     "G:Vodor",
+     "G:ujlamp",
+     "G:TÁVCSO"
+    ]
+   },
+   "Spawn/HoodSpawn2": {
+    "chance": 0.45,
+    "items": [
+     "cat:hoodtrunk"
+    ]
+   },
+   "Spawn/MiscSpawn2": {
+    "chance": 0.65,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/GazPalackSpawn": {
+    "chance": 0.3,
+    "items": [
+     "G:Palack01",
+     "cat:car"
+    ]
+   },
+   "Spawn/SzifonCsoSpawn": {
+    "chance": 0.4,
+    "items": [
+     "G:Szifon",
+     "G:Leszivocso"
+    ]
+   },
+   "Spawn/MiscSpawn1": {
+    "chance": 0.65,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/Cuccok,OlajSpawn2": {
+    "chance": 0.5,
+    "items": [
+     "G:OilCan",
+     "G:Beer",
+     "G:Vodor",
+     "G:ujlamp",
+     "G:TÁVCSO"
+    ]
+   },
+   "Spawn/BoxSpawn1": {
+    "chance": 0.55,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/BoxSpawn2": {
+    "chance": 0.55,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/MiscSpawn1 (1)": {
+    "chance": 0.65,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/lengthySPawn": {
+    "chance": 0.3,
+    "items": [
+     "cat:lengthy"
+    ]
+   },
+   "Spawn/GasSpawn": {
+    "chance": 1.0,
+    "items": [
+     "G:benzineskanna",
+     "G:OilCan"
+    ]
+   },
+   "Spawn/SpawnFridge": {
+    "chance": 0.6,
+    "items": [
+     "G:Fridge"
+    ]
+   },
+   "Spawn/MiscSpawn (1)": {
+    "chance": 0.65,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/MiscSpawn3 (1)": {
+    "chance": 0.3,
+    "items": [
+     "cat:washtools"
+    ]
+   },
+   "Spawn/TurdSpawn3": {
+    "chance": 0.6,
+    "items": [
+     "cat:turd"
+    ]
+   },
+   "Spawn/MiscSpawn3": {
+    "chance": 0.65,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/WheelSpawn1": {
+    "chance": 0.5,
+    "items": [
+     "cat:wheelstuff"
+    ]
+   },
+   "Spawn/BikeSpawn": {
+    "chance": 0.35,
+    "items": [
+     "cat:bike"
+    ]
+   },
+   "Spawn/TurdSpawn2": {
+    "chance": 0.6,
+    "items": [
+     "cat:turd"
+    ]
+   },
+   "Spawn/DoorSpawn2": {
+    "chance": 0.55,
+    "items": [
+     "cat:door"
+    ]
+   },
+   "Spawn/DoorSpawn3": {
+    "chance": 0.4,
+    "items": [
+     "cat:door",
+     "cat:door"
+    ]
+   },
+   "Spawn/WheelSpawn2": {
+    "chance": 0.5,
+    "items": [
+     "cat:wheelstuff"
+    ]
+   },
+   "Spawn/WheelSpawn3": {
+    "chance": 0.5,
+    "items": [
+     "cat:wheelstuff"
+    ]
+   },
+   "Spawn/MiscSpawn": {
+    "chance": 0.65,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/Cuccok,OlajSpawn3": {
+    "chance": 0.5,
+    "items": [
+     "G:OilCan",
+     "G:Beer",
+     "G:Vodor",
+     "G:ujlamp",
+     "G:TÁVCSO"
+    ]
+   },
+   "Spawn/HumanSpawn": {
+    "chance": 0.6,
+    "items": [
+     "cat:humanmonster"
+    ]
+   },
+   "Spawn/BumperSpawn2": {
+    "chance": 0.4,
+    "items": [
+     "cat:bumper",
+     "cat:bumper"
+    ]
+   },
+   "Spawn/CoolantSpawn": {
+    "chance": 0.3,
+    "items": [
+     "cat:coolant"
+    ]
+   },
+   "Spawn/BumperSpawn1": {
+    "chance": 0.4,
+    "items": [
+     "cat:bumper",
+     "cat:bumper"
+    ]
+   },
+   "Spawn/MiscSpawn2 (1)": {
+    "chance": 0.3,
+    "items": [
+     "cat:washtools"
+    ]
+   },
+   "Spawn/UtanfutoSpawn": {
+    "chance": 0.3,
+    "items": [
+     "cat:utanfuto"
+    ]
+   },
+   "Spawn/HoodSpawn1": {
+    "chance": 0.45,
+    "items": [
+     "cat:hoodtrunk"
+    ]
+   }
+  },
+  "switches": {
+   "Button": [
+    "Izzo"
+   ]
+  }
+ },
+ "mansion": {
+  "doors": [
+   [
+    "Castle/Mansion/FrontDoorRight/FrontDoorRot",
+    "turns",
+    175.0
+   ],
+   [
+    "Castle/Mansion/InnerDoor/InnerDoorRot",
+    "turns",
+    186.0
+   ],
+   [
+    "Castle/Mansion/DoorDeskRight/DoorRot",
+    "turns",
+    181.0
+   ],
+   [
+    "Castle/Mansion/SmallGate/GateRot",
+    "turns",
+    100.0
+   ],
+   [
+    "Castle/Mansion/FrontDoorLeft/FrontDoorRot",
+    "turns",
+    175.0
+   ],
+   [
+    "Castle/Mansion/FenceRight/FenceRot",
+    "turns",
+    98.0
+   ],
+   [
+    "Castle/Mansion/DoorDeskLeft/DoorRot",
+    "turns",
+    142.0
+   ],
+   [
+    "Castle/Mansion/FenceLeft/FenceRot",
+    "turns",
+    98.0
+   ],
+   [
+    "Castle/Mansion/TrapDoorRoof/TrapDoorRot",
+    "turns",
+    120.0
+   ],
+   [
+    "Castle/DoorPainting/PaintingRot",
+    "turns",
+    60.0
+   ],
+   [
+    "Castle/Mansion/TrapDoorKonyvtar/TrapDoorRot",
+    "turns",
+    100.0
+   ],
+   [
+    "Castle/Mansion/DoorAtjaro/DoorRot",
+    "turns",
+    180.0
+   ],
+   [
+    "Castle/Mansion/DoorSpejz/DoorRot",
+    "turns",
+    118.5
+   ],
+   [
+    "Castle/Mansion/DoorLejaro/DoorRot",
+    "turns",
+    180.0
+   ],
+   [
+    "Castle/Mansion/BigWindowLeft (2)/WindowRot",
+    "turns",
+    188.0
+   ],
+   [
+    "Castle/Mansion/BigWindowRight (3)/WindowRot",
+    "turns",
+    188.0
+   ],
+   [
+    "Castle/Mansion/SmallWindowLeft (1)/WindowRot",
+    "turns",
+    188.0
+   ],
+   [
+    "Castle/Csap/Cso",
+    "turns",
+    60.0
+   ],
+   [
+    "Castle/Mansion/BigWindowLeft (1)/WindowRot",
+    "turns",
+    188.0
+   ],
+   [
+    "Castle/Mansion/BigWindowLeft/WindowRot",
+    "turns",
+    188.0
+   ],
+   [
+    "Castle/Mansion/DoorFolyoso/DoorRot",
+    "turns",
+    180.0
+   ],
+   [
+    "Castle/Mansion/SmallWindowLeft (3)/WindowRot",
+    "turns",
+    188.0
+   ],
+   [
+    "Castle/Mansion/SmallWindowRight/WindowRot",
+    "turns",
+    188.0
+   ],
+   [
+    "Castle/Mansion/SmallWindowRight (1)/WindowRot",
+    "turns",
+    188.0
+   ],
+   [
+    "Castle/Mansion/DoorBudi/DoorRot",
+    "turns",
+    180.0
+   ],
+   [
+    "Castle/Mansion/DoorSzoba/DoorRot",
+    "turns",
+    180.0
+   ],
+   [
+    "Castle/Mansion/DoorKonyha/DoorRot",
+    "turns",
+    118.5
+   ],
+   [
+    "Castle/Mansion/BigWindowLeft (3)/WindowRot",
+    "turns",
+    188.0
+   ],
+   [
+    "Castle/Mansion/DoorPince/DoorRot",
+    "turns",
+    118.5
+   ],
+   [
+    "Castle/Mansion/DoorHatso/DoorRot",
+    "turns",
+    180.0
+   ],
+   [
+    "Castle/Mansion/BigWindowRight (1)/WindowRot",
+    "turns",
+    188.0
+   ],
+   [
+    "Castle/Mansion/BigWindowRight/WindowRot",
+    "turns",
+    188.0
+   ],
+   [
+    "Castle/Mansion/SmallWindowRight (2)/WindowRot",
+    "turns",
+    188.0
+   ],
+   [
+    "Castle/Mansion/DoorSzoba/DoorRot",
+    "turns",
+    180.0
+   ],
+   [
+    "Castle/Mansion/DoorSzoba/DoorRot",
+    "turns",
+    180.0
+   ],
+   [
+    "Castle/Mansion/DoorKonyvtar/DoorRot",
+    "turns",
+    180.0
+   ],
+   [
+    "Castle/mosogato/konyhapult.001",
+    "turns",
+    95.0
+   ],
+   [
+    "Castle/mosogato/konyhapult.002",
+    "turns",
+    95.0
+   ],
+   [
+    "Castle/Mansion/BigWindowRight (2)/WindowRot",
+    "turns",
+    188.0
+   ],
+   [
+    "Castle/Mansion/SmallWindowLeft/WindowRot",
+    "turns",
+    188.0
+   ],
+   [
+    "Castle/Mansion/SmallWindowRight (3)/WindowRot",
+    "turns",
+    188.0
+   ],
+   [
+    "Castle/Mansion/SmallWindowLeft (2)/WindowRot",
+    "turns",
+    188.0
+   ]
+  ],
+  "placed": {
+   "1Underground": 11,
+   "?": 2,
+   "Asztal": 5,
+   "BigWindowLeft": 4,
+   "BigWindowRight": 4,
+   "CobWeb": 86,
+   "Csap": 1,
+   "Csillar": 2,
+   "DoorG2Mansion": 3,
+   "DoorGMansion": 1,
+   "DoorMansion": 8,
+   "Frame": 13,
+   "Izzo": 7,
+   "Luk": 2,
+   "RandomBatBig": 1,
+   "SmallWindowLeft": 4,
+   "SmallWindowRight": 4,
+   "Switch": 9,
+   "mosogato": 1
+  },
+  "spawns": {
+   "Spawn/FedlapSpawn (5)": {
+    "chance": 0.8,
+    "items": [
+     "G:fedlap"
+    ]
+   },
+   "Spawn/MiscSpawn (77)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/KonyvSpawn (216)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (45)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (159)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/MiscSpawn (55)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/KonyvSpawn (130)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (81)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (62)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/MiscSpawn (47)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/MiscSpawn (21)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/FedlapSpawn (2)": {
+    "chance": 0.8,
+    "items": [
+     "G:fedlap"
+    ]
+   },
+   "Spawn/KonyvSpawn (250)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/SpawnCleaning (15)": {
+    "chance": 0.5,
+    "items": [
+     "cat:washtools"
+    ]
+   },
+   "Spawn/KonyvSpawn (63)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/SpawnDeszka (1)": {
+    "chance": 0.5,
+    "items": [
+     "G:deszka"
+    ]
+   },
+   "Spawn/MiscSpawn (82)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/FoodSpawn": {
+    "chance": 0.6,
+    "items": [
+     "cat:food"
+    ]
+   },
+   "Spawn/SpawnBox (18)": {
+    "chance": 0.7,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/MiscSpawn (89)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/MiscSpawn (13)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/SpawnKocsog (12)": {
+    "chance": 0.6,
+    "items": [
+     "G:kocsog"
+    ]
+   },
+   "Spawn/BedSpawn (8)": {
+    "chance": 0.8,
+    "items": [
+     "cat:beds"
+    ]
+   },
+   "Spawn/SzelvenySpawn (5)": {
+    "chance": 0.5,
+    "items": [
+     "cat:rodthings"
+    ]
+   },
+   "Spawn/MiscSpawn (50)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/KonyvSpawn (25)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/SpawnKocsog (7)": {
+    "chance": 0.6,
+    "items": [
+     "G:kocsog"
+    ]
+   },
+   "Spawn/KonyvSpawn (37)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/SpawnBox (7)": {
+    "chance": 0.7,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/MiscSpawn (38)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/KonyvSpawn (204)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (215)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/MiscSpawn (9)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/KonyvSpawn (79)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (76)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/SpawnDeszka (11)": {
+    "chance": 0.5,
+    "items": [
+     "G:deszka hosszu"
+    ]
+   },
+   "Spawn/KonyvSpawn (127)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (221)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/MiscSpawn (23)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/KonyvSpawn (205)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (34)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (150)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/MiscSpawn (70)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/SpawnCsonti (9)": {
+    "chance": 0.6,
+    "items": [
+     "G:csonti (1)"
+    ]
+   },
+   "Spawn/KonyvSpawn (83)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/SpawnDeszka (16)": {
+    "chance": 0.5,
+    "items": [
+     "G:deszka hosszu"
+    ]
+   },
+   "Spawn/KonyvSpawn (126)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/SpawnCleaning (10)": {
+    "chance": 0.5,
+    "items": [
+     "cat:washtools"
+    ]
+   },
+   "Spawn/KonyvSpawn (198)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (166)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/SpawnDeszka (20)": {
+    "chance": 0.5,
+    "items": [
+     "G:deszka"
+    ]
+   },
+   "Spawn/SpawnFridge": {
+    "chance": 0.75,
+    "items": [
+     "G:Fridge"
+    ]
+   },
+   "Spawn/BedSpawn (6)": {
+    "chance": 0.8,
+    "items": [
+     "cat:beds"
+    ]
+   },
+   "Spawn/SpawnCleaning (5)": {
+    "chance": 0.5,
+    "items": [
+     "cat:washtools"
+    ]
+   },
+   "Spawn/MiscSpawn (103)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/KonyvSpawn (263)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (116)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/BumperSpawn (1)": {
+    "chance": 0.8,
+    "items": [
+     "cat:bumper"
+    ]
+   },
+   "Spawn/KonyvSpawn (9)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (279)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/RaklapSpawn (1)": {
+    "chance": 0.5,
+    "items": [
+     "G:Raklap"
+    ]
+   },
+   "Spawn/MiscSpawn (122)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/PuskaSpawn (1)": {
+    "chance": 0.7,
+    "items": [
+     "G:BBGun"
+    ]
+   },
+   "Spawn/KonyvSpawn (23)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/SpawnKocsog": {
+    "chance": 0.6,
+    "items": [
+     "G:kocsog"
+    ]
+   },
+   "Spawn/KonyvSpawn (109)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (244)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (99)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (234)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (115)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (73)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (251)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/MiscSpawn (6)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/RaklapSpawn (2)": {
+    "chance": 0.5,
+    "items": [
+     "G:Raklap"
+    ]
+   },
+   "Spawn/FoodSpawn (2)": {
+    "chance": 0.6,
+    "items": [
+     "cat:food"
+    ]
+   },
+   "Spawn/KonyvSpawn (148)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/MiscSpawn (16)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/BedSpawn (7)": {
+    "chance": 0.8,
+    "items": [
+     "cat:beds"
+    ]
+   },
+   "Spawn/TurdSpawn (20)": {
+    "chance": 0.5,
+    "items": [
+     "G:Turd"
+    ]
+   },
+   "Spawn/HandSpawn": {
+    "chance": 0.8,
+    "items": [
+     "cat:bodypart"
+    ]
+   },
+   "Spawn/MiscSpawn (116)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/KonyvSpawn (219)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (143)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (247)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/WifeSpawn": {
+    "chance": 0.6,
+    "items": [
+     "G:RubberWoman"
+    ]
+   },
+   "Spawn/KonyvSpawn (75)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (5)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (224)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/MiscSpawn (84)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/KonyvSpawn (228)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (225)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/BumperSpawn (5)": {
+    "chance": 0.8,
+    "items": [
+     "cat:bumper"
+    ]
+   },
+   "Spawn/MiscSpawn (127)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/SpawnBox (8)": {
+    "chance": 0.7,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/BedSpawn (1)": {
+    "chance": 0.8,
+    "items": [
+     "cat:beds"
+    ]
+   },
+   "Spawn/KonyvSpawn (44)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (147)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/tvSpawn": {
+    "chance": 0.6,
+    "items": [
+     "G:ujtv"
+    ]
+   },
+   "Spawn/SpawnCsonti": {
+    "chance": 0.75,
+    "items": [
+     "G:csonti (1)"
+    ]
+   },
+   "Spawn/KonyvSpawn (269)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (245)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/SpawnChair (6)": {
+    "chance": 0.7,
+    "items": [
+     "G:faszek"
+    ]
+   },
+   "Spawn/KonyvSpawn (141)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (157)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (164)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (28)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/HandSpawn (2)": {
+    "chance": 0.8,
+    "items": [
+     "cat:bodypart"
+    ]
+   },
+   "Spawn/HoodSpawn1": {
+    "chance": 0.75,
+    "items": [
+     "cat:hoodtrunk"
+    ]
+   },
+   "Spawn/GasSpawn (1)": {
+    "chance": 1.0,
+    "items": [
+     "G:benzineskanna"
+    ]
+   },
+   "Spawn/SpawnDeszka": {
+    "chance": 0.5,
+    "items": [
+     "G:deszka"
+    ]
+   },
+   "Spawn/MiscSpawn (4)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/MiscSpawn (110)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/FoodSpawn (5)": {
+    "chance": 0.6,
+    "items": [
+     "cat:food"
+    ]
+   },
+   "Spawn/SpawnKocsog (13)": {
+    "chance": 0.6,
+    "items": [
+     "G:kocsog"
+    ]
+   },
+   "Spawn/KonyvSpawn (206)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/MiscSpawn (57)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/BikeSpawn": {
+    "chance": 0.35,
+    "items": [
+     "cat:bike"
+    ]
+   },
+   "Spawn/KonyvSpawn (165)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (213)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/TurdSpawn (19)": {
+    "chance": 0.5,
+    "items": [
+     "G:Turd"
+    ]
+   },
+   "Spawn/TurdSpawn (26)": {
+    "chance": 0.5,
+    "items": [
+     "G:Turd"
+    ]
+   },
+   "Spawn/KonyvSpawn (174)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (274)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (220)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (231)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/MiscSpawn (74)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/KonyvSpawn (91)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (261)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (42)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/HumanSpawn": {
+    "chance": 0.9,
+    "items": [
+     "cat:humanmonster"
+    ]
+   },
+   "Spawn/MiscSpawn (104)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/MiscSpawn (34)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/SpawnChair (9)": {
+    "chance": 0.7,
+    "items": [
+     "G:faszek"
+    ]
+   },
+   "Spawn/MiscSpawn (26)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/KonyvSpawn (241)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/SpawnCleaning (13)": {
+    "chance": 0.5,
+    "items": [
+     "cat:washtools"
+    ]
+   },
+   "Spawn/BumperSpawn (8)": {
+    "chance": 0.8,
+    "items": [
+     "cat:bumper"
+    ]
+   },
+   "Spawn/KonyvSpawn (131)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/MiscSpawn (87)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/MiscSpawn (99)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/MiscSpawn (42)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/MiscSpawn (62)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/KonyvSpawn (12)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (260)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (175)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (136)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/SpawnCsonti (4)": {
+    "chance": 0.75,
+    "items": [
+     "G:csonti (1)"
+    ]
+   },
+   "Spawn/SpawnBox (22)": {
+    "chance": 0.7,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/SpawnCleaning (12)": {
+    "chance": 0.5,
+    "items": [
+     "cat:washtools"
+    ]
+   },
+   "Spawn/KonyvSpawn (277)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (140)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (104)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (172)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (182)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/MiscSpawn (52)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/KonyvSpawn (122)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/OilSpawn": {
+    "chance": 1.0,
+    "items": [
+     "G:OilCan"
+    ]
+   },
+   "Spawn/SpawnDeszka (8)": {
+    "chance": 0.5,
+    "items": [
+     "G:deszka"
+    ]
+   },
+   "Spawn/VödörSpawn (2)": {
+    "chance": 0.5,
+    "items": [
+     "G:Vodor"
+    ]
+   },
+   "Spawn/KonyvSpawn (36)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (113)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (211)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/MiscSpawn (46)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/MiscSpawn (102)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/KonyvSpawn (101)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (242)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/SpawnCleaning (18)": {
+    "chance": 0.5,
+    "items": [
+     "cat:washtools"
+    ]
+   },
+   "Spawn/KonyvSpawn (68)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (11)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/MiscSpawn (117)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/KonyvSpawn (16)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (276)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/SpawnChair (5)": {
+    "chance": 0.7,
+    "items": [
+     "G:faszek"
+    ]
+   },
+   "Spawn/MiscSpawn (73)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/MiscSpawn (79)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/SpawnDeszka (13)": {
+    "chance": 0.5,
+    "items": [
+     "G:deszka hosszu"
+    ]
+   },
+   "Spawn/KonyvSpawn (185)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/MiscSpawn (51)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/KonyvSpawn (203)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/TurdSpawn (30)": {
+    "chance": 0.5,
+    "items": [
+     "G:Turd"
+    ]
+   },
+   "Spawn/BumperSpawn (6)": {
+    "chance": 0.8,
+    "items": [
+     "cat:bumper"
+    ]
+   },
+   "Spawn/MiscSpawn (17)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/KonyvSpawn (209)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/SpawnKocsog (9)": {
+    "chance": 0.6,
+    "items": [
+     "G:kocsog"
+    ]
+   },
+   "Spawn/KonyvSpawn (254)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (1)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/TurdSpawn (15)": {
+    "chance": 0.5,
+    "items": [
+     "G:Turd"
+    ]
+   },
+   "Spawn/PuskaSpawn": {
+    "chance": 0.8,
+    "items": [
+     "cat:lengthy"
+    ]
+   },
+   "Spawn/KonyvSpawn (135)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/MiscSpawn (56)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/KonyvSpawn (168)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/SpawnCleaning (11)": {
+    "chance": 0.5,
+    "items": [
+     "cat:washtools"
+    ]
+   },
+   "Spawn/MiscSpawn (27)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/KonyvSpawn (162)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/MiscSpawn (53)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/KonyvSpawn (55)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/SpawnDeszka (21)": {
+    "chance": 0.5,
+    "items": [
+     "G:deszka"
+    ]
+   },
+   "Spawn/KonyvSpawn (271)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/SpawnKocsog (3)": {
+    "chance": 0.6,
+    "items": [
+     "G:kocsog"
+    ]
+   },
+   "Spawn/FedlapSpawn (4)": {
+    "chance": 0.8,
+    "items": [
+     "G:fedlap"
+    ]
+   },
+   "Spawn/SzifonSpawn2": {
+    "chance": 0.5,
+    "items": [
+     "G:Szifon"
+    ]
+   },
+   "Spawn/KonyvSpawn (259)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/SpawnCleaning (1)": {
+    "chance": 0.5,
+    "items": [
+     "cat:washtools"
+    ]
+   },
+   "Spawn/KonyvSpawn (3)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (57)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (278)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/CarSpawn2": {
+    "chance": 0.75,
+    "items": [
+     "cat:car",
+     "cat:utanfuto"
+    ]
+   },
+   "Spawn/MiscSpawn (109)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/KonyvSpawn (30)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (152)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/MiscSpawn (30)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/KonyvSpawn (232)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/TurdSpawn (25)": {
+    "chance": 0.5,
+    "items": [
+     "G:Turd"
+    ]
+   },
+   "Spawn/MiscSpawn (18)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/KonyvSpawn (67)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (177)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (95)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/MiscSpawn (12)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/KonyvSpawn (50)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/MiscSpawn (67)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/KonyvSpawn (107)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (173)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/MiscSpawn (10)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/FedlapSpawn (6)": {
+    "chance": 0.8,
+    "items": [
+     "G:fedlap"
+    ]
+   },
+   "Spawn/MiscSpawn (37)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/KonyvSpawn (273)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (60)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (77)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/TavcsoSpawn": {
+    "chance": 0.8,
+    "items": [
+     "G:TÁVCSO"
+    ]
+   },
+   "Spawn/SpawnCleaning": {
+    "chance": 0.5,
+    "items": [
+     "cat:washtools"
+    ]
+   },
+   "Spawn/KonyvSpawn (199)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/MiscSpawn (15)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/KonyvSpawn (35)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/MiscSpawn (78)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/KonyvSpawn (48)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/MiscSpawn (54)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/BedSpawn (5)": {
+    "chance": 0.8,
+    "items": [
+     "cat:beds"
+    ]
+   },
+   "Spawn/KonyvSpawn (142)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/BumperSpawn (7)": {
+    "chance": 0.8,
+    "items": [
+     "cat:bumper"
+    ]
+   },
+   "Spawn/MiscSpawn (32)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/SzelvenySpawn (3)": {
+    "chance": 0.5,
+    "items": [
+     "cat:rodthings"
+    ]
+   },
+   "Spawn/MiscSpawn (7)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/KonyvSpawn (49)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/CarSpawn": {
+    "chance": 0.75,
+    "items": [
+     "cat:car",
+     "cat:utanfuto"
+    ]
+   },
+   "Spawn/KonyvSpawn (161)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (179)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (93)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/SpawnBudi (1)": {
+    "chance": 0.8,
+    "items": [
+     "G:wc"
+    ]
+   },
+   "Spawn/KonyvSpawn (105)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (43)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/SpawnBox (5)": {
+    "chance": 0.7,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/MiscSpawn (85)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/KonyvSpawn (96)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (88)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/MiscSpawn (111)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/SpawnKocsog (10)": {
+    "chance": 0.6,
+    "items": [
+     "G:kocsog"
+    ]
+   },
+   "Spawn/MiscSpawn (101)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/KonyvSpawn (280)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (26)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (146)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/SpawnBox (14)": {
+    "chance": 0.7,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/SpawnCleaning (20)": {
+    "chance": 0.5,
+    "items": [
+     "cat:washtools"
+    ]
+   },
+   "Spawn/MiscSpawn (90)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/KonyvSpawn (270)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (32)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (24)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (69)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/SpawnDeszka (19)": {
+    "chance": 0.5,
+    "items": [
+     "G:deszka hosszu"
+    ]
+   },
+   "Spawn/KonyvSpawn (149)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (210)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (202)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (53)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (257)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/BroomSpawn": {
+    "chance": 0.6,
+    "items": [
+     "G:Broom"
+    ]
+   },
+   "Spawn/MiscSpawn (3)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/KonyvSpawn (14)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/DoorSpawn (1)": {
+    "chance": 0.75,
+    "items": [
+     "cat:door"
+    ]
+   },
+   "Spawn/KonyvSpawn (181)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/SpawnChair (8)": {
+    "chance": 0.7,
+    "items": [
+     "G:faszek"
+    ]
+   },
+   "Spawn/MiscSpawn (43)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/KonyvSpawn (154)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (223)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/SpawnDeszka (7)": {
+    "chance": 0.5,
+    "items": [
+     "G:deszka hosszu"
+    ]
+   },
+   "Spawn/MiscSpawn (45)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/KonyvSpawn (265)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/SpawnCleaning (16)": {
+    "chance": 0.5,
+    "items": [
+     "cat:washtools"
+    ]
+   },
+   "Spawn/KonyvSpawn (214)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (197)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/EngineSpawn": {
+    "chance": 0.9,
+    "items": [
+     "cat:engine"
+    ]
+   },
+   "Spawn/SpawnCleaning (2)": {
+    "chance": 0.5,
+    "items": [
+     "cat:washtools"
+    ]
+   },
+   "Spawn/KonyvSpawn (262)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (218)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/HumanSpawn (1)": {
+    "chance": 0.8,
+    "items": [
+     "cat:humanmonster"
+    ]
+   },
+   "Spawn/MiscSpawn (126)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/FedlapSpawn (3)": {
+    "chance": 0.8,
+    "items": [
+     "G:fedlap"
+    ]
+   },
+   "Spawn/KonyvSpawn (171)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (111)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (170)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (258)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (39)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (266)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (275)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/SpawnCleaning (7)": {
+    "chance": 0.5,
+    "items": [
+     "cat:washtools"
+    ]
+   },
+   "Spawn/BedSpawn (3)": {
+    "chance": 0.8,
+    "items": [
+     "cat:beds"
+    ]
+   },
+   "Spawn/MiscSpawn (105)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/RaklapSpawn (5)": {
+    "chance": 0.7,
+    "items": [
+     "G:Raklap"
+    ]
+   },
+   "Spawn/SpawnChair": {
+    "chance": 0.7,
+    "items": [
+     "G:faszek"
+    ]
+   },
+   "Spawn/KonyvSpawn (119)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/MiscSpawn (35)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/KonyvSpawn (72)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/SpawnKocsog (4)": {
+    "chance": 0.6,
+    "items": [
+     "G:kocsog"
+    ]
+   },
+   "Spawn/KonyvSpawn (100)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/MiscSpawn (100)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/FoodSpawn (1)": {
+    "chance": 0.6,
+    "items": [
+     "cat:food"
+    ]
+   },
+   "Spawn/KonyvSpawn (80)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/SpawnCsonti (6)": {
+    "chance": 0.75,
+    "items": [
+     "G:csonti (1)"
+    ]
+   },
+   "Spawn/MiscSpawn (24)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/TurdSpawn (33)": {
+    "chance": 0.5,
+    "items": [
+     "G:Turd"
+    ]
+   },
+   "Spawn/KonyvSpawn (139)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/MiscSpawn (66)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/KonyvSpawn (167)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (22)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/MiscSpawn (60)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/VödörSpawn (1)": {
+    "chance": 0.5,
+    "items": [
+     "G:Vodor"
+    ]
+   },
+   "Spawn/MiscSpawn (112)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/MiscSpawn (5)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/WifeSpawn3": {
+    "chance": 0.6,
+    "items": [
+     "G:RubberWoman"
+    ]
+   },
+   "Spawn/MiscSpawn (86)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/SpawnChair (1)": {
+    "chance": 0.7,
+    "items": [
+     "G:faszek"
+    ]
+   },
+   "Spawn/KonyvSpawn (19)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/SpawnDeszka (2)": {
+    "chance": 0.5,
+    "items": [
+     "G:deszka hosszu"
+    ]
+   },
+   "Spawn/KonyvSpawn (240)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/SpawnCleaning (14)": {
+    "chance": 0.5,
+    "items": [
+     "cat:washtools"
+    ]
+   },
+   "Spawn/SpawnBox (16)": {
+    "chance": 0.7,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/MiscSpawn (108)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/KonyvSpawn (84)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (138)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/MiscSpawn (94)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/GasSpawn": {
+    "chance": 1.0,
+    "items": [
+     "G:benzineskanna"
+    ]
+   },
+   "Spawn/KonyvSpawn (90)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/MiscSpawn (80)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/KonyvSpawn (74)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/SpawnChair (10)": {
+    "chance": 0.7,
+    "items": [
+     "G:faszek"
+    ]
+   },
+   "Spawn/HumanSpawn (3)": {
+    "chance": 0.6,
+    "items": [
+     "cat:humanmonster"
+    ]
+   },
+   "Spawn/MiscSpawn (29)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/MiscSpawn (76)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/KonyvSpawn (145)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (54)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/MiscSpawn (81)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/BarrelSpawn1": {
+    "chance": 0.5,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/TurdSpawn (24)": {
+    "chance": 0.5,
+    "items": [
+     "G:Turd"
+    ]
+   },
+   "Spawn/TurdSpawn (22)": {
+    "chance": 0.5,
+    "items": [
+     "G:Turd"
+    ]
+   },
+   "Spawn/BedSpawn (4)": {
+    "chance": 0.8,
+    "items": [
+     "cat:beds"
+    ]
+   },
+   "Spawn/KonyvSpawn (123)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/SpawnChair (4)": {
+    "chance": 0.7,
+    "items": [
+     "G:faszek"
+    ]
+   },
+   "Spawn/KonyvSpawn (41)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/SpawnChair (7)": {
+    "chance": 0.7,
+    "items": [
+     "G:faszek"
+    ]
+   },
+   "Spawn/KonyvSpawn (114)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (21)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/SzelvenySpawn (4)": {
+    "chance": 0.5,
+    "items": [
+     "cat:rodthings"
+    ]
+   },
+   "Spawn/MiscSpawn (83)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/KonyvSpawn (13)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/SpawnBudi": {
+    "chance": 0.8,
+    "items": [
+     "G:wc"
+    ]
+   },
+   "Spawn/SpawnBox (17)": {
+    "chance": 0.7,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/MiscSpawn (68)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/SpawnBox (2)": {
+    "chance": 0.7,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/MiscSpawn (107)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/KonyvSpawn (169)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (134)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (217)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (70)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (64)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (233)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/BumperSpawn (3)": {
+    "chance": 0.8,
+    "items": [
+     "cat:bumper"
+    ]
+   },
+   "Spawn/KonyvSpawn (38)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/SpawnChair (11)": {
+    "chance": 0.7,
+    "items": [
+     "G:faszek"
+    ]
+   },
+   "Spawn/MiscSpawn (125)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/SpawnCleaning (6)": {
+    "chance": 0.5,
+    "items": [
+     "cat:washtools"
+    ]
+   },
+   "Spawn/BedSpawn (2)": {
+    "chance": 0.8,
+    "items": [
+     "cat:beds"
+    ]
+   },
+   "Spawn/KonyvSpawn (31)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (187)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (89)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/SpawnDeszka (4)": {
+    "chance": 0.5,
+    "items": [
+     "G:deszka hosszu"
+    ]
+   },
+   "Spawn/SpawnKocsog (2)": {
+    "chance": 0.6,
+    "items": [
+     "G:kocsog"
+    ]
+   },
+   "Spawn/MiscSpawn (120)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/KonyvSpawn (151)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/RaklapSpawn (4)": {
+    "chance": 0.5,
+    "items": [
+     "G:Raklap"
+    ]
+   },
+   "Spawn/TurdSpawn (23)": {
+    "chance": 0.5,
+    "items": [
+     "G:Turd"
+    ]
+   },
+   "Spawn/KonyvSpawn (193)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/MiscSpawn (36)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/KonyvSpawn (253)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (194)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/SpawnDeszka (5)": {
+    "chance": 0.5,
+    "items": [
+     "G:deszka hosszu"
+    ]
+   },
+   "Spawn/SpawnBox (13)": {
+    "chance": 0.7,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/MiscSpawn (118)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/KonyvSpawn (110)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/MiscSpawn (64)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/FoodSpawn (4)": {
+    "chance": 0.6,
+    "items": [
+     "cat:food"
+    ]
+   },
+   "Spawn/KonyvSpawn (212)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/SpawnCleaning (9)": {
+    "chance": 0.5,
+    "items": [
+     "cat:washtools"
+    ]
+   },
+   "Spawn/SpawnKocsog (5)": {
+    "chance": 0.6,
+    "items": [
+     "G:kocsog"
+    ]
+   },
+   "Spawn/RaklapSpawn": {
+    "chance": 0.7,
+    "items": [
+     "G:Raklap"
+    ]
+   },
+   "Spawn/KonyvSpawn (117)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/SpawnBox (6)": {
+    "chance": 0.7,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/MiscSpawn (39)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/MiscSpawn (48)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/KonyvSpawn (103)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/VödörSpawn": {
+    "chance": 0.5,
+    "items": [
+     "G:Vodor"
+    ]
+   },
+   "Spawn/KonyvSpawn (222)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/MiscSpawn (96)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/MiscSpawn (124)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/KonyvSpawn (121)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/SpawnKocsog (14)": {
+    "chance": 0.6,
+    "items": [
+     "G:kocsog"
+    ]
+   },
+   "Spawn/SpawnCsonti (3)": {
+    "chance": 0.75,
+    "items": [
+     "G:csonti (1)"
+    ]
+   },
+   "Spawn/KonyvSpawn (249)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (235)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/MiscSpawn (11)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/MiscSpawn (121)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/TurdSpawn (21)": {
+    "chance": 0.5,
+    "items": [
+     "G:Turd"
+    ]
+   },
+   "Spawn/KonyvSpawn (56)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (58)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/MiscSpawn (44)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/TurdSpawn (29)": {
+    "chance": 0.5,
+    "items": [
+     "G:Turd"
+    ]
+   },
+   "Spawn/TurdSpawn (12)": {
+    "chance": 0.5,
+    "items": [
+     "G:Turd"
+    ]
+   },
+   "Spawn/KonyvSpawn (2)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/SpawnDeszka (12)": {
+    "chance": 0.5,
+    "items": [
+     "G:deszka hosszu"
+    ]
+   },
+   "Spawn/KonyvSpawn (124)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/MiscSpawn (40)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/SpawnFridge (1)": {
+    "chance": 0.75,
+    "items": [
+     "G:Fridge"
+    ]
+   },
+   "Spawn/KonyvSpawn (180)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/MiscSpawn (49)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/KonyvSpawn (92)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (184)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (29)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (236)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (18)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/RubberWomanSpawn": {
+    "chance": 0.5,
+    "items": [
+     "G:RubberWoman"
+    ]
+   },
+   "Spawn/SpawnBox (21)": {
+    "chance": 0.7,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/KonyvSpawn (192)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/SpawnBox (3)": {
+    "chance": 0.7,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/MiscSpawn (88)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/KonyvSpawn (40)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/MiscSpawn (115)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/MiscSpawn (61)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/TurdSpawn (32)": {
+    "chance": 0.5,
+    "items": [
+     "G:Turd"
+    ]
+   },
+   "Spawn/KonyvSpawn (248)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/SpawnChair (3)": {
+    "chance": 0.7,
+    "items": [
+     "G:faszek"
+    ]
+   },
+   "Spawn/KonyvSpawn (97)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (133)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/SpawnBox (20)": {
+    "chance": 0.7,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/KonyvSpawn (207)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/FoodSpawn (3)": {
+    "chance": 0.6,
+    "items": [
+     "cat:food"
+    ]
+   },
+   "Spawn/MiscSpawn (114)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/MiscSpawn (91)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/KonyvSpawn (47)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (15)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/SpawnCleaning (4)": {
+    "chance": 0.5,
+    "items": [
+     "cat:washtools"
+    ]
+   },
+   "Spawn/MiscSpawn (69)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/SpawnCsonti (2)": {
+    "chance": 0.75,
+    "items": [
+     "G:csonti (1)"
+    ]
+   },
+   "Spawn/KonyvSpawn (7)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (252)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/SpawnCleaning (3)": {
+    "chance": 0.5,
+    "items": [
+     "cat:washtools"
+    ]
+   },
+   "Spawn/SpawnKocsog (6)": {
+    "chance": 0.6,
+    "items": [
+     "G:kocsog"
+    ]
+   },
+   "Spawn/SpawnKocsog (11)": {
+    "chance": 0.6,
+    "items": [
+     "G:kocsog"
+    ]
+   },
+   "Spawn/SpawnDeszka (24)": {
+    "chance": 0.5,
+    "items": [
+     "G:deszka hosszu"
+    ]
+   },
+   "Spawn/KonyvSpawn (243)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (190)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/MiscSpawn (25)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/MiscSpawn (106)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/SpawnDeszka (17)": {
+    "chance": 0.5,
+    "items": [
+     "G:deszka hosszu"
+    ]
+   },
+   "Spawn/MiscSpawn (22)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/KonyvSpawn (10)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (195)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/TurdSpawn (28)": {
+    "chance": 0.5,
+    "items": [
+     "G:Turd"
+    ]
+   },
+   "Spawn/HoodSpawn1 (2)": {
+    "chance": 0.75,
+    "items": [
+     "cat:hoodtrunk"
+    ]
+   },
+   "Spawn/TurdSpawn (18)": {
+    "chance": 0.5,
+    "items": [
+     "G:Turd"
+    ]
+   },
+   "Spawn/SpawnBox (4)": {
+    "chance": 0.7,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/MiscSpawn (71)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/MiscSpawn (33)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/KonyvSpawn (132)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/MiscSpawn (41)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/SpawnDeszka (15)": {
+    "chance": 0.5,
+    "items": [
+     "G:deszka hosszu"
+    ]
+   },
+   "Spawn/KonyvSpawn (226)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/SpawnBox (1)": {
+    "chance": 0.7,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/MiscSpawn (59)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/SpawnKocsog (8)": {
+    "chance": 0.6,
+    "items": [
+     "G:kocsog"
+    ]
+   },
+   "Spawn/KonyvSpawn (8)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/SpawnDeszka (6)": {
+    "chance": 0.5,
+    "items": [
+     "G:deszka hosszu"
+    ]
+   },
+   "Spawn/KonyvSpawn (52)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/SzankoSpawn": {
+    "chance": 0.5,
+    "items": [
+     "G:Szanko"
+    ]
+   },
+   "Spawn/BumperSpawn (4)": {
+    "chance": 0.8,
+    "items": [
+     "cat:bumper"
+    ]
+   },
+   "Spawn/KonyvSpawn (158)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (98)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/SpawnBox (11)": {
+    "chance": 0.7,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/MiscSpawn (14)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/MiscSpawn": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/KonyvSpawn (191)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (87)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/SpawnDeszka (10)": {
+    "chance": 0.5,
+    "items": [
+     "G:deszka"
+    ]
+   },
+   "Spawn/WifeSpawn2": {
+    "chance": 0.6,
+    "items": [
+     "G:RubberWoman"
+    ]
+   },
+   "Spawn/SpawnBox (9)": {
+    "chance": 0.7,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/KonyvSpawn (94)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/MiscSpawn (65)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/KonyvSpawn (155)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/CarSpawn3": {
+    "chance": 0.4,
+    "items": [
+     "cat:carfull",
+     "cat:utanfuto"
+    ]
+   },
+   "Spawn/SpawnDeszka (22)": {
+    "chance": 0.5,
+    "items": [
+     "G:deszka hosszu"
+    ]
+   },
+   "Spawn/KonyvSpawn (65)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/SpawnChair (12)": {
+    "chance": 0.7,
+    "items": [
+     "G:faszek"
+    ]
+   },
+   "Spawn/KonyvSpawn (246)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/SpawnDeszka (23)": {
+    "chance": 0.5,
+    "items": [
+     "G:deszka hosszu"
+    ]
+   },
+   "Spawn/TurdSpawn (13)": {
+    "chance": 0.5,
+    "items": [
+     "G:Turd"
+    ]
+   },
+   "Spawn/SpawnCleaning (17)": {
+    "chance": 0.5,
+    "items": [
+     "cat:washtools"
+    ]
+   },
+   "Spawn/KonyvSpawn (264)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (33)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (237)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/SpawnDeszka (14)": {
+    "chance": 0.5,
+    "items": [
+     "G:deszka hosszu"
+    ]
+   },
+   "Spawn/KonyvSpawn (17)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (108)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (66)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (46)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/TurdSpawn (31)": {
+    "chance": 0.5,
+    "items": [
+     "G:Turd"
+    ]
+   },
+   "Spawn/HoodSpawn1 (1)": {
+    "chance": 0.75,
+    "items": [
+     "cat:hoodtrunk"
+    ]
+   },
+   "Spawn/TurdSpawn (17)": {
+    "chance": 0.5,
+    "items": [
+     "G:Turd"
+    ]
+   },
+   "Spawn/SpawnDeszka (3)": {
+    "chance": 0.5,
+    "items": [
+     "G:deszka hosszu"
+    ]
+   },
+   "Spawn/KonyvSpawn (201)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/LampaSpawn": {
+    "chance": 0.8,
+    "items": [
+     "cat:flashlights"
+    ]
+   },
+   "Spawn/MiscSpawn (58)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/KonyvSpawn (163)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/SpawnCsonti (5)": {
+    "chance": 0.75,
+    "items": [
+     "G:csonti (1)"
+    ]
+   },
+   "Spawn/MiscSpawn (8)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/KonyvSpawn (128)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (125)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (156)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/BumperSpawn (2)": {
+    "chance": 0.8,
+    "items": [
+     "cat:bumper"
+    ]
+   },
+   "Spawn/KonyvSpawn (230)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/TurdSpawn (14)": {
+    "chance": 0.5,
+    "items": [
+     "G:Turd"
+    ]
+   },
+   "Spawn/KonyvSpawn (229)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (255)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (51)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (6)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/BedSpawn (9)": {
+    "chance": 0.8,
+    "items": [
+     "cat:beds"
+    ]
+   },
+   "Spawn/SpawnBox (10)": {
+    "chance": 0.7,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/KonyvSpawn (59)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/SpawnChair (2)": {
+    "chance": 0.7,
+    "items": [
+     "G:faszek"
+    ]
+   },
+   "Spawn/KonyvSpawn (268)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/OilSpawn (1)": {
+    "chance": 1.0,
+    "items": [
+     "G:OilCan"
+    ]
+   },
+   "Spawn/KonyvSpawn (78)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/TurdSpawn (27)": {
+    "chance": 0.5,
+    "items": [
+     "G:Turd"
+    ]
+   },
+   "Spawn/BedSpawn": {
+    "chance": 0.8,
+    "items": [
+     "cat:beds"
+    ]
+   },
+   "Spawn/DoorSpawn": {
+    "chance": 0.75,
+    "items": [
+     "cat:door"
+    ]
+   },
+   "Spawn/TurdSpawn (16)": {
+    "chance": 0.5,
+    "items": [
+     "G:Turd"
+    ]
+   },
+   "Spawn/SzifonSpawn1": {
+    "chance": 0.5,
+    "items": [
+     "G:Szifon"
+    ]
+   },
+   "Spawn/MiscSpawn (72)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/HumanSpawn (2)": {
+    "chance": 0.7,
+    "items": [
+     "cat:humanmonster"
+    ]
+   },
+   "Spawn/HandSpawn (1)": {
+    "chance": 0.8,
+    "items": [
+     "cat:bodypart"
+    ]
+   },
+   "Spawn/KonyvSpawn (256)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/SpawnBox (23)": {
+    "chance": 0.7,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/SpawnDeszka (18)": {
+    "chance": 0.5,
+    "items": [
+     "G:deszka hosszu"
+    ]
+   },
+   "Spawn/KonyvSpawn (4)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (153)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/MiscSpawn (28)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/KonyvSpawn (227)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (160)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/PalackSpawn": {
+    "chance": 0.6,
+    "items": [
+     "G:Palack01"
+    ]
+   },
+   "Spawn/MiscSpawn (97)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/MiscSpawn (19)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/SpawnCleaning (8)": {
+    "chance": 0.5,
+    "items": [
+     "cat:washtools"
+    ]
+   },
+   "Spawn/MiscSpawn (128)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/KonyvSpawn (106)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/MiscSpawn (95)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/MiscSpawn (119)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/KonyvSpawn (86)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (118)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/MiscSpawn (113)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/MiscSpawn (63)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/SpawnDeszka (9)": {
+    "chance": 0.5,
+    "items": [
+     "G:deszka hosszu"
+    ]
+   },
+   "Spawn/KonyvSpawn (112)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/SpawnCsonti (8)": {
+    "chance": 0.6,
+    "items": [
+     "G:csonti (1)"
+    ]
+   },
+   "Spawn/MiscSpawn (123)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/SpawnBox (19)": {
+    "chance": 0.7,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/KonyvSpawn (137)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/SpawnCsonti (1)": {
+    "chance": 0.75,
+    "items": [
+     "G:csonti (1)"
+    ]
+   },
+   "Spawn/MiscSpawn (92)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/SpawnCsonti (7)": {
+    "chance": 0.6,
+    "items": [
+     "G:csonti (1)"
+    ]
+   },
+   "Spawn/KonyvSpawn (120)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/SpawnKocsog (1)": {
+    "chance": 0.6,
+    "items": [
+     "G:kocsog"
+    ]
+   },
+   "Spawn/WifeSpawn4": {
+    "chance": 0.6,
+    "items": [
+     "G:RubberWoman"
+    ]
+   },
+   "Spawn/KonyvSpawn (61)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/BumperSpawn": {
+    "chance": 0.8,
+    "items": [
+     "cat:bumper"
+    ]
+   },
+   "Spawn/KonyvSpawn (82)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/SpawnCleaning (19)": {
+    "chance": 0.5,
+    "items": [
+     "cat:washtools"
+    ]
+   },
+   "Spawn/SpawnBox": {
+    "chance": 0.7,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/MiscSpawn (1)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/KonyvSpawn (239)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (71)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (200)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (272)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (102)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (183)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (20)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/BarrelSpawn2": {
+    "chance": 0.5,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/MiscSpawn (31)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/KonyvSpawn (178)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (208)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (238)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/MiscSpawn (2)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/SpawnBox (12)": {
+    "chance": 0.7,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/FedlapSpawn (1)": {
+    "chance": 0.8,
+    "items": [
+     "G:fedlap"
+    ]
+   },
+   "Spawn/MiscSpawn (98)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/KonyvSpawn (176)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/LeszivocsoSpawn": {
+    "chance": 0.8,
+    "items": [
+     "G:Leszivocso"
+    ]
+   },
+   "Spawn/MiscSpawn (75)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/KonyvSpawn (188)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (129)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (189)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (186)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/MiscSpawn (20)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/CoolantSpawn": {
+    "chance": 0.9,
+    "items": [
+     "cat:coolant"
+    ]
+   },
+   "Spawn/KonyvSpawn (27)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/FoodSpawn (6)": {
+    "chance": 0.6,
+    "items": [
+     "cat:food"
+    ]
+   },
+   "Spawn/KonyvSpawn (85)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/RaklapSpawn (3)": {
+    "chance": 0.5,
+    "items": [
+     "G:Raklap"
+    ]
+   },
+   "Spawn/KonyvSpawn (144)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/SpawnBox (15)": {
+    "chance": 0.7,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/MiscSpawn (93)": {
+    "chance": 0.6,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/FedlapSpawn": {
+    "chance": 1.0,
+    "items": [
+     "G:fedlap"
+    ]
+   },
+   "Spawn/KonyvSpawn (267)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   },
+   "Spawn/KonyvSpawn (196)": {
+    "chance": 0.2,
+    "items": [
+     "cat:books"
+    ]
+   }
+  },
+  "switches": {}
+ },
+ "muhely": {
+  "doors": [
+   [
+    "Door/DoorRot/Collider",
+    "turns",
+    120.0
+   ],
+   [
+    "Door (1)/DoorRot/Collider",
+    "turns",
+    120.0
+   ]
+  ],
+  "placed": {
+   "1Underground": 1,
+   "?": 8,
+   "Asztal": 7,
+   "Button": 2,
+   "CobWeb": 8,
+   "Izzo": 1,
+   "RandomBatSmall": 1,
+   "RegiNeon": 1
+  },
+  "spawns": {
+   "Spawn/VodorSpawn (2)": {
+    "chance": 0.4,
+    "items": [
+     "G:Vodor"
+    ]
+   },
+   "Spawn/SzifonSpawn (9)": {
+    "chance": 0.4,
+    "items": [
+     "G:Szifon"
+    ]
+   },
+   "Spawn/OilSpawn": {
+    "chance": 0.4,
+    "items": [
+     "G:OilCan"
+    ]
+   },
+   "Spawn/BeerSpawn (11)": {
+    "chance": 0.4,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/BumperSpawn (9)": {
+    "chance": 0.4,
+    "items": [
+     "cat:bumper"
+    ]
+   },
+   "Spawn/BumperSpawn (8)": {
+    "chance": 0.4,
+    "items": [
+     "cat:bumper"
+    ]
+   },
+   "Spawn/SzifonSpawn (10)": {
+    "chance": 0.4,
+    "items": [
+     "G:Szifon"
+    ]
+   },
+   "Spawn/SzifonSpawn (6)": {
+    "chance": 0.4,
+    "items": [
+     "G:Szifon"
+    ]
+   },
+   "Spawn/EngineSpawn (6)": {
+    "chance": 0.4,
+    "items": [
+     "cat:engine"
+    ]
+   },
+   "Spawn/VodorSpawn": {
+    "chance": 0.4,
+    "items": [
+     "G:Vodor"
+    ]
+   },
+   "Spawn/BumperSpawn (6)": {
+    "chance": 0.4,
+    "items": [
+     "cat:bumper"
+    ]
+   },
+   "Spawn/RaklapSpawn (1)": {
+    "chance": 0.4,
+    "items": [
+     "G:Raklap"
+    ]
+   },
+   "Spawn/AttachableSpawn": {
+    "chance": 0.4,
+    "items": [
+     "cat:attachable"
+    ]
+   },
+   "Spawn/SpawnBudi (1)": {
+    "chance": 0.5,
+    "items": [
+     "G:wc"
+    ]
+   },
+   "Spawn/MiscSpawn (14)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/BarrelSpawn (1)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/KannaSpawn (6)": {
+    "chance": 0.4,
+    "items": [
+     "G:benzineskanna"
+    ]
+   },
+   "Spawn/PalackSpawn (5)": {
+    "chance": 0.4,
+    "items": [
+     "G:Palack01"
+    ]
+   },
+   "Spawn/KannaSpawn": {
+    "chance": 0.4,
+    "items": [
+     "G:benzineskanna"
+    ]
+   },
+   "Spawn/EngineSpawn (2)": {
+    "chance": 0.4,
+    "items": [
+     "cat:engine"
+    ]
+   },
+   "Spawn/KannaSpawn (8)": {
+    "chance": 0.4,
+    "items": [
+     "G:benzineskanna"
+    ]
+   },
+   "Spawn/MiscSpawn (23)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/CoolantSpawn (6)": {
+    "chance": 0.4,
+    "items": [
+     "cat:coolant"
+    ]
+   },
+   "Spawn/MiscSpawn (24)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/MiscSpawn (33)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/BeerSpawn (2)": {
+    "chance": 0.4,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/OilSpawn (4)": {
+    "chance": 0.4,
+    "items": [
+     "G:OilCan"
+    ]
+   },
+   "Spawn/DoorSpawn (1)": {
+    "chance": 0.4,
+    "items": [
+     "cat:door"
+    ]
+   },
+   "Spawn/CoolantSpawn (9)": {
+    "chance": 0.4,
+    "items": [
+     "cat:coolant"
+    ]
+   },
+   "Spawn/AttachableSpawn (8)": {
+    "chance": 0.4,
+    "items": [
+     "cat:attachable"
+    ]
+   },
+   "Spawn/EngineSpawn": {
+    "chance": 0.4,
+    "items": [
+     "cat:engine"
+    ]
+   },
+   "Spawn/BeerSpawn (14)": {
+    "chance": 0.4,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/smallDoorSpawn (1)": {
+    "chance": 0.3,
+    "items": [
+     "cat:smalldoors"
+    ]
+   },
+   "Spawn/HoodSpawn (7)": {
+    "chance": 0.4,
+    "items": [
+     "cat:hoodtrunk"
+    ]
+   },
+   "Spawn/CoolantSpawn": {
+    "chance": 0.4,
+    "items": [
+     "cat:coolant"
+    ]
+   },
+   "Spawn/MiscSpawn (31)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/KaszniSpawn": {
+    "chance": 0.8,
+    "items": [
+     "cat:kaszni",
+     "cat:carfull",
+     "cat:utanfuto"
+    ]
+   },
+   "Spawn/SzifonSpawn (1)": {
+    "chance": 0.4,
+    "items": [
+     "G:Szifon"
+    ]
+   },
+   "Spawn/OilSpawn (11)": {
+    "chance": 0.4,
+    "items": [
+     "G:OilCan"
+    ]
+   },
+   "Spawn/SzelvenySpawn (3)": {
+    "chance": 0.3,
+    "items": [
+     "cat:rodthings"
+    ]
+   },
+   "Spawn/BikeSpawn": {
+    "chance": 0.35,
+    "items": [
+     "cat:bike"
+    ]
+   },
+   "Spawn/BumperSpawn (4)": {
+    "chance": 0.4,
+    "items": [
+     "cat:bumper"
+    ]
+   },
+   "Spawn/MiscSpawn (6)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/HumanSpawn": {
+    "chance": 0.4,
+    "items": [
+     "cat:humanmonster"
+    ]
+   },
+   "Spawn/MiscSpawn (21)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/DoorSpawn (4)": {
+    "chance": 0.4,
+    "items": [
+     "cat:door"
+    ]
+   },
+   "Spawn/BumperSpawn (1)": {
+    "chance": 0.4,
+    "items": [
+     "cat:bumper"
+    ]
+   },
+   "Spawn/BedSpawn": {
+    "chance": 0.4,
+    "items": [
+     "cat:beds"
+    ]
+   },
+   "Spawn/Gep01Spawn (4)": {
+    "chance": 0.4,
+    "items": [
+     "G:gep01"
+    ]
+   },
+   "Spawn/DoorSpawn (7)": {
+    "chance": 0.4,
+    "items": [
+     "cat:door"
+    ]
+   },
+   "Spawn/PalackSpawn (6)": {
+    "chance": 0.4,
+    "items": [
+     "G:Palack01"
+    ]
+   },
+   "Spawn/MiscSpawn (12)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/SpawnBudi (3)": {
+    "chance": 0.5,
+    "items": [
+     "G:wc"
+    ]
+   },
+   "Spawn/OilSpawn (13)": {
+    "chance": 0.4,
+    "items": [
+     "G:OilCan"
+    ]
+   },
+   "Spawn/BeerSpawn (3)": {
+    "chance": 0.4,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/CoolantSpawn (3)": {
+    "chance": 0.4,
+    "items": [
+     "cat:coolant"
+    ]
+   },
+   "Spawn/SpawnFridge (1)": {
+    "chance": 0.4,
+    "items": [
+     "G:Fridge"
+    ]
+   },
+   "Spawn/BarrelSpawn (2)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/MiscSpawn (10)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/OilSpawn (8)": {
+    "chance": 0.4,
+    "items": [
+     "G:OilCan"
+    ]
+   },
+   "Spawn/HandSpawn (2)": {
+    "chance": 0.3,
+    "items": [
+     "cat:bodypart"
+    ]
+   },
+   "Spawn/BarrelSpawn (3)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/WheelSpawn (8)": {
+    "chance": 0.4,
+    "items": [
+     "cat:wheelstuff"
+    ]
+   },
+   "Spawn/BumperSpawn (5)": {
+    "chance": 0.4,
+    "items": [
+     "cat:bumper"
+    ]
+   },
+   "Spawn/CoolantSpawn (2)": {
+    "chance": 0.4,
+    "items": [
+     "cat:coolant"
+    ]
+   },
+   "Spawn/OilSpawn (7)": {
+    "chance": 0.4,
+    "items": [
+     "G:OilCan"
+    ]
+   },
+   "Spawn/PalackSpawn (3)": {
+    "chance": 0.4,
+    "items": [
+     "G:Palack01"
+    ]
+   },
+   "Spawn/PalackSpawn": {
+    "chance": 0.4,
+    "items": [
+     "G:Palack01"
+    ]
+   },
+   "Spawn/PalackSpawn (2)": {
+    "chance": 0.4,
+    "items": [
+     "G:Palack01"
+    ]
+   },
+   "Spawn/KannaSpawn (2)": {
+    "chance": 0.4,
+    "items": [
+     "G:benzineskanna"
+    ]
+   },
+   "Spawn/DoorSpawn (3)": {
+    "chance": 0.4,
+    "items": [
+     "cat:door"
+    ]
+   },
+   "Spawn/WheelSpawn (17)": {
+    "chance": 0.4,
+    "items": [
+     "cat:wheelstuff"
+    ]
+   },
+   "Spawn/MiscSpawn (17)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/HandSpawn": {
+    "chance": 0.3,
+    "items": [
+     "cat:bodypart"
+    ]
+   },
+   "Spawn/BeerSpawn": {
+    "chance": 0.4,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/DeszkaSpawn": {
+    "chance": 0.4,
+    "items": [
+     "G:deszka hosszu"
+    ]
+   },
+   "Spawn/BusEngineSpawn": {
+    "chance": 0.4,
+    "items": [
+     "cat:busengine",
+     "cat:buscoolant"
+    ]
+   },
+   "Spawn/SpawnFridge": {
+    "chance": 0.4,
+    "items": [
+     "G:Fridge"
+    ]
+   },
+   "Spawn/WheelSpawn (6)": {
+    "chance": 0.4,
+    "items": [
+     "cat:wheelstuff"
+    ]
+   },
+   "Spawn/VodorSpawn (4)": {
+    "chance": 0.4,
+    "items": [
+     "G:Vodor"
+    ]
+   },
+   "Spawn/PuskaSpawn (4)": {
+    "chance": 0.4,
+    "items": [
+     "cat:lengthy"
+    ]
+   },
+   "Spawn/HoodSpawn (2)": {
+    "chance": 0.4,
+    "items": [
+     "cat:hoodtrunk"
+    ]
+   },
+   "Spawn/MiscSpawn (5)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/BeerSpawn (4)": {
+    "chance": 0.4,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/EngineSpawn (5)": {
+    "chance": 0.4,
+    "items": [
+     "cat:engine"
+    ]
+   },
+   "Spawn/Gep01Spawn (5)": {
+    "chance": 0.4,
+    "items": [
+     "G:gep01"
+    ]
+   },
+   "Spawn/BedSpawn (1)": {
+    "chance": 0.4,
+    "items": [
+     "cat:beds"
+    ]
+   },
+   "Spawn/WheelSpawn (11)": {
+    "chance": 0.4,
+    "items": [
+     "cat:wheelstuff"
+    ]
+   },
+   "Spawn/HandSpawn (1)": {
+    "chance": 0.3,
+    "items": [
+     "cat:bodypart"
+    ]
+   },
+   "Spawn/WheelSpawn (10)": {
+    "chance": 0.4,
+    "items": [
+     "cat:wheelstuff"
+    ]
+   },
+   "Spawn/KannaSpawn (1)": {
+    "chance": 0.4,
+    "items": [
+     "G:benzineskanna"
+    ]
+   },
+   "Spawn/CoolantSpawn (1)": {
+    "chance": 0.4,
+    "items": [
+     "cat:coolant"
+    ]
+   },
+   "Spawn/DoorSpawn (6)": {
+    "chance": 0.4,
+    "items": [
+     "cat:door"
+    ]
+   },
+   "Spawn/CoolantSpawn (8)": {
+    "chance": 0.4,
+    "items": [
+     "cat:coolant"
+    ]
+   },
+   "Spawn/MiscSpawn (27)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/OilSpawn (5)": {
+    "chance": 0.4,
+    "items": [
+     "G:OilCan"
+    ]
+   },
+   "Spawn/WheelSpawn (16)": {
+    "chance": 0.4,
+    "items": [
+     "cat:wheelstuff"
+    ]
+   },
+   "Spawn/BeerSpawn (15)": {
+    "chance": 0.4,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/KannaSpawn (4)": {
+    "chance": 0.4,
+    "items": [
+     "G:benzineskanna"
+    ]
+   },
+   "Spawn/BumperSpawn (10)": {
+    "chance": 0.4,
+    "items": [
+     "cat:bumper"
+    ]
+   },
+   "Spawn/EngineSpawn (3)": {
+    "chance": 0.4,
+    "items": [
+     "cat:engine"
+    ]
+   },
+   "Spawn/AmmoSpawn": {
+    "chance": 0.4,
+    "items": [
+     "G:BBGunAmmo"
+    ]
+   },
+   "Spawn/OilSpawn (1)": {
+    "chance": 0.4,
+    "items": [
+     "G:OilCan"
+    ]
+   },
+   "Spawn/AttachableSpawn (6)": {
+    "chance": 0.4,
+    "items": [
+     "cat:attachable"
+    ]
+   },
+   "Spawn/WheelSpawn (3)": {
+    "chance": 0.4,
+    "items": [
+     "cat:wheelstuff"
+    ]
+   },
+   "Spawn/MiscSpawn (32)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/MiscSpawn (30)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/WheelSpawn (1)": {
+    "chance": 0.4,
+    "items": [
+     "cat:wheelstuff"
+    ]
+   },
+   "Spawn/BeerSpawn (5)": {
+    "chance": 0.4,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/OilSpawn (2)": {
+    "chance": 0.4,
+    "items": [
+     "G:OilCan"
+    ]
+   },
+   "Spawn/HoodSpawn (1)": {
+    "chance": 0.4,
+    "items": [
+     "cat:hoodtrunk"
+    ]
+   },
+   "Spawn/WheelSpawn (5)": {
+    "chance": 0.4,
+    "items": [
+     "cat:wheelstuff"
+    ]
+   },
+   "Spawn/Gep01Spawn (1)": {
+    "chance": 0.4,
+    "items": [
+     "G:gep01"
+    ]
+   },
+   "Spawn/WheelSpawn (15)": {
+    "chance": 0.4,
+    "items": [
+     "cat:wheelstuff"
+    ]
+   },
+   "Spawn/BumperSpawn (7)": {
+    "chance": 0.4,
+    "items": [
+     "cat:bumper"
+    ]
+   },
+   "Spawn/MiscSpawn (35)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/MiscSpawn (3)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/SpawnFridge (2)": {
+    "chance": 0.4,
+    "items": [
+     "G:Fridge"
+    ]
+   },
+   "Spawn/DoorSpawn (2)": {
+    "chance": 0.4,
+    "items": [
+     "cat:door"
+    ]
+   },
+   "Spawn/BeerSpawn (9)": {
+    "chance": 0.4,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/BeerSpawn (12)": {
+    "chance": 0.4,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/MiscSpawn (26)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/PuskaSpawn": {
+    "chance": 0.4,
+    "items": [
+     "cat:lengthy"
+    ]
+   },
+   "Spawn/MiscSpawn (18)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/WheelSpawn": {
+    "chance": 0.4,
+    "items": [
+     "cat:wheelstuff"
+    ]
+   },
+   "Spawn/PalackSpawn (1)": {
+    "chance": 0.4,
+    "items": [
+     "G:Palack01"
+    ]
+   },
+   "Spawn/OilSpawn (10)": {
+    "chance": 0.4,
+    "items": [
+     "G:OilCan"
+    ]
+   },
+   "Spawn/MiscSpawn (7)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/AttachableSpawn (4)": {
+    "chance": 0.4,
+    "items": [
+     "cat:attachable"
+    ]
+   },
+   "Spawn/PuskaSpawn (2)": {
+    "chance": 0.4,
+    "items": [
+     "cat:lengthy"
+    ]
+   },
+   "Spawn/tvSpawn": {
+    "chance": 0.3,
+    "items": [
+     "G:ujtv"
+    ]
+   },
+   "Spawn/BedSpawn (3)": {
+    "chance": 0.4,
+    "items": [
+     "cat:beds"
+    ]
+   },
+   "Spawn/MiscSpawn (22)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/SpawnBudi (2)": {
+    "chance": 0.5,
+    "items": [
+     "G:wc"
+    ]
+   },
+   "Spawn/VodorSpawn (6)": {
+    "chance": 0.4,
+    "items": [
+     "G:Vodor"
+    ]
+   },
+   "Spawn/CoolantSpawn (7)": {
+    "chance": 0.4,
+    "items": [
+     "cat:coolant"
+    ]
+   },
+   "Spawn/VodorSpawn (1)": {
+    "chance": 0.4,
+    "items": [
+     "G:Vodor"
+    ]
+   },
+   "Spawn/MiscSpawn (20)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/HoodSpawn (5)": {
+    "chance": 0.4,
+    "items": [
+     "cat:hoodtrunk"
+    ]
+   },
+   "Spawn/WheelSpawn (2)": {
+    "chance": 0.4,
+    "items": [
+     "cat:wheelstuff"
+    ]
+   },
+   "Spawn/BeerSpawn (8)": {
+    "chance": 0.4,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/CoolantSpawn (5)": {
+    "chance": 0.4,
+    "items": [
+     "cat:coolant"
+    ]
+   },
+   "Spawn/BedSpawn (2)": {
+    "chance": 0.4,
+    "items": [
+     "cat:beds"
+    ]
+   },
+   "Spawn/Gep01Spawn": {
+    "chance": 0.4,
+    "items": [
+     "G:gep01"
+    ]
+   },
+   "Spawn/KannaSpawn (5)": {
+    "chance": 0.4,
+    "items": [
+     "G:benzineskanna"
+    ]
+   },
+   "Spawn/MiscSpawn (13)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/AttachableSpawn (1)": {
+    "chance": 0.4,
+    "items": [
+     "cat:attachable"
+    ]
+   },
+   "Spawn/PuskaSpawn (1)": {
+    "chance": 0.4,
+    "items": [
+     "cat:lengthy"
+    ]
+   },
+   "Spawn/MiscSpawn (1)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/SzankoSpawn": {
+    "chance": 0.25,
+    "items": [
+     "G:Szanko"
+    ]
+   },
+   "Spawn/AttachableSpawn (10)": {
+    "chance": 0.4,
+    "items": [
+     "cat:attachable"
+    ]
+   },
+   "Spawn/EngineSpawn (1)": {
+    "chance": 0.4,
+    "items": [
+     "cat:engine"
+    ]
+   },
+   "Spawn/BeerSpawn (13)": {
+    "chance": 0.4,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/BarrelSpawn": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/DoorSpawn (5)": {
+    "chance": 0.4,
+    "items": [
+     "cat:door"
+    ]
+   },
+   "Spawn/AttachableSpawn (9)": {
+    "chance": 0.4,
+    "items": [
+     "cat:attachable"
+    ]
+   },
+   "Spawn/Gep01Spawn (3)": {
+    "chance": 0.4,
+    "items": [
+     "G:gep01"
+    ]
+   },
+   "Spawn/VodorSpawn (5)": {
+    "chance": 0.4,
+    "items": [
+     "G:Vodor"
+    ]
+   },
+   "Spawn/RaklapSpawn": {
+    "chance": 0.4,
+    "items": [
+     "G:Raklap"
+    ]
+   },
+   "Spawn/SzifonSpawn (4)": {
+    "chance": 0.4,
+    "items": [
+     "G:Szifon"
+    ]
+   },
+   "Spawn/SzelvenySpawn (5)": {
+    "chance": 0.3,
+    "items": [
+     "cat:rodthings"
+    ]
+   },
+   "Spawn/HoodSpawn (4)": {
+    "chance": 0.4,
+    "items": [
+     "cat:hoodtrunk"
+    ]
+   },
+   "Spawn/MiscSpawn (19)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/MiscSpawn (29)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/AttachableSpawn (2)": {
+    "chance": 0.4,
+    "items": [
+     "cat:attachable"
+    ]
+   },
+   "Spawn/SzifonSpawn": {
+    "chance": 0.4,
+    "items": [
+     "G:Szifon"
+    ]
+   },
+   "Spawn/WheelSpawn (7)": {
+    "chance": 0.4,
+    "items": [
+     "cat:wheelstuff"
+    ]
+   },
+   "Spawn/BeerSpawn (7)": {
+    "chance": 0.4,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/KannaSpawn (7)": {
+    "chance": 0.4,
+    "items": [
+     "G:benzineskanna"
+    ]
+   },
+   "Spawn/WheelSpawn (9)": {
+    "chance": 0.4,
+    "items": [
+     "cat:wheelstuff"
+    ]
+   },
+   "Spawn/OilSpawn (12)": {
+    "chance": 0.4,
+    "items": [
+     "G:OilCan"
+    ]
+   },
+   "Spawn/MiscSpawn (11)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/KannaSpawn (3)": {
+    "chance": 0.4,
+    "items": [
+     "G:benzineskanna"
+    ]
+   },
+   "Spawn/AttachableSpawn (3)": {
+    "chance": 0.4,
+    "items": [
+     "cat:attachable"
+    ]
+   },
+   "Spawn/CoolantSpawn (4)": {
+    "chance": 0.4,
+    "items": [
+     "cat:coolant"
+    ]
+   },
+   "Spawn/MiscSpawn (25)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/SzifonSpawn (2)": {
+    "chance": 0.4,
+    "items": [
+     "G:Szifon"
+    ]
+   },
+   "Spawn/OilSpawn (9)": {
+    "chance": 0.4,
+    "items": [
+     "G:OilCan"
+    ]
+   },
+   "Spawn/EngineSpawn (4)": {
+    "chance": 0.4,
+    "items": [
+     "cat:engine"
+    ]
+   },
+   "Spawn/BumperSpawn (11)": {
+    "chance": 0.4,
+    "items": [
+     "cat:bumper"
+    ]
+   },
+   "Spawn/HoodSpawn (3)": {
+    "chance": 0.4,
+    "items": [
+     "cat:hoodtrunk"
+    ]
+   },
+   "Spawn/OilSpawn (3)": {
+    "chance": 0.4,
+    "items": [
+     "G:OilCan"
+    ]
+   },
+   "Spawn/SzifonSpawn (5)": {
+    "chance": 0.4,
+    "items": [
+     "G:Szifon"
+    ]
+   },
+   "Spawn/MiscSpawn (34)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/PalackSpawn (4)": {
+    "chance": 0.4,
+    "items": [
+     "G:Palack01"
+    ]
+   },
+   "Spawn/HoodSpawn (6)": {
+    "chance": 0.4,
+    "items": [
+     "cat:hoodtrunk"
+    ]
+   },
+   "Spawn/BumperSpawn (2)": {
+    "chance": 0.4,
+    "items": [
+     "cat:bumper"
+    ]
+   },
+   "Spawn/SzifonSpawn (8)": {
+    "chance": 0.4,
+    "items": [
+     "G:Szifon"
+    ]
+   },
+   "Spawn/MiscSpawn": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/WheelSpawn (12)": {
+    "chance": 0.4,
+    "items": [
+     "cat:wheelstuff"
+    ]
+   },
+   "Spawn/smallDoorSpawn (2)": {
+    "chance": 0.3,
+    "items": [
+     "cat:smalldoors"
+    ]
+   },
+   "Spawn/BeerSpawn (10)": {
+    "chance": 0.4,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/MiscSpawn (2)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/smallDoorSpawn": {
+    "chance": 0.3,
+    "items": [
+     "cat:smalldoors"
+    ]
+   },
+   "Spawn/BumperSpawn (3)": {
+    "chance": 0.4,
+    "items": [
+     "cat:bumper"
+    ]
+   },
+   "Spawn/BumperSpawn": {
+    "chance": 0.4,
+    "items": [
+     "cat:bumper"
+    ]
+   },
+   "Spawn/AttachableSpawn (7)": {
+    "chance": 0.4,
+    "items": [
+     "cat:attachable"
+    ]
+   },
+   "Spawn/BeerSpawn (6)": {
+    "chance": 0.4,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/VodorSpawn (3)": {
+    "chance": 0.4,
+    "items": [
+     "G:Vodor"
+    ]
+   },
+   "Spawn/MiscSpawn (15)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/MiscSpawn (8)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/MiscSpawn (4)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/PuskaSpawn (3)": {
+    "chance": 0.4,
+    "items": [
+     "cat:lengthy"
+    ]
+   },
+   "Spawn/MiscSpawn (16)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/MiscSpawn (9)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/HoodSpawn": {
+    "chance": 0.4,
+    "items": [
+     "cat:hoodtrunk"
+    ]
+   },
+   "Spawn/AttachableSpawn (5)": {
+    "chance": 0.4,
+    "items": [
+     "cat:attachable"
+    ]
+   },
+   "Spawn/AmmoSpawn (1)": {
+    "chance": 0.4,
+    "items": [
+     "G:BBGunAmmo"
+    ]
+   },
+   "Spawn/OilSpawn (6)": {
+    "chance": 0.4,
+    "items": [
+     "G:OilCan"
+    ]
+   },
+   "Spawn/BeerSpawn (1)": {
+    "chance": 0.4,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/VodorSpawn (7)": {
+    "chance": 0.4,
+    "items": [
+     "G:Vodor"
+    ]
+   },
+   "Spawn/CoolantSpawn (10)": {
+    "chance": 0.4,
+    "items": [
+     "cat:coolant"
+    ]
+   },
+   "Spawn/WheelSpawn (13)": {
+    "chance": 0.4,
+    "items": [
+     "cat:wheelstuff"
+    ]
+   },
+   "Spawn/RaklapSpawn (2)": {
+    "chance": 0.4,
+    "items": [
+     "G:Raklap"
+    ]
+   },
+   "Spawn/Gep01Spawn (2)": {
+    "chance": 0.4,
+    "items": [
+     "G:gep01"
+    ]
+   },
+   "Spawn/BumperSpawn (12)": {
+    "chance": 0.4,
+    "items": [
+     "cat:bumper"
+    ]
+   },
+   "Spawn/MiscSpawn (28)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/DoorSpawn": {
+    "chance": 0.4,
+    "items": [
+     "cat:door"
+    ]
+   },
+   "Spawn/SzelvenySpawn (4)": {
+    "chance": 0.3,
+    "items": [
+     "cat:rodthings"
+    ]
+   },
+   "Spawn/SzifonSpawn (3)": {
+    "chance": 0.4,
+    "items": [
+     "G:Szifon"
+    ]
+   },
+   "Spawn/SzifonSpawn (7)": {
+    "chance": 0.4,
+    "items": [
+     "G:Szifon"
+    ]
+   },
+   "Spawn/WheelSpawn (14)": {
+    "chance": 0.4,
+    "items": [
+     "cat:wheelstuff"
+    ]
+   },
+   "Spawn/WheelSpawn (4)": {
+    "chance": 0.4,
+    "items": [
+     "cat:wheelstuff"
+    ]
+   },
+   "Spawn/SpawnBudi": {
+    "chance": 0.5,
+    "items": [
+     "G:wc"
+    ]
+   },
+   "Spawn/RaklapSpawn (3)": {
+    "chance": 0.4,
+    "items": [
+     "G:Raklap"
+    ]
+   }
+  },
+  "switches": {
+   "Lampak/ButtonBent": [
+    "Lampak/RegiNeonBent"
+   ],
+   "Lampak/ButtonKint": [
+    "Lampak/IzzoKint"
+   ]
+  }
+ },
+ "nagy_benzinkut": {
+  "doors": [
+   [
+    "BENZINKUT4 (1)/Door/DoorRot/Collider",
+    "turns",
+    150.0
+   ]
+  ],
+  "placed": {
+   "1Underground": 1,
+   "?": 3,
+   "Asztal": 3,
+   "Button": 3,
+   "CobWeb": 38,
+   "Izzo": 3,
+   "OneRope": 1,
+   "RandomBatSmall": 1,
+   "ReflectionProbe": 1,
+   "RegiNeon": 2,
+   "Seat": 1
+  },
+  "spawns": {
+   "Spawn/GasSpawn": {
+    "chance": 1.0,
+    "items": [
+     "G:benzineskanna",
+     "G:OilCan"
+    ]
+   },
+   "Spawn/SpawnDeszka": {
+    "chance": 0.5,
+    "items": [
+     "G:deszka hosszu"
+    ]
+   },
+   "Spawn/RaklapSpawn (4)": {
+    "chance": 0.5,
+    "items": [
+     "G:Raklap"
+    ]
+   },
+   "Spawn/MiscSpawn (25)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/BeerSpawn (36)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/BonusAttachableSpawn (10)": {
+    "chance": 0.2,
+    "items": [
+     "cat:attachable"
+    ]
+   },
+   "Spawn/RaklapSpawn (2)": {
+    "chance": 0.5,
+    "items": [
+     "G:Raklap"
+    ]
+   },
+   "Spawn/MiscSpawn (4)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/BonusAttachableSpawn (1)": {
+    "chance": 0.2,
+    "items": [
+     "cat:attachable"
+    ]
+   },
+   "Spawn/BeerSpawn (63)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/MiscSpawn (24)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/PalackSpawn": {
+    "chance": 0.5,
+    "items": [
+     "G:Palack01"
+    ]
+   },
+   "Spawn/BeerSpawn (24)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/BonusAttachableSpawn": {
+    "chance": 0.2,
+    "items": [
+     "cat:attachable"
+    ]
+   },
+   "Spawn/MiscSpawn (12)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/BeerSpawn (16)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/CarSPawn2": {
+    "chance": 0.4,
+    "items": [
+     "cat:carfull"
+    ]
+   },
+   "Spawn/BeerSpawn (29)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/MiscSpawn (14)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/WheelSpawn (11)": {
+    "chance": 0.5,
+    "items": [
+     "cat:wheelstuff"
+    ]
+   },
+   "Spawn/BeerSpawn (59)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/BeerSpawn (27)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/SpawnFridge (1)": {
+    "chance": 0.6,
+    "items": [
+     "G:Fridge"
+    ]
+   },
+   "Spawn/SpawnBox (8)": {
+    "chance": 0.5,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/BonusAttachableSpawn (2)": {
+    "chance": 0.2,
+    "items": [
+     "cat:attachable"
+    ]
+   },
+   "Spawn/BeerSpawn (55)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/BeerSpawn (68)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/MiscSpawn (23)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/SpawnBox (7)": {
+    "chance": 0.5,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/BonusMiscSpawn (6)": {
+    "chance": 0.3,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/CoolantSpawn": {
+    "chance": 0.5,
+    "items": [
+     "cat:coolant"
+    ]
+   },
+   "Spawn/BeerSpawn (21)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/BeerSpawn (62)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/BeerSpawn (50)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/RaklapSpawn (3)": {
+    "chance": 0.5,
+    "items": [
+     "G:Raklap"
+    ]
+   },
+   "Spawn/EngineSpawn": {
+    "chance": 0.5,
+    "items": [
+     "cat:engine"
+    ]
+   },
+   "Spawn/BeerSpawn (32)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/SzelvenySpawn (5)": {
+    "chance": 0.3,
+    "items": [
+     "cat:rodthings"
+    ]
+   },
+   "Spawn/WheelSpawn (5)": {
+    "chance": 0.5,
+    "items": [
+     "cat:wheelstuff"
+    ]
+   },
+   "Spawn/BeerSpawn (4)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/BonusAttachableSpawn (6)": {
+    "chance": 0.2,
+    "items": [
+     "cat:attachable"
+    ]
+   },
+   "Spawn/MiscSpawn (10)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/WheelSpawn (9)": {
+    "chance": 0.5,
+    "items": [
+     "cat:wheelstuff"
+    ]
+   },
+   "Spawn/RaklapSpawn (1)": {
+    "chance": 0.5,
+    "items": [
+     "G:Raklap"
+    ]
+   },
+   "Spawn/TurdSpawn (24)": {
+    "chance": 0.35,
+    "items": [
+     "G:Turd"
+    ]
+   },
+   "Spawn/TurdSpawn (20)": {
+    "chance": 0.35,
+    "items": [
+     "G:Turd"
+    ]
+   },
+   "Spawn/SpawnDeszka (8)": {
+    "chance": 0.5,
+    "items": [
+     "G:deszka"
+    ]
+   },
+   "Spawn/TurdSpawn (11)": {
+    "chance": 0.35,
+    "items": [
+     "G:Turd"
+    ]
+   },
+   "Spawn/lengthySpawn": {
+    "chance": 0.4,
+    "items": [
+     "cat:lengthy"
+    ]
+   },
+   "Spawn/TurdSpawn (26)": {
+    "chance": 0.35,
+    "items": [
+     "G:Turd"
+    ]
+   },
+   "Spawn/BeerSpawn (1)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/TurdSpawn (25)": {
+    "chance": 0.35,
+    "items": [
+     "G:Turd"
+    ]
+   },
+   "Spawn/CarSPawn1": {
+    "chance": 0.3,
+    "items": [
+     "cat:carfull"
+    ]
+   },
+   "Spawn/BeerSpawn (28)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/MiscSpawn (1)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/WheelSpawn (8)": {
+    "chance": 0.5,
+    "items": [
+     "cat:wheelstuff"
+    ]
+   },
+   "Spawn/BeerSpawn (48)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/BonusGasSpawn": {
+    "chance": 0.5,
+    "items": [
+     "G:OilCan"
+    ]
+   },
+   "Spawn/BeerSpawn": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/BeerSpawn (15)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/MiscSpawn (16)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/BonusOilSpawn": {
+    "chance": 0.5,
+    "items": [
+     "G:OilCan"
+    ]
+   },
+   "Spawn/MiscSpawn (29)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/BeerSpawn (57)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/TurdSpawn (23)": {
+    "chance": 0.35,
+    "items": [
+     "G:Turd"
+    ]
+   },
+   "Spawn/MiscSpawn (22)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/BeerSpawn (34)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/MiscSpawn (28)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/SpawnBox (2)": {
+    "chance": 0.5,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/BeerSpawn (10)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/BeerSpawn (67)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/BeerSpawn (7)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/BeerSpawn (30)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/BusSpawn": {
+    "chance": 0.4,
+    "items": [
+     "cat:bus"
+    ]
+   },
+   "Spawn/BeerSpawn (54)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/BeerSpawn (35)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/WaterSpawn (2)": {
+    "chance": 0.5,
+    "items": [
+     "G:Vodor",
+     "G:BARREL"
+    ]
+   },
+   "Spawn/BonusMiscSpawn (3)": {
+    "chance": 0.3,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/BeerSpawn (18)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/MiscSpawn (15)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/BeerSpawn (3)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/WaterSpawn": {
+    "chance": 0.5,
+    "items": [
+     "G:Vodor",
+     "G:BARREL"
+    ]
+   },
+   "Spawn/BeerSpawn (31)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/BonusAttachableSpawn (3)": {
+    "chance": 0.2,
+    "items": [
+     "cat:attachable"
+    ]
+   },
+   "Spawn/BeerSpawn (45)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/MiscSpawn (6)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/BeerSpawn (33)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/bigDoorSpawn": {
+    "chance": 0.45,
+    "items": [
+     "cat:bigdoors"
+    ]
+   },
+   "Spawn/WheelSpawn": {
+    "chance": 0.5,
+    "items": [
+     "cat:wheelstuff"
+    ]
+   },
+   "Spawn/BeerSpawn (49)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/BeerSpawn (66)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/SpawnDeszka (5)": {
+    "chance": 0.5,
+    "items": [
+     "G:deszka"
+    ]
+   },
+   "Spawn/BonusMiscSpawn (2)": {
+    "chance": 0.3,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/BeerSpawn (11)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/WheelSpawn (2)": {
+    "chance": 0.5,
+    "items": [
+     "cat:wheelstuff"
+    ]
+   },
+   "Spawn/BeerSpawn (14)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/SzifonSpawn": {
+    "chance": 0.5,
+    "items": [
+     "G:Szifon"
+    ]
+   },
+   "Spawn/MiscSpawn (18)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/WheelSpawn (15)": {
+    "chance": 0.5,
+    "items": [
+     "cat:wheelstuff"
+    ]
+   },
+   "Spawn/BonusMiscSpawn (4)": {
+    "chance": 0.3,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/RubberWomanSpawn": {
+    "chance": 0.5,
+    "items": [
+     "G:RubberWoman"
+    ]
+   },
+   "Spawn/OilSpawn1": {
+    "chance": 1.0,
+    "items": [
+     "G:OilCan"
+    ]
+   },
+   "Spawn/BonusMiscSpawn": {
+    "chance": 0.3,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/MiscSpawn (13)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/RaklapSpawn (5)": {
+    "chance": 0.5,
+    "items": [
+     "G:Raklap"
+    ]
+   },
+   "Spawn/BeerSpawn (53)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/BeerSpawn (5)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/TurdSpawn (10)": {
+    "chance": 0.35,
+    "items": [
+     "G:Turd"
+    ]
+   },
+   "Spawn/SpawnBox (4)": {
+    "chance": 0.5,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/TurdSpawn (19)": {
+    "chance": 0.35,
+    "items": [
+     "G:Turd"
+    ]
+   },
+   "Spawn/TurdSpawn": {
+    "chance": 0.35,
+    "items": [
+     "G:Turd"
+    ]
+   },
+   "Spawn/TurdSpawn (21)": {
+    "chance": 0.35,
+    "items": [
+     "G:Turd"
+    ]
+   },
+   "Spawn/BonusAttachableSpawn (9)": {
+    "chance": 0.2,
+    "items": [
+     "cat:attachable"
+    ]
+   },
+   "Spawn/TurdSpawn (8)": {
+    "chance": 0.35,
+    "items": [
+     "G:Turd"
+    ]
+   },
+   "Spawn/TurdSpawn (14)": {
+    "chance": 0.35,
+    "items": [
+     "G:Turd"
+    ]
+   },
+   "Spawn/BeerSpawn (41)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/SpawnDeszka (1)": {
+    "chance": 0.5,
+    "items": [
+     "G:deszka hosszu"
+    ]
+   },
+   "Spawn/TurdSpawn (27)": {
+    "chance": 0.35,
+    "items": [
+     "G:Turd"
+    ]
+   },
+   "Spawn/BeerSpawn (2)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/BeerSpawn (56)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/TurdSpawn (2)": {
+    "chance": 0.35,
+    "items": [
+     "G:Turd"
+    ]
+   },
+   "Spawn/BonusOilGasSpawn": {
+    "chance": 0.5,
+    "items": [
+     "G:OilCan"
+    ]
+   },
+   "Spawn/MiscSpawn": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/TurdSpawn (18)": {
+    "chance": 0.35,
+    "items": [
+     "G:Turd"
+    ]
+   },
+   "Spawn/BonusMiscSpawn (5)": {
+    "chance": 0.3,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/SpawnDeszka (6)": {
+    "chance": 0.5,
+    "items": [
+     "G:deszka hosszu"
+    ]
+   },
+   "Spawn/SpawnBox (5)": {
+    "chance": 0.5,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/BeerSpawn (65)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/BeerSpawn (12)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/TurdSpawn (17)": {
+    "chance": 0.35,
+    "items": [
+     "G:Turd"
+    ]
+   },
+   "Spawn/TurdSpawn (15)": {
+    "chance": 0.35,
+    "items": [
+     "G:Turd"
+    ]
+   },
+   "Spawn/SpawnBox (6)": {
+    "chance": 0.5,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/MiscSpawn (11)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/BeerSpawn (6)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/BonusAttachableSpawn (4)": {
+    "chance": 0.2,
+    "items": [
+     "cat:attachable"
+    ]
+   },
+   "Spawn/BonusAttachableSpawn (5)": {
+    "chance": 0.2,
+    "items": [
+     "cat:attachable"
+    ]
+   },
+   "Spawn/MiscSpawn (8)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/BeerSpawn (38)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/WheelSpawn (13)": {
+    "chance": 0.5,
+    "items": [
+     "cat:wheelstuff"
+    ]
+   },
+   "Spawn/SpawnBox (9)": {
+    "chance": 0.5,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/BeerSpawn (25)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/BikeSpawn": {
+    "chance": 0.35,
+    "items": [
+     "cat:bike"
+    ]
+   },
+   "Spawn/SzankoSpawn": {
+    "chance": 0.25,
+    "items": [
+     "G:Szanko"
+    ]
+   },
+   "Spawn/WheelSpawn (3)": {
+    "chance": 0.5,
+    "items": [
+     "cat:wheelstuff"
+    ]
+   },
+   "Spawn/MiscSpawn (21)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/BeerSpawn (23)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/WheelSpawn (7)": {
+    "chance": 0.5,
+    "items": [
+     "cat:wheelstuff"
+    ]
+   },
+   "Spawn/WheelSpawn (16)": {
+    "chance": 0.5,
+    "items": [
+     "cat:wheelstuff"
+    ]
+   },
+   "Spawn/TurdSpawn (9)": {
+    "chance": 0.35,
+    "items": [
+     "G:Turd"
+    ]
+   },
+   "Spawn/SzelvenySpawn (3)": {
+    "chance": 0.3,
+    "items": [
+     "cat:rodthings"
+    ]
+   },
+   "Spawn/BeerSpawn (52)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/MiscSpawn (17)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/SzelvenySpawn (4)": {
+    "chance": 0.3,
+    "items": [
+     "cat:rodthings"
+    ]
+   },
+   "Spawn/TurdSpawn (6)": {
+    "chance": 0.35,
+    "items": [
+     "G:Turd"
+    ]
+   },
+   "Spawn/TurdSpawn (1)": {
+    "chance": 0.35,
+    "items": [
+     "G:Turd"
+    ]
+   },
+   "Spawn/SpawnDeszka (2)": {
+    "chance": 0.5,
+    "items": [
+     "G:deszka hosszu"
+    ]
+   },
+   "Spawn/BeerSpawn (39)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/WheelSpawn (10)": {
+    "chance": 0.5,
+    "items": [
+     "cat:wheelstuff"
+    ]
+   },
+   "Spawn/BeerSpawn (43)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/BeerSpawn (13)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/TurdSpawn (16)": {
+    "chance": 0.35,
+    "items": [
+     "G:Turd"
+    ]
+   },
+   "Spawn/MiscSpawn (26)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/BeerSpawn (46)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/MiscSpawn (9)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/BeerSpawn (17)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/BeerSpawn (20)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/BeerSpawn (8)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/TurdSpawn (7)": {
+    "chance": 0.35,
+    "items": [
+     "G:Turd"
+    ]
+   },
+   "Spawn/TurdSpawn (22)": {
+    "chance": 0.35,
+    "items": [
+     "G:Turd"
+    ]
+   },
+   "Spawn/CarSPawn3": {
+    "chance": 0.5,
+    "items": [
+     "cat:carfull"
+    ]
+   },
+   "Spawn/BonusMiscSpawn (1)": {
+    "chance": 0.3,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/RaklapSpawn": {
+    "chance": 0.5,
+    "items": [
+     "G:Raklap"
+    ]
+   },
+   "Spawn/BonusMiscSpawn (7)": {
+    "chance": 0.3,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/SpawnDeszka (7)": {
+    "chance": 0.5,
+    "items": [
+     "G:deszka hosszu"
+    ]
+   },
+   "Spawn/SpawnFridge": {
+    "chance": 0.6,
+    "items": [
+     "G:Fridge"
+    ]
+   },
+   "Spawn/BeerSpawn (51)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/BeerSpawn (61)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/TurdSpawn (4)": {
+    "chance": 0.35,
+    "items": [
+     "G:Turd"
+    ]
+   },
+   "Spawn/WheelSpawn (12)": {
+    "chance": 0.5,
+    "items": [
+     "cat:wheelstuff"
+    ]
+   },
+   "Spawn/WaterSpawn (1)": {
+    "chance": 0.5,
+    "items": [
+     "G:Vodor",
+     "G:BARREL"
+    ]
+   },
+   "Spawn/BeerSpawn (47)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/BeerSpawn (19)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/TurdSpawn (5)": {
+    "chance": 0.35,
+    "items": [
+     "G:Turd"
+    ]
+   },
+   "Spawn/SpawnBox (3)": {
+    "chance": 0.5,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/BonusAttachableSpawn (8)": {
+    "chance": 0.2,
+    "items": [
+     "cat:attachable"
+    ]
+   },
+   "Spawn/BeerSpawn (40)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/BeerSpawn (26)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/BeerSpawn (37)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/BeerSpawn (60)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/BonusAttachableSpawn (7)": {
+    "chance": 0.2,
+    "items": [
+     "cat:attachable"
+    ]
+   },
+   "Spawn/TurdSpawn (12)": {
+    "chance": 0.35,
+    "items": [
+     "G:Turd"
+    ]
+   },
+   "Spawn/MiscSpawn (5)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/MiscSpawn (2)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/BeerSpawn (42)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/WheelSpawn (6)": {
+    "chance": 0.5,
+    "items": [
+     "cat:wheelstuff"
+    ]
+   },
+   "Spawn/MiscSpawn (3)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/BeerSpawn (58)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/TurdSpawn (29)": {
+    "chance": 0.35,
+    "items": [
+     "G:Turd"
+    ]
+   },
+   "Spawn/SpawnBox": {
+    "chance": 0.5,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/MiscSpawn (7)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/WheelSpawn (14)": {
+    "chance": 0.5,
+    "items": [
+     "cat:wheelstuff"
+    ]
+   },
+   "Spawn/BeerSpawn (64)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/MiscSpawn (27)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/BonusAttachableSpawn (11)": {
+    "chance": 0.2,
+    "items": [
+     "cat:attachable"
+    ]
+   },
+   "Spawn/MiscSpawn (19)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/BeerSpawn (22)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/MiscSpawn (20)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/WheelSpawn (1)": {
+    "chance": 0.5,
+    "items": [
+     "cat:wheelstuff"
+    ]
+   },
+   "Spawn/SpawnBox (1)": {
+    "chance": 0.5,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/HumanSpawn": {
+    "chance": 0.6,
+    "items": [
+     "cat:humanmonster"
+    ]
+   },
+   "Spawn/BeerSpawn (9)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/BeerSpawn (44)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/SpawnDeszka (3)": {
+    "chance": 0.5,
+    "items": [
+     "G:deszka hosszu"
+    ]
+   },
+   "Spawn/TurdSpawn (3)": {
+    "chance": 0.35,
+    "items": [
+     "G:Turd"
+    ]
+   },
+   "Spawn/TurdSpawn (28)": {
+    "chance": 0.35,
+    "items": [
+     "G:Turd"
+    ]
+   },
+   "Spawn/SpawnDeszka (4)": {
+    "chance": 0.5,
+    "items": [
+     "G:deszka hosszu"
+    ]
+   },
+   "Spawn/TurdSpawn (13)": {
+    "chance": 0.35,
+    "items": [
+     "G:Turd"
+    ]
+   },
+   "Spawn/WheelSpawn (4)": {
+    "chance": 0.5,
+    "items": [
+     "cat:wheelstuff"
+    ]
+   }
+  },
+  "switches": {
+   "Button": [
+    "Izzo (1)",
+    "Izzo"
+   ],
+   "Button (2)": [
+    "Izzo (2)"
+   ],
+   "Button (1)": [
+    "RegiNeon",
+    "RegiNeon (1)"
+   ]
+  }
+ },
+ "old_house": {
+  "doors": [],
+  "placed": {
+   "1Underground": 1,
+   "?": 1,
+   "Button": 1,
+   "CobWeb": 60,
+   "Frame": 4,
+   "Izzo": 2,
+   "RandomBatBig": 1,
+   "kut": 1
+  },
+  "spawns": {
+   "Spawn/MiscSpawn (12)": {
+    "chance": 0.2,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/BedSpawn (8)": {
+    "chance": 0.5,
+    "items": [
+     "cat:beds"
+    ]
+   },
+   "Spawn/MiscSpawn (38)": {
+    "chance": 0.2,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/MiscSpawn (2)": {
+    "chance": 0.2,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/MiscSpawn (28)": {
+    "chance": 0.2,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/MiscSpawn (48)": {
+    "chance": 0.2,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/SpawnFridge": {
+    "chance": 0.6,
+    "items": [
+     "G:Fridge"
+    ]
+   },
+   "Spawn/BedSpawn (6)": {
+    "chance": 0.5,
+    "items": [
+     "cat:beds"
+    ]
+   },
+   "Spawn/MiscSpawn (45)": {
+    "chance": 0.2,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/BumperSpawn (1)": {
+    "chance": 0.3,
+    "items": [
+     "cat:bumper"
+    ]
+   },
+   "Spawn/MiscSpawn (5)": {
+    "chance": 0.2,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/MiscSpawn (46)": {
+    "chance": 0.2,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/BedSpawn (7)": {
+    "chance": 0.5,
+    "items": [
+     "cat:beds"
+    ]
+   },
+   "Spawn/MiscSpawn (17)": {
+    "chance": 0.2,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/HandSpawn": {
+    "chance": 0.3,
+    "items": [
+     "cat:bodypart"
+    ]
+   },
+   "Spawn/MiscSpawn (23)": {
+    "chance": 0.2,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/WifeSpawn": {
+    "chance": 0.6,
+    "items": [
+     "G:RubberWoman"
+    ]
+   },
+   "Spawn/BumperSpawn (5)": {
+    "chance": 0.3,
+    "items": [
+     "cat:bumper"
+    ]
+   },
+   "Spawn/BedSpawn (1)": {
+    "chance": 0.5,
+    "items": [
+     "cat:beds"
+    ]
+   },
+   "Spawn/tvSpawn": {
+    "chance": 0.3,
+    "items": [
+     "G:ujtv"
+    ]
+   },
+   "Spawn/MiscSpawn (27)": {
+    "chance": 0.2,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/HandSpawn (2)": {
+    "chance": 0.3,
+    "items": [
+     "cat:bodypart"
+    ]
+   },
+   "Spawn/HoodSpawn1": {
+    "chance": 0.6,
+    "items": [
+     "cat:hoodtrunk"
+    ]
+   },
+   "Spawn/MiscSpawn (39)": {
+    "chance": 0.2,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/MiscSpawn (4)": {
+    "chance": 0.2,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/BikeSpawn": {
+    "chance": 0.35,
+    "items": [
+     "cat:bike"
+    ]
+   },
+   "Spawn/MiscSpawn (3)": {
+    "chance": 0.2,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/BumperSpawn (8)": {
+    "chance": 0.3,
+    "items": [
+     "cat:bumper"
+    ]
+   },
+   "Spawn/MiscSpawn (33)": {
+    "chance": 0.2,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/OilSpawn": {
+    "chance": 1.0,
+    "items": [
+     "G:OilCan"
+    ]
+   },
+   "Spawn/MiscSpawn (16)": {
+    "chance": 0.2,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/VödörSpawn (2)": {
+    "chance": 0.3,
+    "items": [
+     "G:Vodor"
+    ]
+   },
+   "Spawn/MiscSpawn (26)": {
+    "chance": 0.2,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/BumperSpawn (6)": {
+    "chance": 0.3,
+    "items": [
+     "cat:bumper"
+    ]
+   },
+   "Spawn/lengthySpawn": {
+    "chance": 0.6,
+    "items": [
+     "cat:lengthy"
+    ]
+   },
+   "Spawn/MiscSpawn (35)": {
+    "chance": 0.2,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/MiscSpawn (1)": {
+    "chance": 0.2,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/MiscSpawn (20)": {
+    "chance": 0.2,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/SzifonSpawn2": {
+    "chance": 0.5,
+    "items": [
+     "G:Szifon"
+    ]
+   },
+   "Spawn/CarSpawn2": {
+    "chance": 0.75,
+    "items": [
+     "cat:car",
+     "cat:utanfuto"
+    ]
+   },
+   "Spawn/MiscSpawn (36)": {
+    "chance": 0.2,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/MiscSpawn (32)": {
+    "chance": 0.2,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/TavcsoSpawn": {
+    "chance": 0.6,
+    "items": [
+     "G:TÁVCSO"
+    ]
+   },
+   "Spawn/BedSpawn (5)": {
+    "chance": 0.5,
+    "items": [
+     "cat:beds"
+    ]
+   },
+   "Spawn/BumperSpawn (7)": {
+    "chance": 0.3,
+    "items": [
+     "cat:bumper"
+    ]
+   },
+   "Spawn/MiscSpawn (42)": {
+    "chance": 0.2,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/CarSpawn": {
+    "chance": 0.75,
+    "items": [
+     "cat:car",
+     "cat:utanfuto"
+    ]
+   },
+   "Spawn/SpawnBudi (1)": {
+    "chance": 0.5,
+    "items": [
+     "G:wc"
+    ]
+   },
+   "Spawn/MiscSpawn (13)": {
+    "chance": 0.2,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/BroomSpawn": {
+    "chance": 0.3,
+    "items": [
+     "G:Broom"
+    ]
+   },
+   "Spawn/DoorSpawn (1)": {
+    "chance": 0.6,
+    "items": [
+     "cat:door"
+    ]
+   },
+   "Spawn/EngineSpawn": {
+    "chance": 0.7,
+    "items": [
+     "cat:engine"
+    ]
+   },
+   "Spawn/BedSpawn (3)": {
+    "chance": 0.5,
+    "items": [
+     "cat:beds"
+    ]
+   },
+   "Spawn/MiscSpawn (9)": {
+    "chance": 0.2,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/VödörSpawn (1)": {
+    "chance": 0.5,
+    "items": [
+     "G:Vodor"
+    ]
+   },
+   "Spawn/WifeSpawn3": {
+    "chance": 0.6,
+    "items": [
+     "G:RubberWoman"
+    ]
+   },
+   "Spawn/GasSpawn": {
+    "chance": 1.0,
+    "items": [
+     "G:benzineskanna"
+    ]
+   },
+   "Spawn/MiscSpawn (15)": {
+    "chance": 0.2,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/MiscSpawn (8)": {
+    "chance": 0.2,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/MiscSpawn (24)": {
+    "chance": 0.2,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/BarrelSpawn1": {
+    "chance": 0.5,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/BedSpawn (4)": {
+    "chance": 0.5,
+    "items": [
+     "cat:beds"
+    ]
+   },
+   "Spawn/SpawnBudi": {
+    "chance": 0.5,
+    "items": [
+     "G:wc"
+    ]
+   },
+   "Spawn/MiscSpawn (11)": {
+    "chance": 0.2,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/MiscSpawn (7)": {
+    "chance": 0.2,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/BumperSpawn (3)": {
+    "chance": 0.3,
+    "items": [
+     "cat:bumper"
+    ]
+   },
+   "Spawn/MiscSpawn (18)": {
+    "chance": 0.2,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/BedSpawn (2)": {
+    "chance": 0.5,
+    "items": [
+     "cat:beds"
+    ]
+   },
+   "Spawn/MiscSpawn (49)": {
+    "chance": 0.2,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/VödörSpawn": {
+    "chance": 0.5,
+    "items": [
+     "G:Vodor"
+    ]
+   },
+   "Spawn/MiscSpawn (30)": {
+    "chance": 0.2,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/SpawnFridge (1)": {
+    "chance": 0.6,
+    "items": [
+     "G:Fridge"
+    ]
+   },
+   "Spawn/HumanSpawn (1)": {
+    "chance": 0.75,
+    "items": [
+     "cat:humanmonster"
+    ]
+   },
+   "Spawn/MiscSpawn (40)": {
+    "chance": 0.2,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/MiscSpawn (47)": {
+    "chance": 0.2,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/MiscSpawn (43)": {
+    "chance": 0.2,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/MiscSpawn (37)": {
+    "chance": 0.2,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/MiscSpawn (22)": {
+    "chance": 0.2,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/MiscSpawn (25)": {
+    "chance": 0.2,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/HoodSpawn1 (2)": {
+    "chance": 0.6,
+    "items": [
+     "cat:hoodtrunk"
+    ]
+   },
+   "Spawn/SzankoSpawn": {
+    "chance": 0.25,
+    "items": [
+     "G:Szanko"
+    ]
+   },
+   "Spawn/BumperSpawn (4)": {
+    "chance": 0.3,
+    "items": [
+     "cat:bumper"
+    ]
+   },
+   "Spawn/MiscSpawn": {
+    "chance": 0.2,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/WifeSpawn2": {
+    "chance": 0.6,
+    "items": [
+     "G:RubberWoman"
+    ]
+   },
+   "Spawn/MiscSpawn (19)": {
+    "chance": 0.2,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/CarSpawn3": {
+    "chance": 0.4,
+    "items": [
+     "cat:carfull",
+     "cat:utanfuto"
+    ]
+   },
+   "Spawn/MiscSpawn (14)": {
+    "chance": 0.2,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/HoodSpawn1 (1)": {
+    "chance": 0.6,
+    "items": [
+     "cat:hoodtrunk"
+    ]
+   },
+   "Spawn/LampaSpawn": {
+    "chance": 0.6,
+    "items": [
+     "G:ujlamp"
+    ]
+   },
+   "Spawn/BumperSpawn (2)": {
+    "chance": 0.3,
+    "items": [
+     "cat:bumper"
+    ]
+   },
+   "Spawn/MiscSpawn (21)": {
+    "chance": 0.2,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/MiscSpawn (34)": {
+    "chance": 0.2,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/MiscSpawn (44)": {
+    "chance": 0.2,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/BedSpawn (9)": {
+    "chance": 0.5,
+    "items": [
+     "cat:beds"
+    ]
+   },
+   "Spawn/HumanSpawn": {
+    "chance": 0.75,
+    "items": [
+     "cat:humanmonster"
+    ]
+   },
+   "Spawn/MiscSpawn (31)": {
+    "chance": 0.2,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/BedSpawn": {
+    "chance": 0.5,
+    "items": [
+     "cat:beds"
+    ]
+   },
+   "Spawn/DoorSpawn": {
+    "chance": 0.6,
+    "items": [
+     "cat:door"
+    ]
+   },
+   "Spawn/SzifonSpawn1": {
+    "chance": 0.5,
+    "items": [
+     "G:Szifon"
+    ]
+   },
+   "Spawn/HandSpawn (1)": {
+    "chance": 0.3,
+    "items": [
+     "cat:bodypart"
+    ]
+   },
+   "Spawn/PalackSpawn": {
+    "chance": 0.6,
+    "items": [
+     "G:Palack01"
+    ]
+   },
+   "Spawn/MiscSpawn (6)": {
+    "chance": 0.2,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/MiscSpawn (41)": {
+    "chance": 0.2,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/WifeSpawn4": {
+    "chance": 0.6,
+    "items": [
+     "G:RubberWoman"
+    ]
+   },
+   "Spawn/BumperSpawn": {
+    "chance": 0.3,
+    "items": [
+     "cat:bumper"
+    ]
+   },
+   "Spawn/MiscSpawn (10)": {
+    "chance": 0.2,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/MiscSpawn (29)": {
+    "chance": 0.2,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/BarrelSpawn2": {
+    "chance": 0.5,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/LeszivocsoSpawn": {
+    "chance": 0.8,
+    "items": [
+     "G:Leszivocso"
+    ]
+   },
+   "Spawn/CoolantSpawn": {
+    "chance": 0.7,
+    "items": [
+     "cat:coolant"
+    ]
+   }
+  },
+  "switches": {
+   "Button": [
+    "Izzo",
+    "Izzo (1)"
+   ]
+  }
+ },
+ "oldpetrolstation": {
+  "doors": [],
+  "placed": {
+   "1Underground": 1,
+   "Button": 1,
+   "CobWeb": 8,
+   "KERTIBUDI": 1,
+   "RandomBatSmall": 1,
+   "ReflectionProbe": 1,
+   "RegiNeon": 1,
+   "kut": 1
+  },
+  "spawns": {
+   "Spawn/SzelvenySpawn (3)": {
+    "chance": 0.3,
+    "items": [
+     "cat:rodthings"
+    ]
+   },
+   "Spawn/WheelSpawn2": {
+    "chance": 0.45,
+    "items": [
+     "cat:wheelstuff"
+    ]
+   },
+   "Spawn/Box2Spawn": {
+    "chance": 0.6,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/RaklapSpawn": {
+    "chance": 0.4,
+    "items": [
+     "G:Raklap"
+    ]
+   },
+   "Spawn/OilWaterSpawn": {
+    "chance": 0.5,
+    "items": [
+     "G:OilCan",
+     "G:Beer",
+     "G:Vodor",
+     "G:BARREL"
+    ]
+   },
+   "Spawn/Bumper1Spawn": {
+    "chance": 0.5,
+    "items": [
+     "cat:bumper"
+    ]
+   },
+   "Spawn/Misc1": {
+    "chance": 0.75,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/BusSpawn": {
+    "chance": 0.2,
+    "items": [
+     "cat:bus"
+    ]
+   },
+   "Spawn/WheelSpawn1": {
+    "chance": 0.45,
+    "items": [
+     "cat:wheelstuff"
+    ]
+   },
+   "Spawn/AttachableSpawn": {
+    "chance": 0.2,
+    "items": [
+     "cat:attachable",
+     "G:gold"
+    ]
+   },
+   "Spawn/HumanSpawn": {
+    "chance": 0.5,
+    "items": [
+     "cat:humanmonster"
+    ]
+   },
+   "Spawn/Misc3": {
+    "chance": 0.75,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/WheelSpawn3": {
+    "chance": 0.45,
+    "items": [
+     "cat:wheelstuff"
+    ]
+   },
+   "Spawn/SzelvenySpawn (5)": {
+    "chance": 0.3,
+    "items": [
+     "cat:rodthings"
+    ]
+   },
+   "Spawn/Box1Spawn": {
+    "chance": 0.6,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/SzelvenySpawn (4)": {
+    "chance": 0.3,
+    "items": [
+     "cat:rodthings"
+    ]
+   },
+   "Spawn/SzifonBeerWifeSpawn": {
+    "chance": 0.4,
+    "items": [
+     "G:Szifon",
+     "G:Beer",
+     "G:RubberWoman"
+    ]
+   },
+   "Spawn/Box3Spawn": {
+    "chance": 0.6,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/Misc2": {
+    "chance": 0.75,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/GasSpawn": {
+    "chance": 1.0,
+    "items": [
+     "G:benzineskanna",
+     "G:benzineskanna",
+     "G:OilCan"
+    ]
+   },
+   "Spawn/Bumper2Spawn": {
+    "chance": 0.5,
+    "items": [
+     "cat:bumper"
+    ]
+   }
+  },
+  "switches": {
+   "Lampak/Button": [
+    "Lampak/RegiNeon"
+   ]
+  }
+ },
+ "turrethaz": {
+  "doors": [
+   [
+    "SlideDoor (1)/Trigger",
+    "slides",
+    0.0
+   ],
+   [
+    "SlideDoor (2)/Trigger",
+    "slides",
+    0.0
+   ],
+   [
+    "SlideDoor/Trigger",
+    "slides",
+    0.0
+   ],
+   [
+    "Csap/Cso",
+    "turns",
+    60.0
+   ]
+  ],
+  "placed": {
+   "1Underground": 1,
+   "Button": 3,
+   "CobWeb": 24,
+   "Csap": 1,
+   "Izzo": 1,
+   "KERTIBUDI": 1,
+   "RandomBatSmall": 1,
+   "ReflectionProbe": 1,
+   "RegiNeon": 2
+  },
+  "spawns": {
+   "Spawn/weaponSpawn": {
+    "chance": 0.45,
+    "items": [
+     "cat:weapon",
+     "G:katana"
+    ]
+   },
+   "Spawn/Gas,OilSpawn2": {
+    "chance": 0.6,
+    "items": [
+     "G:OilCan"
+    ]
+   },
+   "Spawn/MiscSpawn (3)": {
+    "chance": 0.8,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/BoxSpawn (8)": {
+    "chance": 0.3,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/PalackSpawn": {
+    "chance": 0.4,
+    "items": [
+     "G:Palack01"
+    ]
+   },
+   "Spawn/BoxSpawn (9)": {
+    "chance": 0.3,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/CuccSpawn": {
+    "chance": 0.4,
+    "items": [
+     "G:ujlamp",
+     "G:TÁVCSO"
+    ]
+   },
+   "Spawn/LDoorSpawn": {
+    "chance": 0.5,
+    "items": [
+     "cat:ldoor"
+    ]
+   },
+   "Spawn/MiscSpawn": {
+    "chance": 0.8,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/BoxSpawn (3)": {
+    "chance": 0.3,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/BoxSpawn (6)": {
+    "chance": 0.3,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/BoxSpawn": {
+    "chance": 0.3,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/MiscSpawn (1)": {
+    "chance": 0.8,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/BoxSpawn (1)": {
+    "chance": 0.3,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/bigfirearmSpawn": {
+    "chance": 0.3,
+    "items": [
+     "cat:bigfirearm"
+    ]
+   },
+   "Spawn/BoxSpawn (13)": {
+    "chance": 0.3,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/BoxSpawn (12)": {
+    "chance": 0.3,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/BoxSpawn (4)": {
+    "chance": 0.3,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/Gas,OilSpawn1": {
+    "chance": 0.6,
+    "items": [
+     "G:OilCan"
+    ]
+   },
+   "Spawn/RDoorSpawn": {
+    "chance": 0.5,
+    "items": [
+     "cat:rdoor"
+    ]
+   },
+   "Spawn/Gas,OilSpawn": {
+    "chance": 0.5,
+    "items": [
+     "G:OilCan"
+    ]
+   },
+   "Spawn/BoxSpawn (11)": {
+    "chance": 0.3,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/BikeSpawn": {
+    "chance": 0.35,
+    "items": [
+     "cat:bike"
+    ]
+   },
+   "Spawn/CarSpawn": {
+    "chance": 0.6,
+    "items": [
+     "cat:car",
+     "cat:utanfuto"
+    ]
+   },
+   "Spawn/BoxSpawn (10)": {
+    "chance": 0.3,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/MiscSpawn (4)": {
+    "chance": 0.8,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/SpawnFridge": {
+    "chance": 0.6,
+    "items": [
+     "G:Fridge"
+    ]
+   },
+   "Spawn/HoodTrunkSpawn2": {
+    "chance": 0.5,
+    "items": [
+     "cat:hoodtrunk"
+    ]
+   },
+   "Spawn/BoxSpawn (2)": {
+    "chance": 0.3,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/tvSpawn": {
+    "chance": 0.3,
+    "items": [
+     "G:ujtv"
+    ]
+   },
+   "Spawn/BoxSpawn (14)": {
+    "chance": 0.3,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/MiscSpawn (2)": {
+    "chance": 0.8,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/BoxSpawn (5)": {
+    "chance": 0.3,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/HoodTrunkSpawn1": {
+    "chance": 0.5,
+    "items": [
+     "cat:hoodtrunk"
+    ]
+   },
+   "Spawn/HumanSpawn": {
+    "chance": 0.4,
+    "items": [
+     "cat:humanmonster"
+    ]
+   },
+   "Spawn/BoxSpawn (7)": {
+    "chance": 0.3,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/BedSpawn": {
+    "chance": 0.55,
+    "items": [
+     "cat:beds"
+    ]
+   }
+  },
+  "switches": {
+   "Lampak/ButtonBent": [
+    "Lampak/RegiNeonBent"
+   ],
+   "Lampak/ButtonVc": [
+    "Lampak/RegiNeonVC"
+   ],
+   "Lampak/ButtonKint": [
+    "Lampak/IzzoKint"
+   ]
+  }
+ },
+ "vizmu": {
+  "doors": [
+   [
+    "Door1/DoorRot/Collider",
+    "turns",
+    120.0
+   ],
+   [
+    "Csap/Cso",
+    "turns",
+    60.0
+   ]
+  ],
+  "placed": {
+   "1Underground": 2,
+   "?": 1,
+   "Button": 2,
+   "CobWeb": 81,
+   "Csap": 1,
+   "Izzo": 2,
+   "OneRope": 1,
+   "RandomBatSmall": 2
+  },
+  "spawns": {
+   "Spawn/MiscSpawn (1)": {
+    "chance": 0.25,
+    "items": [
+     "cat:misc4",
+     "cat:washtools"
+    ]
+   },
+   "Spawn/MiscSpawn (37)": {
+    "chance": 0.25,
+    "items": [
+     "cat:misc4",
+     "cat:washtools"
+    ]
+   },
+   "Spawn/MiscSpawn (10)": {
+    "chance": 0.25,
+    "items": [
+     "cat:misc4",
+     "cat:washtools"
+    ]
+   },
+   "Spawn/MiscSpawn (7)": {
+    "chance": 0.25,
+    "items": [
+     "cat:misc4",
+     "cat:washtools"
+    ]
+   },
+   "Spawn/MiscSpawn (25)": {
+    "chance": 0.25,
+    "items": [
+     "cat:misc4",
+     "cat:washtools"
+    ]
+   },
+   "Spawn/MiscSpawn (40)": {
+    "chance": 0.25,
+    "items": [
+     "cat:misc4",
+     "cat:washtools"
+    ]
+   },
+   "Spawn/MiscSpawn (35)": {
+    "chance": 0.25,
+    "items": [
+     "cat:misc4",
+     "cat:washtools"
+    ]
+   },
+   "Spawn/smallDoorSpawn": {
+    "chance": 0.45,
+    "items": [
+     "cat:smalldoors"
+    ]
+   },
+   "Spawn/MiscSpawn (16)": {
+    "chance": 0.25,
+    "items": [
+     "cat:misc4",
+     "cat:washtools"
+    ]
+   },
+   "Spawn/MiscSpawn": {
+    "chance": 0.25,
+    "items": [
+     "cat:misc4",
+     "cat:washtools"
+    ]
+   },
+   "Spawn/HumanSpawn": {
+    "chance": 0.6,
+    "items": [
+     "cat:humanmonster"
+    ]
+   },
+   "Spawn/MiscSpawn (38)": {
+    "chance": 0.25,
+    "items": [
+     "cat:misc4",
+     "cat:washtools"
+    ]
+   },
+   "Spawn/GasSpawn": {
+    "chance": 0.5,
+    "items": [
+     "G:OilCan",
+     "G:benzineskanna"
+    ]
+   },
+   "Spawn/HandSpawn (1)": {
+    "chance": 0.3,
+    "items": [
+     "cat:bodypart"
+    ]
+   },
+   "Spawn/MiscSpawn (29)": {
+    "chance": 0.25,
+    "items": [
+     "cat:misc4",
+     "cat:washtools"
+    ]
+   },
+   "Spawn/HandSpawn": {
+    "chance": 0.3,
+    "items": [
+     "cat:bodypart"
+    ]
+   },
+   "Spawn/MiscSpawn (32)": {
+    "chance": 0.25,
+    "items": [
+     "cat:misc4",
+     "cat:washtools"
+    ]
+   },
+   "Spawn/MiscSpawn (11)": {
+    "chance": 0.25,
+    "items": [
+     "cat:misc4",
+     "cat:washtools"
+    ]
+   },
+   "Spawn/BedSPawn (3)": {
+    "chance": 0.5,
+    "items": [
+     "cat:beds"
+    ]
+   },
+   "Spawn/SpawnGinlamp": {
+    "chance": 0.15,
+    "items": [
+     "G:GinLamp"
+    ]
+   },
+   "Spawn/DeszkaSpawn": {
+    "chance": 0.5,
+    "items": [
+     "G:deszka hosszu"
+    ]
+   },
+   "Spawn/RaklapSpawn (6)": {
+    "chance": 0.5,
+    "items": [
+     "G:Raklap"
+    ]
+   },
+   "Spawn/RaklapSpawn (3)": {
+    "chance": 0.5,
+    "items": [
+     "G:Raklap"
+    ]
+   },
+   "Spawn/RaklapSpawn (7)": {
+    "chance": 0.5,
+    "items": [
+     "G:Raklap"
+    ]
+   },
+   "Spawn/smallDoorSpawn (1)": {
+    "chance": 0.45,
+    "items": [
+     "cat:smalldoors"
+    ]
+   },
+   "Spawn/MiscSpawn (20)": {
+    "chance": 0.25,
+    "items": [
+     "cat:misc4",
+     "cat:washtools"
+    ]
+   },
+   "Spawn/RaklapSpawn (1)": {
+    "chance": 0.5,
+    "items": [
+     "G:Raklap"
+    ]
+   },
+   "Spawn/MiscSpawn (2)": {
+    "chance": 0.25,
+    "items": [
+     "cat:misc4",
+     "cat:washtools"
+    ]
+   },
+   "Spawn/MiscSpawn (6)": {
+    "chance": 0.25,
+    "items": [
+     "cat:misc4",
+     "cat:washtools"
+    ]
+   },
+   "Spawn/Leszivocsospawn": {
+    "chance": 0.8,
+    "items": [
+     "G:Leszivocso"
+    ]
+   },
+   "Spawn/RaklapSpawn (5)": {
+    "chance": 0.5,
+    "items": [
+     "G:Raklap"
+    ]
+   },
+   "Spawn/MiscSpawn (3)": {
+    "chance": 0.25,
+    "items": [
+     "cat:misc4",
+     "cat:washtools"
+    ]
+   },
+   "Spawn/BedSPawn": {
+    "chance": 0.5,
+    "items": [
+     "cat:beds"
+    ]
+   },
+   "Spawn/HandSpawn (2)": {
+    "chance": 0.3,
+    "items": [
+     "cat:bodypart"
+    ]
+   },
+   "Spawn/RaklapSpawn (2)": {
+    "chance": 0.5,
+    "items": [
+     "G:Raklap"
+    ]
+   },
+   "Spawn/MiscSpawn (8)": {
+    "chance": 0.25,
+    "items": [
+     "cat:misc4",
+     "cat:washtools"
+    ]
+   },
+   "Spawn/RaklapSpawn": {
+    "chance": 0.5,
+    "items": [
+     "G:Raklap"
+    ]
+   },
+   "Spawn/MiscSpawn (17)": {
+    "chance": 0.25,
+    "items": [
+     "cat:misc4",
+     "cat:washtools"
+    ]
+   },
+   "Spawn/MiscSpawn (30)": {
+    "chance": 0.25,
+    "items": [
+     "cat:misc4",
+     "cat:washtools"
+    ]
+   },
+   "Spawn/MiscSpawn (13)": {
+    "chance": 0.25,
+    "items": [
+     "cat:misc4",
+     "cat:washtools"
+    ]
+   },
+   "Spawn/MiscSpawn (9)": {
+    "chance": 0.25,
+    "items": [
+     "cat:misc4",
+     "cat:washtools"
+    ]
+   },
+   "Spawn/BusSpawn": {
+    "chance": 0.5,
+    "items": [
+     "cat:bus"
+    ]
+   },
+   "Spawn/SpawnBudi (1)": {
+    "chance": 0.5,
+    "items": [
+     "G:wc"
+    ]
+   },
+   "Spawn/MiscSpawn (39)": {
+    "chance": 0.25,
+    "items": [
+     "cat:misc4",
+     "cat:washtools"
+    ]
+   },
+   "Spawn/MiscSpawn (41)": {
+    "chance": 0.25,
+    "items": [
+     "cat:misc4",
+     "cat:washtools"
+    ]
+   },
+   "Spawn/MiscSpawn (33)": {
+    "chance": 0.25,
+    "items": [
+     "cat:misc4",
+     "cat:washtools"
+    ]
+   },
+   "Spawn/MiscSpawn (18)": {
+    "chance": 0.25,
+    "items": [
+     "cat:misc4",
+     "cat:washtools"
+    ]
+   },
+   "Spawn/MiscSpawn (21)": {
+    "chance": 0.25,
+    "items": [
+     "cat:misc4",
+     "cat:washtools"
+    ]
+   },
+   "Spawn/MiscSpawn (28)": {
+    "chance": 0.25,
+    "items": [
+     "cat:misc4",
+     "cat:washtools"
+    ]
+   },
+   "Spawn/MiscSpawn (34)": {
+    "chance": 0.25,
+    "items": [
+     "cat:misc4",
+     "cat:washtools"
+    ]
+   },
+   "Spawn/MiscSpawn (31)": {
+    "chance": 0.25,
+    "items": [
+     "cat:misc4",
+     "cat:washtools"
+    ]
+   },
+   "Spawn/MiscSpawn (19)": {
+    "chance": 0.25,
+    "items": [
+     "cat:misc4",
+     "cat:washtools"
+    ]
+   },
+   "Spawn/GasSpawn (1)": {
+    "chance": 1.0,
+    "items": [
+     "G:OilCan",
+     "G:benzineskanna"
+    ]
+   },
+   "Spawn/MiscSpawn (24)": {
+    "chance": 0.25,
+    "items": [
+     "cat:misc4",
+     "cat:washtools"
+    ]
+   },
+   "Spawn/MiscSpawn (22)": {
+    "chance": 0.25,
+    "items": [
+     "cat:misc4",
+     "cat:washtools"
+    ]
+   },
+   "Spawn/BedSPawn (1)": {
+    "chance": 0.5,
+    "items": [
+     "cat:beds"
+    ]
+   },
+   "Spawn/MiscSpawn (5)": {
+    "chance": 0.25,
+    "items": [
+     "cat:misc4",
+     "cat:washtools"
+    ]
+   },
+   "Spawn/MiscSpawn (23)": {
+    "chance": 0.25,
+    "items": [
+     "cat:misc4",
+     "cat:washtools"
+    ]
+   },
+   "Spawn/MiscSpawn (4)": {
+    "chance": 0.25,
+    "items": [
+     "cat:misc4",
+     "cat:washtools"
+    ]
+   },
+   "Spawn/MiscSpawn (14)": {
+    "chance": 0.25,
+    "items": [
+     "cat:misc4",
+     "cat:washtools"
+    ]
+   },
+   "Spawn/MiscSpawn (36)": {
+    "chance": 0.25,
+    "items": [
+     "cat:misc4",
+     "cat:washtools"
+    ]
+   },
+   "Spawn/MiscSpawn (27)": {
+    "chance": 0.25,
+    "items": [
+     "cat:misc4",
+     "cat:washtools"
+    ]
+   },
+   "Spawn/BedSPawn (2)": {
+    "chance": 0.5,
+    "items": [
+     "cat:beds"
+    ]
+   },
+   "Spawn/MiscSpawn (12)": {
+    "chance": 0.25,
+    "items": [
+     "cat:misc4",
+     "cat:washtools"
+    ]
+   },
+   "Spawn/bigDoorSpawn": {
+    "chance": 0.45,
+    "items": [
+     "cat:bigdoors"
+    ]
+   },
+   "Spawn/DeszkaSpawn (1)": {
+    "chance": 0.5,
+    "items": [
+     "G:deszka hosszu"
+    ]
+   },
+   "Spawn/DeszkaSpawn (2)": {
+    "chance": 0.5,
+    "items": [
+     "G:deszka hosszu"
+    ]
+   },
+   "Spawn/MiscSpawn (26)": {
+    "chance": 0.25,
+    "items": [
+     "cat:misc4",
+     "cat:washtools"
+    ]
+   },
+   "Spawn/SpawnBudi": {
+    "chance": 0.5,
+    "items": [
+     "G:wc"
+    ]
+   },
+   "Spawn/MiscSpawn (15)": {
+    "chance": 0.25,
+    "items": [
+     "cat:misc4",
+     "cat:washtools"
+    ]
+   },
+   "Spawn/RaklapSpawn (4)": {
+    "chance": 0.5,
+    "items": [
+     "G:Raklap"
+    ]
+   }
+  },
+  "switches": {
+   "Button": [
+    "Izzo (2)"
+   ],
+   "Button (1)": [
+    "Izzo (1)"
+   ]
+  }
+ },
+ "yellow_food_kut": {
+  "doors": [
+   [
+    "rendrakas/ajto2 (1)",
+    "turns",
+    120.0
+   ],
+   [
+    "rendrakas/Pultajto/GameObject/Cube.023",
+    "turns",
+    137.0
+   ],
+   [
+    "rendrakas/ajto2.003",
+    "turns",
+    120.0
+   ],
+   [
+    "rendrakas/Ajto/GameObject/ajto1 (1)",
+    "turns",
+    120.0
+   ],
+   [
+    "rendrakas/ajto2.002",
+    "turns",
+    118.0
+   ],
+   [
+    "rendrakas/Csap/Cso",
+    "turns",
+    60.0
+   ],
+   [
+    "rendrakas/mosogato/konyhapult.001",
+    "turns",
+    95.0
+   ],
+   [
+    "rendrakas/mosogato/konyhapult.002",
+    "turns",
+    95.0
+   ]
+  ],
+  "placed": {
+   "1Underground": 2,
+   "?": 4,
+   "Asztal": 4,
+   "Button": 5,
+   "CobWeb": 68,
+   "Csap": 1,
+   "Izzo": 3,
+   "OneRope": 1,
+   "RandomBatSmall": 1,
+   "ReflectionProbe": 1,
+   "RegiNeon": 4,
+   "Seat": 8,
+   "Wallcock": 2,
+   "mosogato": 1
+  },
+  "spawns": {
+   "Spawn/SpawnCleaning (9)": {
+    "chance": 0.5,
+    "items": [
+     "cat:washtools"
+    ]
+   },
+   "Spawn/SpawnBox (19)": {
+    "chance": 0.2,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/HoodSpawn (1)": {
+    "chance": 0.4,
+    "items": [
+     "cat:hoodtrunk"
+    ]
+   },
+   "Spawn/BeerSpawn (25)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/SpawnCleaning (4)": {
+    "chance": 0.5,
+    "items": [
+     "cat:washtools"
+    ]
+   },
+   "Spawn/BeerSpawn (39)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/BumperSpawn (5)": {
+    "chance": 0.4,
+    "items": [
+     "cat:bumper"
+    ]
+   },
+   "Spawn/SpawnDeszka (14)": {
+    "chance": 0.3,
+    "items": [
+     "G:deszka hosszu"
+    ]
+   },
+   "Spawn/BeerSpawn (11)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/WheelSpawn (10)": {
+    "chance": 0.3,
+    "items": [
+     "cat:wheelstuff"
+    ]
+   },
+   "Spawn/SpawnBox (16)": {
+    "chance": 0.2,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/SpawnBox (21)": {
+    "chance": 0.2,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/WheelSpawn (14)": {
+    "chance": 0.3,
+    "items": [
+     "cat:wheelstuff"
+    ]
+   },
+   "Spawn/MiscSpawn (6)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/BonusMiscSpawn (6)": {
+    "chance": 0.3,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/BeerSpawn (2)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/BonusAttachableSpawn (5)": {
+    "chance": 0.2,
+    "items": [
+     "cat:attachable"
+    ]
+   },
+   "Spawn/SpawnBox (25)": {
+    "chance": 0.2,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/BonusMiscSpawn (3)": {
+    "chance": 0.3,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/WheelSpawn (20)": {
+    "chance": 0.3,
+    "items": [
+     "cat:wheelstuff"
+    ]
+   },
+   "Spawn/BonusMiscSpawn (11)": {
+    "chance": 0.3,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/BeerSpawn (62)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/BeerSpawn (7)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/TurdSpawn (3)": {
+    "chance": 0.35,
+    "items": [
+     "G:Turd"
+    ]
+   },
+   "Spawn/BonusAttachableSpawn (1)": {
+    "chance": 0.2,
+    "items": [
+     "cat:attachable"
+    ]
+   },
+   "Spawn/SpawnDeszka (5)": {
+    "chance": 0.2,
+    "items": [
+     "G:deszka"
+    ]
+   },
+   "Spawn/SpawnBox (30)": {
+    "chance": 0.2,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/SpawnBarszekOne (1)": {
+    "chance": 0.5,
+    "items": [
+     "G:barnelenne"
+    ]
+   },
+   "Spawn/MiscSpawn (7)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/MiscSpawn (2)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/TurdSpawn (29)": {
+    "chance": 0.35,
+    "items": [
+     "G:Turd"
+    ]
+   },
+   "Spawn/SpawnPaint (7)": {
+    "chance": 0.5,
+    "items": [
+     "cat:paints"
+    ]
+   },
+   "Spawn/WheelSpawn (16)": {
+    "chance": 0.3,
+    "items": [
+     "cat:wheelstuff"
+    ]
+   },
+   "Spawn/BonusMiscSpawn (13)": {
+    "chance": 0.3,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/SpawnDeszka": {
+    "chance": 0.2,
+    "items": [
+     "G:deszka"
+    ]
+   },
+   "Spawn/SpawnPaint (9)": {
+    "chance": 0.5,
+    "items": [
+     "cat:paints"
+    ]
+   },
+   "Spawn/SpawnCleaning (13)": {
+    "chance": 0.5,
+    "items": [
+     "cat:washtools"
+    ]
+   },
+   "Spawn/SpawnDeszka (8)": {
+    "chance": 0.2,
+    "items": [
+     "G:deszka"
+    ]
+   },
+   "Spawn/SpawnBox (29)": {
+    "chance": 0.2,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/TurdSpawn (21)": {
+    "chance": 0.35,
+    "items": [
+     "G:Turd"
+    ]
+   },
+   "Spawn/HandSpawn": {
+    "chance": 1.0,
+    "items": [
+     "cat:bodypart"
+    ]
+   },
+   "Spawn/SpawnFridge": {
+    "chance": 0.6,
+    "items": [
+     "G:Fridge"
+    ]
+   },
+   "Spawn/TurdSpawn (25)": {
+    "chance": 0.35,
+    "items": [
+     "G:Turd"
+    ]
+   },
+   "Spawn/BeerSpawn (44)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/SpawnTV (1)": {
+    "chance": 0.5,
+    "items": [
+     "G:ujtv"
+    ]
+   },
+   "Spawn/BonusAttachableSpawn (10)": {
+    "chance": 0.2,
+    "items": [
+     "cat:attachable"
+    ]
+   },
+   "Spawn/SpawnBox (13)": {
+    "chance": 0.2,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/BeerSpawn (66)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/SpawnPaint (5)": {
+    "chance": 0.5,
+    "items": [
+     "cat:paints"
+    ]
+   },
+   "Spawn/MiscSpawn (11)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/SpawnBox": {
+    "chance": 0.2,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/SpawnDeszka (9)": {
+    "chance": 0.2,
+    "items": [
+     "G:deszka"
+    ]
+   },
+   "Spawn/leszivospawn (1)": {
+    "chance": 0.4,
+    "items": [
+     "G:Leszivocso"
+    ]
+   },
+   "Spawn/RaklapSpawn": {
+    "chance": 0.5,
+    "items": [
+     "G:Raklap"
+    ]
+   },
+   "Spawn/Gep01Spawn (2)": {
+    "chance": 0.4,
+    "items": [
+     "G:gep01"
+    ]
+   },
+   "Spawn/SpawnBox (7)": {
+    "chance": 0.2,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/BeerSpawn (14)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/SpawnBarszekOne (10)": {
+    "chance": 0.5,
+    "items": [
+     "G:barnelenne"
+    ]
+   },
+   "Spawn/BeerSpawn (8)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/bigDoorSpawn": {
+    "chance": 0.45,
+    "items": [
+     "cat:bigdoors"
+    ]
+   },
+   "Spawn/WheelSpawn (5)": {
+    "chance": 0.3,
+    "items": [
+     "cat:wheelstuff"
+    ]
+   },
+   "Spawn/RaklapSpawn (1)": {
+    "chance": 0.5,
+    "items": [
+     "G:Raklap"
+    ]
+   },
+   "Spawn/TurdSpawn (12)": {
+    "chance": 0.35,
+    "items": [
+     "G:Turd"
+    ]
+   },
+   "Spawn/MiscSpawn (22)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/SzelvenySpawn (5)": {
+    "chance": 0.3,
+    "items": [
+     "cat:rodthings"
+    ]
+   },
+   "Spawn/SpawnBarszekOne (3)": {
+    "chance": 0.5,
+    "items": [
+     "G:barnelenne"
+    ]
+   },
+   "Spawn/MiscSpawn (14)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/SpawnBox (12)": {
+    "chance": 0.2,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/BedSpawn": {
+    "chance": 0.4,
+    "items": [
+     "cat:beds"
+    ]
+   },
+   "Spawn/BonusAttachableSpawn": {
+    "chance": 0.2,
+    "items": [
+     "cat:attachable"
+    ]
+   },
+   "Spawn/BeerSpawn (28)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/TurdSpawn (26)": {
+    "chance": 0.35,
+    "items": [
+     "G:Turd"
+    ]
+   },
+   "Spawn/SpawnBox (26)": {
+    "chance": 0.2,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/BonusMiscSpawn (1)": {
+    "chance": 0.3,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/BeerSpawn (20)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/SpawnDeszka (4)": {
+    "chance": 0.2,
+    "items": [
+     "G:deszka hosszu"
+    ]
+   },
+   "Spawn/RaklapSpawn (4)": {
+    "chance": 0.5,
+    "items": [
+     "G:Raklap"
+    ]
+   },
+   "Spawn/BeerSpawn (65)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/SpawnDeszka (12)": {
+    "chance": 0.3,
+    "items": [
+     "G:deszka hosszu"
+    ]
+   },
+   "Spawn/BeerSpawn (34)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/WheelSpawn (3)": {
+    "chance": 0.3,
+    "items": [
+     "cat:wheelstuff"
+    ]
+   },
+   "Spawn/SpawnBox (33)": {
+    "chance": 0.2,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/TurdSpawn (7)": {
+    "chance": 0.35,
+    "items": [
+     "G:Turd"
+    ]
+   },
+   "Spawn/SpawnBarszekOne (4)": {
+    "chance": 0.5,
+    "items": [
+     "G:barnelenne"
+    ]
+   },
+   "Spawn/WaterSpawn (1)": {
+    "chance": 0.5,
+    "items": [
+     "G:Vodor",
+     "G:BARREL"
+    ]
+   },
+   "Spawn/BumperSpawn (11)": {
+    "chance": 0.4,
+    "items": [
+     "cat:bumper"
+    ]
+   },
+   "Spawn/TurdSpawn (24)": {
+    "chance": 0.35,
+    "items": [
+     "G:Turd"
+    ]
+   },
+   "Spawn/SpawnBox (5)": {
+    "chance": 0.2,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/MiscSpawn (25)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/MiscSpawn (16)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/SpawnCleaning (24)": {
+    "chance": 0.5,
+    "items": [
+     "cat:washtools"
+    ]
+   },
+   "Spawn/EngineSpawn": {
+    "chance": 0.5,
+    "items": [
+     "cat:engine"
+    ]
+   },
+   "Spawn/Gep01Spawn (1)": {
+    "chance": 0.4,
+    "items": [
+     "G:gep01"
+    ]
+   },
+   "Spawn/Gep01Spawn": {
+    "chance": 0.4,
+    "items": [
+     "G:gep01"
+    ]
+   },
+   "Spawn/SpawnPaint (10)": {
+    "chance": 0.5,
+    "items": [
+     "cat:paints"
+    ]
+   },
+   "Spawn/BeerSpawn (23)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/MiscSpawn": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/HandSpawn (2)": {
+    "chance": 0.6,
+    "items": [
+     "cat:bodypart"
+    ]
+   },
+   "Spawn/TurdSpawn (23)": {
+    "chance": 0.35,
+    "items": [
+     "G:Turd"
+    ]
+   },
+   "Spawn/MiscSpawn (29)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/SpawnCleaning (20)": {
+    "chance": 0.5,
+    "items": [
+     "cat:washtools"
+    ]
+   },
+   "Spawn/SpawnPaint (4)": {
+    "chance": 0.5,
+    "items": [
+     "cat:paints"
+    ]
+   },
+   "Spawn/SpawnPaint (1)": {
+    "chance": 0.5,
+    "items": [
+     "cat:paints"
+    ]
+   },
+   "Spawn/SzifonSpawn": {
+    "chance": 0.5,
+    "items": [
+     "G:Szifon"
+    ]
+   },
+   "Spawn/SpawnCleaning (18)": {
+    "chance": 0.5,
+    "items": [
+     "cat:washtools"
+    ]
+   },
+   "Spawn/RubberWomanSpawn (2)": {
+    "chance": 0.5,
+    "items": [
+     "G:RubberWoman"
+    ]
+   },
+   "Spawn/SzifonSpawn (1)": {
+    "chance": 0.75,
+    "items": [
+     "G:Szifon"
+    ]
+   },
+   "Spawn/OilSpawn1": {
+    "chance": 1.0,
+    "items": [
+     "G:OilCan"
+    ]
+   },
+   "Spawn/PalackSpawn": {
+    "chance": 0.5,
+    "items": [
+     "G:Palack01"
+    ]
+   },
+   "Spawn/BumperSpawn (2)": {
+    "chance": 0.4,
+    "items": [
+     "cat:bumper"
+    ]
+   },
+   "Spawn/MiscSpawn (9)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/SpawnPaint (11)": {
+    "chance": 0.5,
+    "items": [
+     "cat:paints"
+    ]
+   },
+   "Spawn/BonusMiscSpawn (5)": {
+    "chance": 0.3,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/TurdSpawn (18)": {
+    "chance": 0.35,
+    "items": [
+     "G:Turd"
+    ]
+   },
+   "Spawn/WaterSpawn": {
+    "chance": 0.5,
+    "items": [
+     "G:Vodor",
+     "G:BARREL"
+    ]
+   },
+   "Spawn/BonusMiscSpawn (10)": {
+    "chance": 0.3,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/SpawnBox (18)": {
+    "chance": 0.2,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/RubberWomanSpawn (1)": {
+    "chance": 0.5,
+    "items": [
+     "G:RubberWoman"
+    ]
+   },
+   "Spawn/AmmoSpawn": {
+    "chance": 0.4,
+    "items": [
+     "G:BBGunAmmo"
+    ]
+   },
+   "Spawn/SpawnBox (20)": {
+    "chance": 0.2,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/TurdSpawn (1)": {
+    "chance": 0.35,
+    "items": [
+     "G:Turd"
+    ]
+   },
+   "Spawn/BeerSpawn (10)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/BeerSpawn (3)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/HoodSpawn (2)": {
+    "chance": 0.4,
+    "items": [
+     "cat:hoodtrunk"
+    ]
+   },
+   "Spawn/MiscSpawn (17)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/BonusMiscSpawn (15)": {
+    "chance": 0.3,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/SpawnBox (23)": {
+    "chance": 0.2,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/SpawnCleaning": {
+    "chance": 0.5,
+    "items": [
+     "cat:washtools"
+    ]
+   },
+   "Spawn/TurdSpawn (4)": {
+    "chance": 0.35,
+    "items": [
+     "G:Turd"
+    ]
+   },
+   "Spawn/TurdSpawn (8)": {
+    "chance": 0.35,
+    "items": [
+     "G:Turd"
+    ]
+   },
+   "Spawn/SpawnDeszka (11)": {
+    "chance": 0.3,
+    "items": [
+     "G:deszka hosszu"
+    ]
+   },
+   "Spawn/AmmoSpawn (1)": {
+    "chance": 0.4,
+    "items": [
+     "G:BBGunAmmo"
+    ]
+   },
+   "Spawn/BonusAttachableSpawn (8)": {
+    "chance": 0.2,
+    "items": [
+     "cat:attachable"
+    ]
+   },
+   "Spawn/SpawnBarszekOne": {
+    "chance": 0.5,
+    "items": [
+     "G:barnelenne"
+    ]
+   },
+   "Spawn/SpawnPaint": {
+    "chance": 0.5,
+    "items": [
+     "cat:paints"
+    ]
+   },
+   "Spawn/MiscSpawn (18)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/BonusMiscSpawn (8)": {
+    "chance": 0.3,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/SpawnDeszka (7)": {
+    "chance": 0.2,
+    "items": [
+     "G:deszka hosszu"
+    ]
+   },
+   "Spawn/TurdSpawn (5)": {
+    "chance": 0.35,
+    "items": [
+     "G:Turd"
+    ]
+   },
+   "Spawn/SpawnDeszka (1)": {
+    "chance": 0.2,
+    "items": [
+     "G:deszka hosszu"
+    ]
+   },
+   "Spawn/WheelSpawn (4)": {
+    "chance": 0.3,
+    "items": [
+     "cat:wheelstuff"
+    ]
+   },
+   "Spawn/SpawnBox (2)": {
+    "chance": 0.2,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/MiscSpawn (28)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/WheelSpawn (13)": {
+    "chance": 0.3,
+    "items": [
+     "cat:wheelstuff"
+    ]
+   },
+   "Spawn/WheelSpawn (7)": {
+    "chance": 0.3,
+    "items": [
+     "cat:wheelstuff"
+    ]
+   },
+   "Spawn/SpawnTV": {
+    "chance": 1.0,
+    "items": [
+     "G:ujtv"
+    ]
+   },
+   "Spawn/SpawnBox (8)": {
+    "chance": 0.2,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/MiscSpawn (4)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/SpawnBox (14)": {
+    "chance": 0.2,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/SpawnCleaning (25)": {
+    "chance": 0.5,
+    "items": [
+     "cat:washtools"
+    ]
+   },
+   "Spawn/TurdSpawn (9)": {
+    "chance": 0.35,
+    "items": [
+     "G:Turd"
+    ]
+   },
+   "Spawn/MiscSpawn (21)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/BeerSpawn (64)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/TurdSpawn (28)": {
+    "chance": 0.35,
+    "items": [
+     "G:Turd"
+    ]
+   },
+   "Spawn/TurdSpawn (6)": {
+    "chance": 0.35,
+    "items": [
+     "G:Turd"
+    ]
+   },
+   "Spawn/SpawnBarszekOne (6)": {
+    "chance": 0.5,
+    "items": [
+     "G:barnelenne"
+    ]
+   },
+   "Spawn/SpawnBox (9)": {
+    "chance": 0.2,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/BeerSpawn (1)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/WheelSpawn (8)": {
+    "chance": 0.3,
+    "items": [
+     "cat:wheelstuff"
+    ]
+   },
+   "Spawn/MiscSpawn (5)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/RaklapSpawn (5)": {
+    "chance": 0.5,
+    "items": [
+     "G:Raklap"
+    ]
+   },
+   "Spawn/SpawnCleaning (11)": {
+    "chance": 0.5,
+    "items": [
+     "cat:washtools"
+    ]
+   },
+   "Spawn/BeerSpawn (22)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/WheelSpawn (6)": {
+    "chance": 0.3,
+    "items": [
+     "cat:wheelstuff"
+    ]
+   },
+   "Spawn/BonusAttachableSpawn (4)": {
+    "chance": 0.2,
+    "items": [
+     "cat:attachable"
+    ]
+   },
+   "Spawn/BonusAttachableSpawn (6)": {
+    "chance": 0.2,
+    "items": [
+     "cat:attachable"
+    ]
+   },
+   "Spawn/SzelvenySpawn (3)": {
+    "chance": 0.3,
+    "items": [
+     "cat:rodthings"
+    ]
+   },
+   "Spawn/BeerSpawn (6)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/BeerSpawn (45)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/HoodSpawn (5)": {
+    "chance": 0.4,
+    "items": [
+     "cat:hoodtrunk"
+    ]
+   },
+   "Spawn/SpawnPaint (8)": {
+    "chance": 0.5,
+    "items": [
+     "cat:paints"
+    ]
+   },
+   "Spawn/SpawnPaint (2)": {
+    "chance": 0.5,
+    "items": [
+     "cat:paints"
+    ]
+   },
+   "Spawn/SpawnCleaning (7)": {
+    "chance": 0.5,
+    "items": [
+     "cat:washtools"
+    ]
+   },
+   "Spawn/BeerSpawn (21)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/SpawnCleaning (5)": {
+    "chance": 0.5,
+    "items": [
+     "cat:washtools"
+    ]
+   },
+   "Spawn/TurdSpawn (16)": {
+    "chance": 0.35,
+    "items": [
+     "G:Turd"
+    ]
+   },
+   "Spawn/BeerSpawn (58)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/SpawnBox (34)": {
+    "chance": 0.2,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/BeerSpawn (41)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/BonusAttachableSpawn (9)": {
+    "chance": 0.2,
+    "items": [
+     "cat:attachable"
+    ]
+   },
+   "Spawn/BonusMiscSpawn (9)": {
+    "chance": 0.3,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/leszivospawn": {
+    "chance": 0.4,
+    "items": [
+     "G:Leszivocso"
+    ]
+   },
+   "Spawn/SpawnBox (3)": {
+    "chance": 0.2,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/BonusAttachableSpawn (11)": {
+    "chance": 0.2,
+    "items": [
+     "cat:attachable"
+    ]
+   },
+   "Spawn/BonusOilGasSpawn": {
+    "chance": 0.5,
+    "items": [
+     "G:OilCan"
+    ]
+   },
+   "Spawn/SpawnBudi": {
+    "chance": 1.0,
+    "items": [
+     "G:wc"
+    ]
+   },
+   "Spawn/SpawnBox (10)": {
+    "chance": 0.2,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/BeerSpawn (17)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/BeerSpawn (50)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/MiscSpawn (15)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/SpawnCleaning (14)": {
+    "chance": 0.5,
+    "items": [
+     "cat:washtools"
+    ]
+   },
+   "Spawn/BonusAttachableSpawn (3)": {
+    "chance": 0.2,
+    "items": [
+     "cat:attachable"
+    ]
+   },
+   "Spawn/SpawnDeszka (13)": {
+    "chance": 0.3,
+    "items": [
+     "G:deszka hosszu"
+    ]
+   },
+   "Spawn/WheelSpawn (9)": {
+    "chance": 0.3,
+    "items": [
+     "cat:wheelstuff"
+    ]
+   },
+   "Spawn/BedSpawn (3)": {
+    "chance": 0.4,
+    "items": [
+     "cat:beds"
+    ]
+   },
+   "Spawn/BeerSpawn (53)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/BeerSpawn (47)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/TurdSpawn (19)": {
+    "chance": 0.35,
+    "items": [
+     "G:Turd"
+    ]
+   },
+   "Spawn/BeerSpawn (48)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/SpawnBox (31)": {
+    "chance": 0.2,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/SpawnDeszka (10)": {
+    "chance": 0.2,
+    "items": [
+     "G:deszka hosszu"
+    ]
+   },
+   "Spawn/BonusMiscSpawn (7)": {
+    "chance": 0.3,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/BeerSpawn (55)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/TurdSpawn (14)": {
+    "chance": 0.35,
+    "items": [
+     "G:Turd"
+    ]
+   },
+   "Spawn/Gep01Spawn (4)": {
+    "chance": 0.4,
+    "items": [
+     "G:gep01"
+    ]
+   },
+   "Spawn/BeerSpawn (57)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/BeerSpawn (24)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/WheelSpawn": {
+    "chance": 0.3,
+    "items": [
+     "cat:wheelstuff"
+    ]
+   },
+   "Spawn/BeerSpawn (38)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/BeerSpawn (63)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/CarSPawn3": {
+    "chance": 0.45,
+    "items": [
+     "cat:carfull"
+    ]
+   },
+   "Spawn/SpawnBox (17)": {
+    "chance": 0.2,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/SpawnBarszekOne (9)": {
+    "chance": 0.5,
+    "items": [
+     "G:barnelenne"
+    ]
+   },
+   "Spawn/WaterSpawn (3)": {
+    "chance": 0.5,
+    "items": [
+     "G:Vodor",
+     "G:BARREL"
+    ]
+   },
+   "Spawn/TurdSpawn (15)": {
+    "chance": 0.35,
+    "items": [
+     "G:Turd"
+    ]
+   },
+   "Spawn/SpawnBox (37)": {
+    "chance": 0.2,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/CarSPawn2": {
+    "chance": 0.45,
+    "items": [
+     "cat:carfull"
+    ]
+   },
+   "Spawn/BusSpawn": {
+    "chance": 0.75,
+    "items": [
+     "cat:bus"
+    ]
+   },
+   "Spawn/BeerSpawn (42)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/BeerSpawn (12)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/BeerSpawn (15)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/SpawnCleaning (17)": {
+    "chance": 0.5,
+    "items": [
+     "cat:washtools"
+    ]
+   },
+   "Spawn/SpawnBox (36)": {
+    "chance": 0.2,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/SpawnCleaning (10)": {
+    "chance": 0.5,
+    "items": [
+     "cat:washtools"
+    ]
+   },
+   "Spawn/SpawnCleaning (16)": {
+    "chance": 0.5,
+    "items": [
+     "cat:washtools"
+    ]
+   },
+   "Spawn/Gep01Spawn (3)": {
+    "chance": 0.4,
+    "items": [
+     "G:gep01"
+    ]
+   },
+   "Spawn/BeerSpawn (16)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/BeerSpawn (56)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/MiscSpawn (26)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/BeerSpawn (31)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/SpawnBox (11)": {
+    "chance": 0.2,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/MiscSpawn (3)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/SpawnBarszekOne (11)": {
+    "chance": 0.5,
+    "items": [
+     "G:barnelenne"
+    ]
+   },
+   "Spawn/BeerSpawn (68)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/SzelvenySpawn (4)": {
+    "chance": 0.3,
+    "items": [
+     "cat:rodthings"
+    ]
+   },
+   "Spawn/SpawnBox (4)": {
+    "chance": 0.2,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/WheelSpawn (12)": {
+    "chance": 0.3,
+    "items": [
+     "cat:wheelstuff"
+    ]
+   },
+   "Spawn/WheelSpawn (19)": {
+    "chance": 0.3,
+    "items": [
+     "cat:wheelstuff"
+    ]
+   },
+   "Spawn/SpawnCleaning (2)": {
+    "chance": 0.5,
+    "items": [
+     "cat:washtools"
+    ]
+   },
+   "Spawn/SpawnCleaning (22)": {
+    "chance": 0.5,
+    "items": [
+     "cat:washtools"
+    ]
+   },
+   "Spawn/BonusGasSpawn": {
+    "chance": 0.5,
+    "items": [
+     "G:OilCan"
+    ]
+   },
+   "Spawn/BeerSpawn (13)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/SpawnBarszekOne (8)": {
+    "chance": 0.5,
+    "items": [
+     "G:barnelenne"
+    ]
+   },
+   "Spawn/BikeSpawn (1)": {
+    "chance": 0.1,
+    "items": [
+     "cat:bike"
+    ]
+   },
+   "Spawn/BeerSpawn (54)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/SpawnBox (38)": {
+    "chance": 0.2,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/MiscSpawn (27)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/HandSpawn (1)": {
+    "chance": 0.6,
+    "items": [
+     "cat:bodypart"
+    ]
+   },
+   "Spawn/TurdSpawn (20)": {
+    "chance": 0.35,
+    "items": [
+     "G:Turd"
+    ]
+   },
+   "Spawn/BonusMiscSpawn (14)": {
+    "chance": 0.3,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/TurdSpawn (10)": {
+    "chance": 0.35,
+    "items": [
+     "G:Turd"
+    ]
+   },
+   "Spawn/BeerSpawn (35)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/BedSpawn (1)": {
+    "chance": 0.4,
+    "items": [
+     "cat:beds"
+    ]
+   },
+   "Spawn/SpawnDeszka (2)": {
+    "chance": 0.2,
+    "items": [
+     "G:deszka hosszu"
+    ]
+   },
+   "Spawn/WheelSpawn (11)": {
+    "chance": 0.3,
+    "items": [
+     "cat:wheelstuff"
+    ]
+   },
+   "Spawn/TurdSpawn": {
+    "chance": 0.35,
+    "items": [
+     "G:Turd"
+    ]
+   },
+   "Spawn/BeerSpawn (4)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/BeerSpawn (19)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/CoolantSpawn": {
+    "chance": 0.5,
+    "items": [
+     "cat:coolant"
+    ]
+   },
+   "Spawn/BeerSpawn (46)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/MiscSpawn (20)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/BeerSpawn (29)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/SpawnBox (1)": {
+    "chance": 0.2,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/SpawnPaint (3)": {
+    "chance": 0.5,
+    "items": [
+     "cat:paints"
+    ]
+   },
+   "Spawn/SpawnCleaning (19)": {
+    "chance": 0.5,
+    "items": [
+     "cat:washtools"
+    ]
+   },
+   "Spawn/BeerSpawn (43)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/SpawnCleaning (12)": {
+    "chance": 0.5,
+    "items": [
+     "cat:washtools"
+    ]
+   },
+   "Spawn/BeerSpawn (18)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/BeerSpawn (40)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/SpawnBox (35)": {
+    "chance": 0.2,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/SpawnPaint (6)": {
+    "chance": 0.5,
+    "items": [
+     "cat:paints"
+    ]
+   },
+   "Spawn/SpawnBox (15)": {
+    "chance": 0.2,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/MiscSpawn (19)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/BeerSpawn (51)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/GunSpawn": {
+    "chance": 0.5,
+    "items": [
+     "G:Revolver"
+    ]
+   },
+   "Spawn/SpawnCleaning (1)": {
+    "chance": 0.5,
+    "items": [
+     "cat:washtools"
+    ]
+   },
+   "Spawn/WheelSpawn (2)": {
+    "chance": 0.3,
+    "items": [
+     "cat:wheelstuff"
+    ]
+   },
+   "Spawn/MiscSpawn (8)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/BonusAttachableSpawn (7)": {
+    "chance": 0.2,
+    "items": [
+     "cat:attachable"
+    ]
+   },
+   "Spawn/WaterSpawn (2)": {
+    "chance": 0.5,
+    "items": [
+     "G:Vodor",
+     "G:BARREL"
+    ]
+   },
+   "Spawn/BeerSpawn (5)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/BeerSpawn (49)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/BeerSpawn (60)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/SpawnBarszekOne (7)": {
+    "chance": 0.5,
+    "items": [
+     "G:barnelenne"
+    ]
+   },
+   "Spawn/weaponSpawn": {
+    "chance": 0.45,
+    "items": [
+     "cat:weapon",
+     "cat:melee"
+    ]
+   },
+   "Spawn/BeerSpawn (36)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/SpawnBox (27)": {
+    "chance": 0.2,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/SpawnBarszek": {
+    "chance": 0.5,
+    "items": [
+     "G:barnelenne"
+    ]
+   },
+   "Spawn/Gep01Spawn (5)": {
+    "chance": 0.4,
+    "items": [
+     "G:gep01"
+    ]
+   },
+   "Spawn/TurdSpawn (2)": {
+    "chance": 0.35,
+    "items": [
+     "G:Turd"
+    ]
+   },
+   "Spawn/BeerSpawn": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/SpawnBudi (1)": {
+    "chance": 0.5,
+    "items": [
+     "G:wc"
+    ]
+   },
+   "Spawn/BeerSpawn (61)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/BonusOilSpawn": {
+    "chance": 0.5,
+    "items": [
+     "G:OilCan"
+    ]
+   },
+   "Spawn/SpawnBarszekOne (2)": {
+    "chance": 0.5,
+    "items": [
+     "G:barnelenne"
+    ]
+   },
+   "Spawn/SpawnBox (28)": {
+    "chance": 0.2,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/MiscSpawn (12)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/TurdSpawn (17)": {
+    "chance": 0.35,
+    "items": [
+     "G:Turd"
+    ]
+   },
+   "Spawn/BumperSpawn (1)": {
+    "chance": 0.4,
+    "items": [
+     "cat:bumper"
+    ]
+   },
+   "Spawn/HumanSpawn (1)": {
+    "chance": 0.7,
+    "items": [
+     "cat:humanmonster"
+    ]
+   },
+   "Spawn/SpawnDeszka (3)": {
+    "chance": 0.2,
+    "items": [
+     "G:deszka hosszu"
+    ]
+   },
+   "Spawn/RubberWomanSpawn": {
+    "chance": 0.5,
+    "items": [
+     "G:RubberWoman"
+    ]
+   },
+   "Spawn/SpawnGinlamp": {
+    "chance": 0.15,
+    "items": [
+     "G:GinLamp"
+    ]
+   },
+   "Spawn/BonusMiscSpawn (4)": {
+    "chance": 0.3,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/SpawnCleaning (23)": {
+    "chance": 0.5,
+    "items": [
+     "cat:washtools"
+    ]
+   },
+   "Spawn/BeerSpawn (37)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/SpawnCleaning (8)": {
+    "chance": 0.5,
+    "items": [
+     "cat:washtools"
+    ]
+   },
+   "Spawn/SpawnBox (22)": {
+    "chance": 0.2,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/BeerSpawn (27)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/TurdSpawn (11)": {
+    "chance": 0.35,
+    "items": [
+     "G:Turd"
+    ]
+   },
+   "Spawn/WheelSpawn (1)": {
+    "chance": 0.3,
+    "items": [
+     "cat:wheelstuff"
+    ]
+   },
+   "Spawn/TurdSpawn (22)": {
+    "chance": 0.35,
+    "items": [
+     "G:Turd"
+    ]
+   },
+   "Spawn/BeerSpawn (52)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/SpawnBarszekOne (5)": {
+    "chance": 0.5,
+    "items": [
+     "G:barnelenne"
+    ]
+   },
+   "Spawn/GasSpawn (1)": {
+    "chance": 1.0,
+    "items": [
+     "G:benzineskanna",
+     "G:OilCan"
+    ]
+   },
+   "Spawn/BonusAttachableSpawn (2)": {
+    "chance": 0.2,
+    "items": [
+     "cat:attachable"
+    ]
+   },
+   "Spawn/BonusMiscSpawn (2)": {
+    "chance": 0.3,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/MiscSpawn (13)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/SpawnDeszka (6)": {
+    "chance": 0.2,
+    "items": [
+     "G:deszka hosszu"
+    ]
+   },
+   "Spawn/MiscSpawn (1)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/BeerSpawn (32)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/WheelSpawn (18)": {
+    "chance": 0.3,
+    "items": [
+     "cat:wheelstuff"
+    ]
+   },
+   "Spawn/BeerSpawn (9)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/BeerSpawn (26)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/BeerSpawn (33)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/SpawnCleaning (15)": {
+    "chance": 0.5,
+    "items": [
+     "cat:washtools"
+    ]
+   },
+   "Spawn/WheelSpawn (17)": {
+    "chance": 0.3,
+    "items": [
+     "cat:wheelstuff"
+    ]
+   },
+   "Spawn/SpawnBox (24)": {
+    "chance": 0.2,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/TurdSpawn (13)": {
+    "chance": 0.35,
+    "items": [
+     "G:Turd"
+    ]
+   },
+   "Spawn/BonusMiscSpawn": {
+    "chance": 0.3,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/GasSpawn": {
+    "chance": 1.0,
+    "items": [
+     "G:benzineskanna",
+     "G:OilCan"
+    ]
+   },
+   "Spawn/SzankoSpawn": {
+    "chance": 0.25,
+    "items": [
+     "G:Szanko"
+    ]
+   },
+   "Spawn/BikeSpawn": {
+    "chance": 0.35,
+    "items": [
+     "cat:bike"
+    ]
+   },
+   "Spawn/BumperSpawn (9)": {
+    "chance": 0.4,
+    "items": [
+     "cat:bumper"
+    ]
+   },
+   "Spawn/SpawnFridge (1)": {
+    "chance": 0.6,
+    "items": [
+     "G:Fridge"
+    ]
+   },
+   "Spawn/lengthySpawn": {
+    "chance": 0.4,
+    "items": [
+     "cat:lengthy"
+    ]
+   },
+   "Spawn/BedSpawn (2)": {
+    "chance": 0.4,
+    "items": [
+     "cat:beds"
+    ]
+   },
+   "Spawn/SpawnCleaning (21)": {
+    "chance": 0.5,
+    "items": [
+     "cat:washtools"
+    ]
+   },
+   "Spawn/smallDoorSpawn": {
+    "chance": 0.3,
+    "items": [
+     "cat:smalldoors"
+    ]
+   },
+   "Spawn/BonusMiscSpawn (12)": {
+    "chance": 0.3,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/SpawnBox (6)": {
+    "chance": 0.2,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/SpawnCleaning (6)": {
+    "chance": 0.5,
+    "items": [
+     "cat:washtools"
+    ]
+   },
+   "Spawn/BeerSpawn (67)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/MiscSpawn (24)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/SpawnCleaning (3)": {
+    "chance": 0.5,
+    "items": [
+     "cat:washtools"
+    ]
+   },
+   "Spawn/BeerSpawn (30)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/CarSPawn1": {
+    "chance": 0.45,
+    "items": [
+     "cat:carfull"
+    ]
+   },
+   "Spawn/MiscSpawn (23)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/RaklapSpawn (2)": {
+    "chance": 0.5,
+    "items": [
+     "G:Raklap"
+    ]
+   },
+   "Spawn/SpawnBox (32)": {
+    "chance": 0.2,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/WheelSpawn (15)": {
+    "chance": 0.3,
+    "items": [
+     "cat:wheelstuff"
+    ]
+   },
+   "Spawn/BeerSpawn (59)": {
+    "chance": 0.2,
+    "items": [
+     "G:Beer"
+    ]
+   },
+   "Spawn/RaklapSpawn (3)": {
+    "chance": 0.5,
+    "items": [
+     "G:Raklap"
+    ]
+   },
+   "Spawn/MiscSpawn (10)": {
+    "chance": 0.4,
+    "items": [
+     "cat:misc4"
+    ]
+   },
+   "Spawn/TurdSpawn (27)": {
+    "chance": 0.35,
+    "items": [
+     "G:Turd"
+    ]
+   }
+  },
+  "switches": {
+   "rendrakas/Button (1)": [
+    "rendrakas/Izzo"
+   ],
+   "rendrakas/Button (3)": [
+    "rendrakas/Izzo (1)"
+   ],
+   "rendrakas/Button (4)": [
+    "rendrakas/Izzo (2)"
+   ],
+   "rendrakas/Button (2)": [
+    "rendrakas/RegiNeon (2)",
+    "rendrakas/RegiNeon (3)",
+    "rendrakas/RegiNeon (4)",
+    "rendrakas/RegiNeon (4)"
+   ],
+   "rendrakas/Button": [
+    "rendrakas/RegiNeon"
+   ]
+  }
+ },
+ "cabin": {
+  "doors": [],
+  "placed": {
+   "1Underground": 1,
+   "?": 2,
+   "CobWeb": 14,
+   "RandomBatSmall": 1,
+   "ReflectionProbe": 1
+  },
+  "spawns": {
+   "Spawn/BoxSpawn": {
+    "chance": 0.2,
+    "items": [
+     "G:Box"
+    ]
+   },
+   "Spawn/RaklapSpawn": {
+    "chance": 0.3,
+    "items": [
+     "G:Raklap"
+    ]
+   },
+   "Spawn/BucketSpawn": {
+    "chance": 0.3,
+    "items": [
+     "G:Vodor"
+    ]
+   },
+   "Spawn/DeszkaSpawn": {
+    "chance": 0.2,
+    "items": [
+     "G:deszka hosszu"
+    ]
+   },
+   "Spawn/tvSpawn": {
+    "chance": 0.3,
+    "items": [
+     "G:ujtv"
+    ]
+   },
+   "Spawn/SpawnGasInOilCan": {
+    "chance": 1.0,
+    "items": [
+     "G:OilCan"
+    ]
+   },
+   "Spawn/bigDoorSpawn": {
+    "chance": 0.6,
+    "items": [
+     "cat:bigdoors"
+    ]
+   },
+   "Spawn/BedSpawn": {
+    "chance": 0.75,
+    "items": [
+     "G:Bed"
+    ]
+   },
+   "Spawn/bigfirearmSpawn": {
+    "chance": 0.3,
+    "items": [
+     "cat:bigfirearm"
+    ]
+   },
+   "Spawn/SpawnFridge": {
+    "chance": 0.6,
+    "items": [
+     "G:Fridge"
+    ]
+   }
+  },
+  "switches": {}
+ },
+ "kereszt": {
+  "doors": [],
+  "placed": {
+   "1Underground": 1,
+   "?": 1
+  },
+  "spawns": {},
+  "switches": {}
+ },
+ "nagy_antenna": {
+  "doors": [],
+  "placed": {
+   "1Underground": 1,
+   "?": 1
+  },
+  "spawns": {},
+  "switches": {}
+ },
+ "old_ship": {
+  "doors": [],
+  "placed": {
+   "1Underground": 1,
+   "?": 1
+  },
+  "spawns": {
+   "Spawn/barrelspawn (32)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (65)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (17)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (34)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (14)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (5)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (55)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (92)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (70)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (28)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (117)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (110)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (74)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (94)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (89)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (7)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (79)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (23)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (56)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (86)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (46)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (107)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (95)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (118)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (52)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (30)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (109)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (44)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (114)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (62)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (97)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (13)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (48)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (104)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (111)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (47)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (80)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (106)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (35)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (29)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (71)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (75)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (38)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (100)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (85)": {
+    "chance": 0.2,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (116)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (91)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (26)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (72)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (93)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (60)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (54)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (51)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (121)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (120)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (101)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (68)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (19)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (21)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (10)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (63)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (108)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (53)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (18)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (20)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (50)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (113)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (119)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (40)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (112)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (66)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (41)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (31)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (12)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (42)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (78)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (25)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (3)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (22)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (8)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (2)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (103)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (49)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (15)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (88)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (122)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (4)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (45)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (67)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (87)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (83)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (36)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (81)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (58)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (105)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (90)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (24)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (115)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (9)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (11)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (16)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (77)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (43)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (27)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (39)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (61)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (102)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (69)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (76)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (33)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (1)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (37)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (64)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (99)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (98)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (57)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (73)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (59)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (6)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (96)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (82)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   },
+   "Spawn/barrelspawn (84)": {
+    "chance": 0.4,
+    "items": [
+     "G:BARREL"
+    ]
+   }
+  },
+  "switches": {}
+ },
+ "torony": {
+  "doors": [],
+  "placed": {
+   "1Underground": 1,
+   "?": 1
+  },
+  "spawns": {
+   "Spawn/LampSpawn": {
+    "chance": 0.7,
+    "items": [
+     "G:ujlamp",
+     "G:Revolver"
+    ]
+   },
+   "Spawn/FluidSpawn": {
+    "chance": 0.7,
+    "items": [
+     "G:OilCan",
+     "G:Beer"
+    ]
+   },
+   "Spawn/BinocularSpawn": {
+    "chance": 0.7,
+    "items": [
+     "G:TÁVCSO",
+     "G:Revolver"
+    ]
+   },
+   "Spawn/BusSpawn": {
+    "chance": 0.05,
+    "items": [
+     "cat:bus"
+    ]
+   }
+  },
+  "switches": {}
+ },
+ "viztorony": {
+  "doors": [
+   [
+    "Csap/Cso",
+    "turns",
+    60.0
+   ]
+  ],
+  "placed": {
+   "1Underground": 1,
+   "?": 1,
+   "Csap": 1
+  },
+  "spawns": {},
+  "switches": {}
+ },
+ "viztorony_papa": {
+  "doors": [
+   [
+    "Csap/Cso",
+    "turns",
+    60.0
+   ]
+  ],
+  "placed": {
+   "1Underground": 1,
+   "?": 1,
+   "Csap": 1
+  },
+  "spawns": {},
+  "switches": {}
+ },
+ "viztorony_ufo": {
+  "doors": [
+   [
+    "Csap/Cso",
+    "turns",
+    60.0
+   ]
+  ],
+  "placed": {
+   "1Underground": 1,
+   "?": 1,
+   "Csap": 1
+  },
+  "spawns": {},
+  "switches": {}
+ }
+}

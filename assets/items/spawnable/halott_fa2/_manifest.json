@@ -1,0 +1,118 @@
+{
+ "unity_source": "Assets/prefabs/spawnable/HalottFa2.prefab",
+ "format": 2,
+ "note": "Resolved from Unity export. Nodes inside a nested prefab are listed only where they differ from it (\"override\"). Nodes inside a nested model (glb) are listed in full.",
+ "nodes": [
+  {
+   "path": "HalottFa2",
+   "pos": [
+    -3.21941566,
+    2.23637962,
+    -9.215673
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Wood"
+  },
+  {
+   "path": "HalottFa2/fa",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    -0.7071068,
+    0,
+    0,
+    0.7071067
+   ],
+   "scale": [
+    100,
+    100,
+    100
+   ],
+   "tag": "Wood",
+   "instance_of": "res://assets/items/spawnable/halott_fa2/fa.glb",
+   "mesh": {
+    "glb": "res://assets/items/spawnable/halott_fa2/fa.glb",
+    "node": "Cylinder",
+    "unity_name": "Cylinder",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/halottfa.tres"
+   ],
+   "colliders": [
+    {
+     "type": "MeshCollider",
+     "enabled": true,
+     "trigger": false,
+     "convex": false,
+     "mesh": {
+      "glb": "res://assets/items/spawnable/halott_fa2/fa.glb",
+      "node": "Cylinder",
+      "unity_name": "Cylinder",
+      "match": "exact",
+      "submeshes": 1
+     }
+    }
+   ]
+  },
+  {
+   "path": "HalottFa2/Impostor",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "mesh": {
+    "unity": "Assets/Impostors/HalottFa2_Impostor.asset",
+    "unity_name": "HalottFa2_Impostor"
+   },
+   "materials": [
+    "unity:Assets/Impostors/HalottFa2_Impostor.asset"
+   ]
+  }
+ ],
+ "script_fields": [],
+ "other_refs": [
+  {
+   "node": "HalottFa2",
+   "component": "AmplifyImpostor.cs",
+   "field": "m_data",
+   "assets": [
+    "unity:Assets/Impostors/HalottFa2_Impostor.asset"
+   ]
+  },
+  {
+   "node": "?",
+   "component": "MeshCollider",
+   "field": "m_Mesh",
+   "assets": [
+    "res://assets/items/spawnable/halott_fa2/fa.glb"
+   ]
+  }
+ ]
+}

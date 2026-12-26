@@ -1,0 +1,145 @@
+{
+ "unity_source": "Assets/prefabs/TankCap.prefab",
+ "format": 2,
+ "note": "Resolved from Unity export. Nodes inside a nested prefab are listed only where they differ from it (\"override\"). Nodes inside a nested model (glb) are listed in full.",
+ "nodes": [
+  {
+   "path": "TankCap",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "layer": "tankcap",
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      0.15,
+      0.15,
+      0.15
+     ]
+    }
+   ]
+  },
+  {
+   "path": "TankCap/Particle System",
+   "pos": [
+    0,
+    0,
+    0.025
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "layer": "Water"
+  },
+  {
+   "path": "TankCap/Particle System/SubEmitter0",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "active": false,
+   "layer": "Water"
+  }
+ ],
+ "script_fields": [
+  {
+   "node": "TankCap",
+   "script": "tankcapscript.cs",
+   "field": "openSound",
+   "assets": [
+    "res://assets/shared/sounds/open_can.ogg"
+   ]
+  },
+  {
+   "node": "TankCap",
+   "script": "tankcapscript.cs",
+   "field": "closeSound",
+   "assets": [
+    "res://assets/shared/sounds/close_can.ogg"
+   ]
+  },
+  {
+   "node": "TankCap",
+   "script": "tankcapscript.cs",
+   "field": "tekerSound",
+   "assets": [
+    "res://assets/shared/sounds/teker.ogg"
+   ]
+  }
+ ],
+ "other_refs": [
+  {
+   "node": "TankCap/Particle System/SubEmitter0",
+   "component": "ParticleSystemRenderer",
+   "field": "m_Materials",
+   "assets": [
+    "res://assets/shared/materials/fluid.tres"
+   ]
+  },
+  {
+   "node": "TankCap/Particle System",
+   "component": "ParticleSystemRenderer",
+   "field": "m_Materials",
+   "assets": [
+    "res://assets/shared/materials/fluid.tres"
+   ]
+  },
+  {
+   "node": "TankCap",
+   "component": "AudioSource",
+   "field": "OutputAudioMixerGroup",
+   "assets": [
+    "unity:Assets/Mixer.mixer"
+   ]
+  },
+  {
+   "node": "TankCap",
+   "component": "AudioSource",
+   "field": "m_audioClip",
+   "assets": [
+    "res://assets/shared/sounds/liquid2.ogg"
+   ]
+  }
+ ]
+}

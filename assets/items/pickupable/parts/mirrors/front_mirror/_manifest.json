@@ -1,0 +1,341 @@
+{
+ "unity_source": "Assets/prefabs/pickupable/parts/Mirrors/FrontMirror.prefab",
+ "format": 2,
+ "note": "Resolved from Unity export. Nodes inside a nested prefab are listed only where they differ from it (\"override\"). Nodes inside a nested model (glb) are listed in full.",
+ "nodes": [
+  {
+   "path": "FrontMirror",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "FrontMirror/FrontMirrorRot",
+   "pos": [
+    0,
+    -0.053,
+    0
+   ],
+   "rot": [
+    0,
+    0.7071068,
+    0.7071068,
+    0
+   ],
+   "scale": [
+    100,
+    100,
+    100
+   ]
+  },
+  {
+   "path": "FrontMirror/FrontMirrorRot/FrontMirror",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "FrontMirror/FrontMirrorRot/FrontMirror/FrontMirrorScreen",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "mesh": {
+    "glb": "res://assets/shared/meshes/oldcar01.glb",
+    "node": "FrontMirrorScreen",
+    "unity_name": "FrontMirrorScreen",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/def_mirror_m.tres"
+   ]
+  },
+  {
+   "path": "FrontMirror/FrontMirrorRot/FrontMirror/Camera",
+   "pos": [
+    0,
+    0,
+    -0.000418
+   ],
+   "rot": [
+    -0.7071068,
+    0,
+    0,
+    0.7071068
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "FrontMirror/FrontMirrorRot/FrontMirror/Collider",
+   "pos": [
+    0,
+    0.000262,
+    -0.000317
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Metal",
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      0.0023,
+      0.00034,
+      0.00075
+     ]
+    }
+   ]
+  },
+  {
+   "path": "FrontMirror/FrontMirrorRot/FrontMirror/Collider/AttachTarget",
+   "pos": [
+    0,
+    -0.000157,
+    0.000103
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "FrontMirror/FrontMirrorRot/FrontMirror/FrontMirror",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "mesh": {
+    "glb": "res://assets/shared/meshes/oldcar01.glb",
+    "node": "FrontMirror",
+    "unity_name": "FrontMirror",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/fem2.tres"
+   ]
+  },
+  {
+   "path": "FrontMirror/FrontMirrorRot/FrontMirror/FrontMirrorBlack",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "mesh": {
+    "glb": "res://assets/shared/meshes/oldcar01.glb",
+    "node": "FrontMirror",
+    "unity_name": "FrontMirror",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/fem2.tres"
+   ]
+  },
+  {
+   "path": "FrontMirror/FrontMirrorRot/FrontMirror/Plane",
+   "pos": [
+    0,
+    0.000412,
+    -0.000313
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "FrontMirror/FrontMirrorHolder",
+   "pos": [
+    0,
+    -0.0125,
+    -0.0015
+   ],
+   "rot": [
+    1.141258e-06,
+    0.707106948,
+    0.7071067,
+    1.1412576e-06
+   ],
+   "scale": [
+    100,
+    100,
+    100
+   ],
+   "mesh": {
+    "glb": "res://assets/shared/meshes/oldcar01.glb",
+    "node": "FrontMirrorHolder",
+    "unity_name": "FrontMirrorHolder",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/fem2.tres"
+   ]
+  },
+  {
+   "path": "FrontMirror/FrontMirrorHolderBlack",
+   "pos": [
+    0,
+    -0.0125,
+    -0.0015
+   ],
+   "rot": [
+    1.141258e-06,
+    0.707106948,
+    0.7071067,
+    1.1412576e-06
+   ],
+   "scale": [
+    100,
+    100,
+    100
+   ],
+   "mesh": {
+    "glb": "res://assets/shared/meshes/oldcar01.glb",
+    "node": "FrontMirrorHolder",
+    "unity_name": "FrontMirrorHolder",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/fem2.tres"
+   ]
+  },
+  {
+   "path": "FrontMirror/PartConDarkMetal",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  }
+ ],
+ "script_fields": [
+  {
+   "node": "FrontMirror",
+   "script": "pickupable.cs",
+   "field": "invImg",
+   "assets": [
+    "res://assets/items/pickupable/parts/mirrors/front_mirror/mirror_int.png"
+   ]
+  },
+  {
+   "node": "FrontMirror",
+   "script": "pickupable.cs",
+   "field": "collideSound",
+   "assets": [
+    "res://assets/shared/sounds/collide06.ogg"
+   ]
+  }
+ ],
+ "other_refs": []
+}

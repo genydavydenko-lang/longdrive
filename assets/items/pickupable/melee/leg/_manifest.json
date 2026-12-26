@@ -1,0 +1,303 @@
+{
+ "unity_source": "Assets/prefabs/pickupable/melee/leg.prefab",
+ "format": 2,
+ "note": "Resolved from Unity export. Nodes inside a nested prefab are listed only where they differ from it (\"override\"). Nodes inside a nested model (glb) are listed in full.",
+ "nodes": [
+  {
+   "path": "leg",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "leg/RHPos",
+   "pos": [
+    0,
+    0.0399999842,
+    -0.0044
+   ],
+   "rot": [
+    -1.19209275e-07,
+    -2.38418551e-07,
+    0.707106948,
+    -0.70710665
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Metal"
+  },
+  {
+   "path": "leg/LHPos",
+   "pos": [
+    0,
+    0.027,
+    -0.0044
+   ],
+   "rot": [
+    -0.0004126727,
+    0.000412404479,
+    0.7071066,
+    0.707106769
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Metal"
+  },
+  {
+   "path": "leg/AttackTrigger",
+   "pos": [
+    0,
+    0.2164,
+    0.07249999
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    0.09533,
+    0.4730774,
+    0.241350919
+   ],
+   "tag": "Metal",
+   "mesh": {
+    "builtin": "Cube"
+   },
+   "materials": [
+    "unity:Resources/unity_builtin_extra"
+   ],
+   "renderer_enabled": false
+  },
+  {
+   "path": "leg/AttackMoveObj",
+   "pos": [
+    0,
+    0.1207,
+    0.0006
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Metal"
+  },
+  {
+   "path": "leg/labszar",
+   "pos": [
+    0,
+    0.421000034,
+    0.073
+   ],
+   "rot": [
+    0,
+    0,
+    -1,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "instance_of": "res://assets/items/pickupable/melee/leg/labszar.glb"
+  },
+  {
+   "path": "leg/labszar/Foot",
+   "pos": [
+    0,
+    -0.007347866,
+    -0.00087137
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    0.362554818,
+    0.327853441,
+    0.9641955
+   ],
+   "inside_instance": "leg/labszar",
+   "mesh": {
+    "glb": "res://assets/items/pickupable/melee/leg/labszar.glb",
+    "node": "Foot",
+    "unity_name": "Foot",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/items/pickupable/melee/leg/legmaterial.tres"
+   ]
+  },
+  {
+   "path": "leg/labszar/Meat",
+   "pos": [
+    0,
+    -0.007347866,
+    -0.00087137
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    0.362554818,
+    0.327853441,
+    0.9641955
+   ],
+   "inside_instance": "leg/labszar",
+   "mesh": {
+    "glb": "res://assets/items/pickupable/melee/leg/labszar.glb",
+    "node": "Meat",
+    "unity_name": "Meat",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/items/pickupable/melee/leg/legmaterial2.tres"
+   ]
+  },
+  {
+   "path": "leg/Collider",
+   "pos": [
+    0,
+    0.2175,
+    0.00749999844
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Flesh",
+   "colliders": [
+    {
+     "type": "CapsuleCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "radius": 0.037,
+     "height": 0.48,
+     "direction": 1
+    }
+   ]
+  },
+  {
+   "path": "leg/Collider (1)",
+   "pos": [
+    -0.004,
+    0.427900046,
+    0.07229999
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Flesh",
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      0.08496215,
+      0.06084972,
+      0.236361384
+     ]
+    }
+   ]
+  }
+ ],
+ "script_fields": [
+  {
+   "node": "leg",
+   "script": "pickupable.cs",
+   "field": "invImg",
+   "assets": [
+    "res://assets/items/pickupable/_shared/zombikez.png"
+   ]
+  },
+  {
+   "node": "leg",
+   "script": "pickupable.cs",
+   "field": "collideSound",
+   "assets": [
+    "res://assets/shared/sounds/blood01.ogg"
+   ]
+  },
+  {
+   "node": "leg",
+   "script": "meleeweaponscript.cs",
+   "field": "AnimationController",
+   "assets": [
+    "unity:Assets/prefabs/pickupable/melee/Animations/Katana/Katana1.controller"
+   ]
+  },
+  {
+   "node": "leg",
+   "script": "meleeweaponscript.cs",
+   "field": "attackClips",
+   "assets": [
+    "res://assets/items/pickupable/melee/_shared/swing01.ogg",
+    "res://assets/items/pickupable/melee/_shared/swing02.ogg",
+    "res://assets/items/pickupable/melee/_shared/swing03.ogg",
+    "res://assets/items/pickupable/melee/_shared/swing04.ogg"
+   ]
+  }
+ ],
+ "other_refs": []
+}

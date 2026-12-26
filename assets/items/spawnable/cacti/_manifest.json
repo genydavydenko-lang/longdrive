@@ -1,0 +1,305 @@
+{
+ "unity_source": "Assets/prefabs/spawnable/Cacti.prefab",
+ "format": 2,
+ "note": "Resolved from Unity export. Nodes inside a nested prefab are listed only where they differ from it (\"override\"). Nodes inside a nested model (glb) are listed in full.",
+ "nodes": [
+  {
+   "path": "Cacti",
+   "pos": [
+    282.6495,
+    -3.868,
+    298.286
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Plant",
+   "colliders": [
+    {
+     "type": "CapsuleCollider",
+     "enabled": true,
+     "trigger": true,
+     "center": [
+      0,
+      1.6,
+      0
+     ],
+     "radius": 0.25,
+     "height": 3.4,
+     "direction": 1
+    },
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": true,
+     "center": [
+      0.05,
+      1.6,
+      -0.05
+     ],
+     "size": [
+      0.6,
+      1.5,
+      1.2
+     ]
+    }
+   ]
+  },
+  {
+   "path": "Cacti/CACTI2",
+   "pos": [
+    0,
+    1.493,
+    0.007
+   ],
+   "rot": [
+    -0.7071068,
+    0,
+    0,
+    0.7071067
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Plant",
+   "instance_of": "res://assets/items/spawnable/cacti/cacti2.glb",
+   "mesh": {
+    "glb": "res://assets/items/spawnable/cacti/cacti2.glb",
+    "node": "Cylinder_002",
+    "unity_name": "Cylinder.002",
+    "match": "normalized",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/cacti.tres"
+   ]
+  },
+  {
+   "path": "Cacti/Impostor",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "mesh": {
+    "unity": "Assets/Impostors/Cacti_Impostor.asset",
+    "unity_name": "Cacti_Impostor"
+   },
+   "materials": [
+    "unity:Assets/Impostors/Cacti_Impostor.asset"
+   ]
+  },
+  {
+   "path": "Cacti/Collider",
+   "pos": [
+    0,
+    1.686,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "active": false,
+   "tag": "Plant",
+   "colliders": [
+    {
+     "type": "CapsuleCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      -0.133082628,
+      0.00329589844
+     ],
+     "radius": 0.148925781,
+     "height": 3.263616,
+     "direction": 1
+    }
+   ]
+  },
+  {
+   "path": "Cacti/Collider (1)",
+   "pos": [
+    0,
+    1.686,
+    -0.485
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "active": false,
+   "tag": "Plant",
+   "colliders": [
+    {
+     "type": "CapsuleCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0.07391477,
+      0.000579834
+     ],
+     "radius": 0.135314941,
+     "height": 1.09559155,
+     "direction": 1
+    }
+   ]
+  },
+  {
+   "path": "Cacti/Collider (2)",
+   "pos": [
+    0.165,
+    1.483,
+    0.362
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "active": false,
+   "tag": "Plant",
+   "colliders": [
+    {
+     "type": "CapsuleCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0.07907814,
+      0.00230407715
+     ],
+     "radius": 0.0957183838,
+     "height": 0.933805346,
+     "direction": 1
+    }
+   ]
+  },
+  {
+   "path": "Cacti/Collider (3)",
+   "pos": [
+    0.001,
+    1.115,
+    -0.28
+   ],
+   "rot": [
+    -0.443354368,
+    0,
+    0,
+    0.89634645
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "active": false,
+   "tag": "Plant",
+   "colliders": [
+    {
+     "type": "CapsuleCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0.03615153,
+      0.0239117872
+     ],
+     "radius": 0.128209442,
+     "height": 0.627281964,
+     "direction": 1
+    }
+   ]
+  },
+  {
+   "path": "Cacti/Collider (4)",
+   "pos": [
+    0.108,
+    1.031,
+    0.232
+   ],
+   "rot": [
+    0.332837135,
+    0.198316425,
+    -0.07181758,
+    0.9190932
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "active": false,
+   "tag": "Plant",
+   "colliders": [
+    {
+     "type": "CapsuleCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      1.01035524e-09,
+      -0.031811595,
+      0.0120653287
+     ],
+     "radius": 0.0914633349,
+     "height": 0.623040259,
+     "direction": 1
+    }
+   ]
+  }
+ ],
+ "script_fields": [
+  {
+   "node": "Cacti",
+   "script": "breakablescript.cs",
+   "field": "Gib",
+   "assets": [
+    "res://assets/items/gibs/cacti_gib_prefab/"
+   ]
+  }
+ ],
+ "other_refs": []
+}

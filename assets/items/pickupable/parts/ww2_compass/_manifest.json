@@ -1,0 +1,351 @@
+{
+ "unity_source": "Assets/prefabs/pickupable/parts/WW2Compass.prefab",
+ "format": 2,
+ "note": "Resolved from Unity export. Nodes inside a nested prefab are listed only where they differ from it (\"override\"). Nodes inside a nested model (glb) are listed in full.",
+ "nodes": [
+  {
+   "path": "WW2Compass",
+   "pos": [
+    39.37892,
+    244.02063,
+    69.4464645
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "WW2Compass/ww2compass",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "WW2Compass/ww2compass/kijelzo",
+   "pos": [
+    -2.371234e-10,
+    -8.003445e-11,
+    0.0009934527
+   ],
+   "rot": [
+    -0.7071068,
+    0,
+    0,
+    0.7071067
+   ],
+   "scale": [
+    100,
+    100,
+    100
+   ],
+   "mesh": {
+    "glb": "res://assets/items/pickupable/parts/ww2_compass/ww2compass.glb",
+    "node": "kijelzo",
+    "unity_name": "kijelzo",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/items/pickupable/parts/ww2_compass/compass.tres"
+   ]
+  },
+  {
+   "path": "WW2Compass/ww2compass/NorthRot",
+   "pos": [
+    0,
+    0,
+    -0.008110046
+   ],
+   "rot": [
+    -0.7071068,
+    0,
+    0,
+    0.7071067
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "WW2Compass/ww2compass/NorthRot/mutato",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    100,
+    99.99997,
+    99.99997
+   ],
+   "mesh": {
+    "glb": "res://assets/items/pickupable/parts/ww2_compass/ww2compass.glb",
+    "node": "mutato",
+    "unity_name": "mutato",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/items/pickupable/parts/ww2_compass/compassmutato.tres"
+   ]
+  },
+  {
+   "path": "WW2Compass/ww2compass/SetRot",
+   "pos": [
+    0,
+    0,
+    -0.007835388
+   ],
+   "rot": [
+    -0.707106769,
+    0.000123381629,
+    -0.000123381629,
+    0.707106769
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "WW2Compass/ww2compass/SetRot/setmutato",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    100,
+    99.99991,
+    99.99991
+   ],
+   "mesh": {
+    "glb": "res://assets/items/pickupable/parts/ww2_compass/ww2compass.glb",
+    "node": "setmutato",
+    "unity_name": "setmutato",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/items/pickupable/parts/ww2_compass/compasscursor.tres"
+   ]
+  },
+  {
+   "path": "WW2Compass/ww2compass/tok",
+   "pos": [
+    3.08260439e-09,
+    1.04044806e-09,
+    0.00501143839
+   ],
+   "rot": [
+    -0.7071068,
+    0,
+    0,
+    0.7071067
+   ],
+   "scale": [
+    100,
+    100,
+    100
+   ],
+   "mesh": {
+    "glb": "res://assets/items/pickupable/parts/ww2_compass/ww2compass.glb",
+    "node": "tok",
+    "unity_name": "tok",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/darkmetal0_new.tres"
+   ]
+  },
+  {
+   "path": "WW2Compass/Collider",
+   "pos": [
+    0,
+    0,
+    0.0129
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Metal",
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      0.07,
+      0.07,
+      0.049
+     ]
+    }
+   ]
+  },
+  {
+   "path": "WW2Compass/SetTarget",
+   "pos": [
+    -0.0277,
+    -0.0277,
+    -0.00772
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "layer": "ray",
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0.00245323218,
+      0.00251617469,
+      0
+     ],
+     "size": [
+      0.0299064629,
+      0.0300323479,
+      0.025
+     ]
+    }
+   ]
+  },
+  {
+   "path": "WW2Compass/SetTarget/Cylinder",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0.7071068,
+    0,
+    0,
+    0.7071068
+   ],
+   "scale": [
+    0.012,
+    0.004,
+    0.012
+   ],
+   "mesh": {
+    "builtin": "Cylinder"
+   },
+   "materials": [
+    "res://assets/shared/materials/pedal.tres"
+   ],
+   "cast_shadows": "Off"
+  }
+ ],
+ "script_fields": [
+  {
+   "node": "WW2Compass",
+   "script": "pickupable.cs",
+   "field": "invImg",
+   "assets": [
+    "res://assets/items/pickupable/parts/_shared/dashboardcar03.png"
+   ]
+  },
+  {
+   "node": "WW2Compass",
+   "script": "pickupable.cs",
+   "field": "collideSound",
+   "assets": [
+    "res://assets/shared/sounds/collide06.ogg"
+   ]
+  },
+  {
+   "node": "WW2Compass/ww2compass/SetRot",
+   "script": "forgoszamlap.cs",
+   "field": "szamok",
+   "assets": [
+    "res://assets/items/pickupable/parts/ww2_compass/compasscursor.tres",
+    "res://assets/items/pickupable/parts/ww2_compass/compasscursor.tres"
+   ]
+  },
+  {
+   "node": "WW2Compass/SetTarget",
+   "script": "usablescript.cs",
+   "field": "img",
+   "assets": [
+    "res://assets/shared/textures/radio_volume.png"
+   ]
+  },
+  {
+   "node": "WW2Compass/ww2compass/NorthRot",
+   "script": "mutatoscript.cs",
+   "field": "OffM",
+   "assets": [
+    "res://assets/shared/materials/mutato_white.tres"
+   ]
+  },
+  {
+   "node": "WW2Compass/ww2compass/NorthRot",
+   "script": "mutatoscript.cs",
+   "field": "OnM",
+   "assets": [
+    "res://assets/shared/materials/mutato_white_on.tres"
+   ]
+  }
+ ],
+ "other_refs": []
+}

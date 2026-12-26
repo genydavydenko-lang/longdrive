@@ -1,0 +1,5502 @@
+{
+ "unity_source": "Assets/prefabs/buildings/towers/Cabin.prefab",
+ "format": 2,
+ "note": "Resolved from Unity export. Nodes inside a nested prefab are listed only where they differ from it (\"override\"). Nodes inside a nested model (glb) are listed in full.",
+ "nodes": [
+  {
+   "path": "Cabin",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/1Underground",
+   "pos": [
+    0.900000155,
+    0,
+    0.2599998
+   ],
+   "rot": [
+    0,
+    -0.7071067,
+    0,
+    0.707106948
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "instance_of": "res://assets/items/buildings/buildings_road_desert/1_underground/"
+  },
+  {
+   "path": "Cabin/Interior (2)",
+   "pos": [
+    4.740001,
+    1.44,
+    4.30999947
+   ],
+   "rot": [
+    0,
+    0.707106948,
+    0,
+    0.7071067
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "layer": "interior",
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": true,
+     "center": [
+      4.040078,
+      -0.240050912,
+      0.150077343
+     ],
+     "size": [
+      3.493649,
+      2.492058,
+      3.38824844
+     ]
+    }
+   ]
+  },
+  {
+   "path": "Cabin/Interior (1)",
+   "pos": [
+    -1.91999936,
+    1.44,
+    4.310001
+   ],
+   "rot": [
+    0,
+    0.707106948,
+    0,
+    0.7071067
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "layer": "interior",
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": true,
+     "center": [
+      -0.026427269,
+      -0.240050912,
+      3.34519267
+     ],
+     "size": [
+      4.23594,
+      2.492058,
+      2.96868563
+     ]
+    }
+   ]
+  },
+  {
+   "path": "Cabin/Interior",
+   "pos": [
+    -1.92000031,
+    2.08,
+    0.250000358
+   ],
+   "rot": [
+    0,
+    0.707106948,
+    0,
+    0.7071067
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "layer": "interior",
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": true,
+     "center": [
+      0.0416562557,
+      -0.336502671,
+      1.552326
+     ],
+     "size": [
+      3.78204918,
+      3.34310269,
+      6.98561525
+     ]
+    }
+   ]
+  },
+  {
+   "path": "Cabin/Impostor",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    -0.7071067,
+    0,
+    0.707106948
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "mesh": {
+    "unity": "Assets/Impostors/Cabin_Impostor.asset",
+    "unity_name": "Cabin_Impostor"
+   },
+   "materials": [
+    "unity:Assets/Impostors/Cabin_Impostor.asset"
+   ]
+  },
+  {
+   "path": "Cabin/CobWeb (13)",
+   "pos": [
+    3.27200079,
+    2.8281,
+    1.80469978
+   ],
+   "rot": [
+    0,
+    1,
+    0,
+    4.47034779e-07
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Cobweb",
+   "instance_of": "res://assets/items/cob_web/",
+   "colliders": [
+    {
+     "type": "SphereCollider",
+     "enabled": true,
+     "trigger": true,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "radius": 0.12
+    }
+   ]
+  },
+  {
+   "path": "Cabin/CobWeb (12)",
+   "pos": [
+    6.44550133,
+    2.321,
+    1.79859924
+   ],
+   "rot": [
+    0,
+    0.793353558,
+    0,
+    -0.608761132
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Cobweb",
+   "instance_of": "res://assets/items/cob_web/",
+   "colliders": [
+    {
+     "type": "SphereCollider",
+     "enabled": true,
+     "trigger": true,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "radius": 0.12
+    }
+   ]
+  },
+  {
+   "path": "Cabin/CobWeb (11)",
+   "pos": [
+    6.477701,
+    2.3162,
+    -1.293201
+   ],
+   "rot": [
+    0,
+    1.07288349e-06,
+    0,
+    -1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Cobweb",
+   "instance_of": "res://assets/items/cob_web/",
+   "colliders": [
+    {
+     "type": "SphereCollider",
+     "enabled": true,
+     "trigger": true,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "radius": 0.12
+    }
+   ]
+  },
+  {
+   "path": "Cabin/CobWeb (10)",
+   "pos": [
+    2.68820071,
+    2.844,
+    2.45389986
+   ],
+   "rot": [
+    0,
+    1.07288349e-06,
+    0,
+    -1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Cobweb",
+   "instance_of": "res://assets/items/cob_web/",
+   "colliders": [
+    {
+     "type": "SphereCollider",
+     "enabled": true,
+     "trigger": true,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "radius": 0.12
+    }
+   ]
+  },
+  {
+   "path": "Cabin/CobWeb (9)",
+   "pos": [
+    2.813,
+    3.43,
+    -1.49900079
+   ],
+   "rot": [
+    0,
+    1.07288349e-06,
+    0,
+    -1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Cobweb",
+   "instance_of": "res://assets/items/cob_web/",
+   "colliders": [
+    {
+     "type": "SphereCollider",
+     "enabled": true,
+     "trigger": true,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "radius": 0.12
+    }
+   ]
+  },
+  {
+   "path": "Cabin/CobWeb (8)",
+   "pos": [
+    2.81290054,
+    3.43,
+    1.93899977
+   ],
+   "rot": [
+    0,
+    0.707107246,
+    0,
+    -0.7071064
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Cobweb",
+   "instance_of": "res://assets/items/cob_web/",
+   "colliders": [
+    {
+     "type": "SphereCollider",
+     "enabled": true,
+     "trigger": true,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "radius": 0.12
+    }
+   ]
+  },
+  {
+   "path": "Cabin/CobWeb (7)",
+   "pos": [
+    2.692001,
+    2.2953,
+    6.30460024
+   ],
+   "rot": [
+    0,
+    0.707107246,
+    0,
+    -0.7071064
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Cobweb",
+   "instance_of": "res://assets/items/cob_web/",
+   "colliders": [
+    {
+     "type": "SphereCollider",
+     "enabled": true,
+     "trigger": true,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "radius": 0.12
+    }
+   ]
+  },
+  {
+   "path": "Cabin/CobWeb (6)",
+   "pos": [
+    0.103200972,
+    2.2999,
+    6.306101
+   ],
+   "rot": [
+    0,
+    1,
+    0,
+    4.768371e-07
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Cobweb",
+   "instance_of": "res://assets/items/cob_web/",
+   "colliders": [
+    {
+     "type": "SphereCollider",
+     "enabled": true,
+     "trigger": true,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "radius": 0.12
+    }
+   ]
+  },
+  {
+   "path": "Cabin/CobWeb (5)",
+   "pos": [
+    0.103900492,
+    2.8242,
+    2.45240021
+   ],
+   "rot": [
+    0,
+    0.707106948,
+    0,
+    0.7071067
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Cobweb",
+   "instance_of": "res://assets/items/cob_web/",
+   "colliders": [
+    {
+     "type": "SphereCollider",
+     "enabled": true,
+     "trigger": true,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "radius": 0.12
+    }
+   ]
+  },
+  {
+   "path": "Cabin/CobWeb (4)",
+   "pos": [
+    2.81600022,
+    5.03,
+    0.214999676
+   ],
+   "rot": [
+    -0.3826831,
+    8.940697e-07,
+    0,
+    -0.923879743
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Cobweb",
+   "instance_of": "res://assets/items/cob_web/",
+   "colliders": [
+    {
+     "type": "SphereCollider",
+     "enabled": true,
+     "trigger": true,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "radius": 0.12
+    }
+   ]
+  },
+  {
+   "path": "Cabin/CobWeb (3)",
+   "pos": [
+    -3.60580039,
+    5.0299,
+    0.214900732
+   ],
+   "rot": [
+    2.5331974e-07,
+    0.9238795,
+    -0.382683635,
+    4.172325e-07
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Cobweb",
+   "instance_of": "res://assets/items/cob_web/",
+   "colliders": [
+    {
+     "type": "SphereCollider",
+     "enabled": true,
+     "trigger": true,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "radius": 0.12
+    }
+   ]
+  },
+  {
+   "path": "Cabin/CobWeb (2)",
+   "pos": [
+    -3.61430025,
+    3.4295,
+    1.936801
+   ],
+   "rot": [
+    0,
+    1,
+    0,
+    4.768371e-07
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Cobweb",
+   "instance_of": "res://assets/items/cob_web/",
+   "colliders": [
+    {
+     "type": "SphereCollider",
+     "enabled": true,
+     "trigger": true,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "radius": 0.12
+    }
+   ]
+  },
+  {
+   "path": "Cabin/CobWeb (1)",
+   "pos": [
+    -3.61430073,
+    3.4295,
+    -1.49769926
+   ],
+   "rot": [
+    0,
+    0.707106948,
+    0,
+    0.7071067
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Cobweb",
+   "instance_of": "res://assets/items/cob_web/",
+   "colliders": [
+    {
+     "type": "SphereCollider",
+     "enabled": true,
+     "trigger": true,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "radius": 0.12
+    }
+   ]
+  },
+  {
+   "path": "Cabin/CobWeb",
+   "pos": [
+    3.27080035,
+    2.8159,
+    -1.29600048
+   ],
+   "rot": [
+    0,
+    0.707106948,
+    0,
+    0.7071067
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Cobweb",
+   "instance_of": "res://assets/items/cob_web/",
+   "colliders": [
+    {
+     "type": "SphereCollider",
+     "enabled": true,
+     "trigger": true,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "radius": 0.12
+    }
+   ]
+  },
+  {
+   "path": "Cabin/Spawn",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    -0.7071067,
+    0,
+    0.707106948
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/BedSpawn",
+   "pos": [
+    0.362554967,
+    2.40727472,
+    3.27239513
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/BedSpawn/GameObject",
+   "pos": [
+    0.71,
+    -1.066,
+    -4.986
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/BedSpawn/GameObject (1)",
+   "pos": [
+    0.826,
+    -1.066,
+    -1.08
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/BedSpawn/GameObject (2)",
+   "pos": [
+    -1.094,
+    -1.066,
+    -1.07999992
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/BedSpawn/GameObject (3)",
+   "pos": [
+    2.212,
+    -2.101,
+    -4.46
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/BedSpawn/GameObject (4)",
+   "pos": [
+    4.524,
+    -2.101,
+    -4.46
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/BedSpawn/GameObject (5)",
+   "pos": [
+    0.74,
+    -2.101,
+    -7.629
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/BedSpawn/GameObject (6)",
+   "pos": [
+    0.107,
+    -2.101,
+    -7.045
+   ],
+   "rot": [
+    0,
+    0.707107067,
+    0,
+    0.707106531
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/BedSpawn/GameObject (7)",
+   "pos": [
+    0.096,
+    -2.101,
+    -9.306
+   ],
+   "rot": [
+    0,
+    0.707107067,
+    0,
+    0.707106531
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/BedSpawn/GameObject (8)",
+   "pos": [
+    -0.36,
+    -2.101,
+    -9.306
+   ],
+   "rot": [
+    0,
+    0.707107067,
+    0,
+    0.707106531
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/BedSpawn/GameObject (9)",
+   "pos": [
+    -0.36,
+    -2.101,
+    -7.005
+   ],
+   "rot": [
+    0,
+    0.707107067,
+    0,
+    0.707106531
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/BedSpawn/GameObject (10)",
+   "pos": [
+    0.74,
+    -2.101,
+    -8.734
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/BoxSpawn",
+   "pos": [
+    1.188555,
+    1.60627472,
+    0.325395226
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/BoxSpawn",
+   "pos": [
+    1.244,
+    3.117,
+    0.324
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/BoxSpawn",
+   "pos": [
+    0.176,
+    1.615,
+    0.324
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/BoxSpawn",
+   "pos": [
+    0.209444955,
+    3.117,
+    0.324
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/BoxSpawn",
+   "pos": [
+    -0.841,
+    1.615,
+    0.324
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/BoxSpawn",
+   "pos": [
+    -0.807555,
+    3.117,
+    0.324
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/BoxSpawn",
+   "pos": [
+    1.188555,
+    2.056,
+    2.458
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/BoxSpawn",
+   "pos": [
+    1.188555,
+    3.187,
+    2.458
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/BoxSpawn",
+   "pos": [
+    -0.788,
+    2.056,
+    2.458
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/BoxSpawn",
+   "pos": [
+    -0.788,
+    3.187,
+    2.458
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/BoxSpawn",
+   "pos": [
+    1.188555,
+    2.178,
+    -2.233
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/DeszkaSpawn",
+   "pos": [
+    1.026,
+    3.677,
+    1.244
+   ],
+   "rot": [
+    0.5,
+    0.5,
+    -0.5,
+    0.5
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/DeszkaSpawn",
+   "pos": [
+    -0.781,
+    3.677,
+    1.244
+   ],
+   "rot": [
+    0.5,
+    0.5,
+    -0.5,
+    0.5
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/DeszkaSpawn",
+   "pos": [
+    0.19,
+    3.731,
+    2.851
+   ],
+   "rot": [
+    0,
+    0.7071064,
+    0,
+    0.707107246
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/DeszkaSpawn",
+   "pos": [
+    0.19,
+    3.731,
+    1.219
+   ],
+   "rot": [
+    0,
+    0.7071064,
+    0,
+    0.707107246
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/DeszkaSpawn",
+   "pos": [
+    0.19,
+    3.731,
+    -0.407
+   ],
+   "rot": [
+    0,
+    0.7071064,
+    0,
+    0.707107246
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/DeszkaSpawn",
+   "pos": [
+    0.19,
+    2.46,
+    3.539
+   ],
+   "rot": [
+    -3.58147616e-07,
+    -0.7481286,
+    0.663553834,
+    -9.834765e-07
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/DeszkaSpawn",
+   "pos": [
+    -1.155,
+    2.46,
+    1.764
+   ],
+   "rot": [
+    -0.469202936,
+    -0.5290069,
+    0.4692037,
+    -0.5290068
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/DeszkaSpawn",
+   "pos": [
+    -1.155,
+    2.46,
+    -1.02
+   ],
+   "rot": [
+    -0.469202936,
+    -0.5290069,
+    0.4692037,
+    -0.5290068
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/DeszkaSpawn",
+   "pos": [
+    3.719,
+    1.279,
+    -2.396
+   ],
+   "rot": [
+    -0.60375756,
+    -1.04481762e-06,
+    1.56061969e-06,
+    -0.797168
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/RaklapSpawn",
+   "pos": [
+    0.37,
+    0.557,
+    4.423
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/RaklapSpawn",
+   "pos": [
+    0.37,
+    0.322,
+    4.484
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/RaklapSpawn",
+   "pos": [
+    2.454,
+    0.666,
+    0.787
+   ],
+   "rot": [
+    0.653165162,
+    0.270468444,
+    -0.2706663,
+    0.6534232
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/RaklapSpawn",
+   "pos": [
+    2.454,
+    1.738,
+    0.787
+   ],
+   "rot": [
+    0.653165162,
+    0.270468444,
+    -0.2706663,
+    0.6534232
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/RaklapSpawn",
+   "pos": [
+    2.213,
+    0.907,
+    2.7
+   ],
+   "rot": [
+    0.43033582,
+    0.560902834,
+    -0.430453748,
+    0.56116724
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/RaklapSpawn",
+   "pos": [
+    0.196,
+    3.985,
+    2.345
+   ],
+   "rot": [
+    4.765996e-05,
+    1,
+    0.000113876536,
+    0.000223562092
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/RaklapSpawn",
+   "pos": [
+    0.196,
+    3.985,
+    0.478
+   ],
+   "rot": [
+    4.765996e-05,
+    1,
+    0.000113876536,
+    0.000223562092
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/SpawnGasInOilCan",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/SpawnGasInOilCan/GameObject",
+   "pos": [
+    1.473,
+    1.3526,
+    -0.3979
+   ],
+   "rot": [
+    0,
+    -0.7071501,
+    0,
+    0.707063437
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/SpawnGasInOilCan/GameObject (1)",
+   "pos": [
+    1.473,
+    1.186,
+    -1.343
+   ],
+   "rot": [
+    -0.4999686,
+    -0.5000314,
+    0.5000299,
+    0.499970049
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/SpawnGasInOilCan/GameObject (2)",
+   "pos": [
+    1.473,
+    1.186,
+    -2.332
+   ],
+   "rot": [
+    -0.4999686,
+    -0.5000314,
+    0.5000299,
+    0.499970049
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/SpawnGasInOilCan/GameObject (3)",
+   "pos": [
+    -0.097,
+    1.1532,
+    -2.332
+   ],
+   "rot": [
+    -0.4999686,
+    -0.5000314,
+    0.5000299,
+    0.499970049
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/SpawnGasInOilCan/GameObject (4)",
+   "pos": [
+    -1.256,
+    1.36,
+    -2.676
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/SpawnGasInOilCan/GameObject (5)",
+   "pos": [
+    -1.256,
+    1.36,
+    -2.113
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/SpawnGasInOilCan/GameObject (6)",
+   "pos": [
+    -1.03,
+    2.185,
+    -2.113
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/SpawnGasInOilCan/GameObject (7)",
+   "pos": [
+    -1.712,
+    3.493,
+    -2.113
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/SpawnGasInOilCan/GameObject (8)",
+   "pos": [
+    -1.712,
+    3.493,
+    0.255
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/SpawnGasInOilCan/GameObject (9)",
+   "pos": [
+    -1.712,
+    3.493,
+    3.519
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/SpawnGasInOilCan/GameObject (10)",
+   "pos": [
+    -1.176,
+    6.3826,
+    -2.5637
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/SpawnGasInOilCan/GameObject (11)",
+   "pos": [
+    0.222,
+    4.392,
+    -3.072
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/SpawnGasInOilCan/GameObject (12)",
+   "pos": [
+    0.222,
+    4.392,
+    3.8815
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/SpawnGasInOilCan/GameObject (13)",
+   "pos": [
+    2.178,
+    3.017,
+    0.336
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/SpawnGasInOilCan/GameObject (14)",
+   "pos": [
+    3.756,
+    2.778,
+    0.336
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/SpawnGasInOilCan/GameObject (15)",
+   "pos": [
+    5.111,
+    2.455,
+    0.3091
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/SpawnGasInOilCan/GameObject (16)",
+   "pos": [
+    3.87,
+    3.316,
+    -1.41
+   ],
+   "rot": [
+    0,
+    0,
+    0.595701456,
+    0.803205967
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/SpawnGasInOilCan/GameObject (17)",
+   "pos": [
+    0.266,
+    3.316,
+    -4.645
+   ],
+   "rot": [
+    0.366719544,
+    0.49446106,
+    0.46944344,
+    0.6329676
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/SpawnGasInOilCan/GameObject (18)",
+   "pos": [
+    0.977,
+    0.578,
+    -3.991
+   ],
+   "rot": [
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/SpawnGasInOilCan/GameObject (19)",
+   "pos": [
+    0.977,
+    0.578,
+    -4.909
+   ],
+   "rot": [
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/SpawnGasInOilCan/GameObject (20)",
+   "pos": [
+    0.977,
+    0.578,
+    -5.98
+   ],
+   "rot": [
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/SpawnGasInOilCan/GameObject (21)",
+   "pos": [
+    -0.134,
+    0.578,
+    -5.98
+   ],
+   "rot": [
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/SpawnGasInOilCan/GameObject (22)",
+   "pos": [
+    -0.94,
+    0.578,
+    -5.98
+   ],
+   "rot": [
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/SpawnGasInOilCan/GameObject (23)",
+   "pos": [
+    -0.94,
+    0.578,
+    -3.691
+   ],
+   "rot": [
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/SpawnGasInOilCan/GameObject (24)",
+   "pos": [
+    -0.066,
+    0.578,
+    -3.691
+   ],
+   "rot": [
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/SpawnGasInOilCan/GameObject (25)",
+   "pos": [
+    -0.918,
+    0.166,
+    -3.691
+   ],
+   "rot": [
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/SpawnGasInOilCan/GameObject (26)",
+   "pos": [
+    0.145,
+    0.166,
+    -3.691
+   ],
+   "rot": [
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/SpawnGasInOilCan/GameObject (27)",
+   "pos": [
+    0.9007,
+    0.166,
+    -3.691
+   ],
+   "rot": [
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/SpawnGasInOilCan/GameObject (28)",
+   "pos": [
+    0.9007,
+    0.166,
+    -5.001
+   ],
+   "rot": [
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/SpawnGasInOilCan/GameObject (29)",
+   "pos": [
+    0.9007,
+    0.166,
+    -5.914
+   ],
+   "rot": [
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/SpawnGasInOilCan/GameObject (30)",
+   "pos": [
+    -0.143,
+    0.166,
+    -5.914
+   ],
+   "rot": [
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/SpawnGasInOilCan/GameObject (31)",
+   "pos": [
+    -0.812,
+    0.166,
+    -5.914
+   ],
+   "rot": [
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/SpawnGasInOilCan/GameObject (32)",
+   "pos": [
+    2.496,
+    0.166,
+    -2.061
+   ],
+   "rot": [
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/SpawnGasInOilCan/GameObject (33)",
+   "pos": [
+    2.496,
+    0.166,
+    -0.412
+   ],
+   "rot": [
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/SpawnGasInOilCan/GameObject (34)",
+   "pos": [
+    2.496,
+    0.58,
+    -1.236
+   ],
+   "rot": [
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/SpawnGasInOilCan/GameObject (35)",
+   "pos": [
+    4.905,
+    0.58,
+    -1.236
+   ],
+   "rot": [
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/SpawnGasInOilCan/GameObject (36)",
+   "pos": [
+    4.905,
+    0.1887,
+    -0.575
+   ],
+   "rot": [
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/SpawnGasInOilCan/GameObject (37)",
+   "pos": [
+    4.905,
+    0.1887,
+    -1.773
+   ],
+   "rot": [
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/SpawnGasInOilCan/GameObject (38)",
+   "pos": [
+    3.749,
+    0.261,
+    -0.071
+   ],
+   "rot": [
+    2.132356e-05,
+    0.7071068,
+    2.132356e-05,
+    0.7071068
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/SpawnGasInOilCan/GameObject (39)",
+   "pos": [
+    4.995,
+    0.261,
+    -2.54
+   ],
+   "rot": [
+    2.132356e-05,
+    0.7071068,
+    2.132356e-05,
+    0.7071068
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/SpawnGasInOilCan/GameObject (40)",
+   "pos": [
+    2.386,
+    0.261,
+    -2.637
+   ],
+   "rot": [
+    2.132356e-05,
+    0.7071068,
+    2.132356e-05,
+    0.7071068
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/SpawnGasInOilCan/GameObject (41)",
+   "pos": [
+    1.871,
+    1.423,
+    -1.3249
+   ],
+   "rot": [
+    2.132356e-05,
+    0.7071068,
+    2.132356e-05,
+    0.7071068
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/SpawnGasInOilCan/GameObject (42)",
+   "pos": [
+    1.871,
+    1.423,
+    -0.9913
+   ],
+   "rot": [
+    2.132356e-05,
+    0.7071068,
+    2.132356e-05,
+    0.7071068
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/SpawnGasInOilCan/GameObject (43)",
+   "pos": [
+    2.171,
+    2.12,
+    0.437
+   ],
+   "rot": [
+    2.132356e-05,
+    0.7071068,
+    2.132356e-05,
+    0.7071068
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/SpawnGasInOilCan/GameObject (44)",
+   "pos": [
+    -0.4102,
+    4.1433,
+    0.1386
+   ],
+   "rot": [
+    0,
+    0,
+    -0.70700103,
+    0.707212567
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/SpawnGasInOilCan/GameObject (45)",
+   "pos": [
+    -0.4102,
+    4.1433,
+    0.749
+   ],
+   "rot": [
+    0,
+    0,
+    -0.70700103,
+    0.707212567
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/SpawnGasInOilCan/GameObject (46)",
+   "pos": [
+    -0.4102,
+    4.1433,
+    1.969
+   ],
+   "rot": [
+    0,
+    0,
+    -0.70700103,
+    0.707212567
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/SpawnGasInOilCan/GameObject (47)",
+   "pos": [
+    -0.4102,
+    4.1433,
+    2.287
+   ],
+   "rot": [
+    0,
+    0,
+    -0.70700103,
+    0.707212567
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/SpawnGasInOilCan/GameObject (48)",
+   "pos": [
+    0.892999947,
+    4.154,
+    0.1386
+   ],
+   "rot": [
+    0,
+    0,
+    -0.70700103,
+    0.707212567
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/SpawnGasInOilCan/GameObject (49)",
+   "pos": [
+    0.893,
+    4.154,
+    0.749
+   ],
+   "rot": [
+    0,
+    0,
+    -0.70700103,
+    0.707212567
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/SpawnGasInOilCan/GameObject (50)",
+   "pos": [
+    0.892999947,
+    4.154,
+    1.969
+   ],
+   "rot": [
+    0,
+    0,
+    -0.70700103,
+    0.707212567
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/SpawnGasInOilCan/GameObject (51)",
+   "pos": [
+    0.892999947,
+    4.154,
+    2.287
+   ],
+   "rot": [
+    0,
+    0,
+    -0.70700103,
+    0.707212567
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/SpawnGasInOilCan/GameObject (52)",
+   "pos": [
+    0.966,
+    0.833,
+    4.088
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/SpawnGasInOilCan/GameObject (53)",
+   "pos": [
+    0.325,
+    0.833,
+    4.088
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/SpawnGasInOilCan/GameObject (54)",
+   "pos": [
+    -0.25,
+    0.833,
+    4.088
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/BucketSpawn",
+   "pos": [
+    1.18551767,
+    0.800510168,
+    -0.206789985
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/BucketSpawn/GameObject",
+   "pos": [
+    -0.196,
+    0.599,
+    4.427
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/BucketSpawn/GameObject (1)",
+   "pos": [
+    -1.628,
+    0.599,
+    4.427
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/BucketSpawn/GameObject (2)",
+   "pos": [
+    0.925,
+    0.599,
+    -3.166
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/BucketSpawn/GameObject (3)",
+   "pos": [
+    4.068,
+    0.599,
+    -3.166
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/BucketSpawn/GameObject (4)",
+   "pos": [
+    -3.222,
+    0.599,
+    -5.818
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/BucketSpawn/GameObject (5)",
+   "pos": [
+    -3.188,
+    0.599,
+    -4.453
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/BucketSpawn/GameObject (6)",
+   "pos": [
+    -1.872,
+    -0.507,
+    -4.631
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/BucketSpawn/GameObject (7)",
+   "pos": [
+    2.196,
+    -0.507,
+    -1.564
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/BucketSpawn/GameObject (8)",
+   "pos": [
+    2.451,
+    -0.507,
+    -0.324
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/BucketSpawn/GameObject (9)",
+   "pos": [
+    -1.489,
+    3.523,
+    2.76
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/tvSpawn",
+   "pos": [
+    1.18551767,
+    0.800510168,
+    -0.206789985
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/tvSpawn/GameObject",
+   "pos": [
+    4.387,
+    0.599,
+    -1.275
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/tvSpawn/GameObject (1)",
+   "pos": [
+    -1.628,
+    2.99,
+    -3.81
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/tvSpawn/GameObject (2)",
+   "pos": [
+    -0.005,
+    0.599,
+    -3.892
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/tvSpawn/GameObject (3)",
+   "pos": [
+    4.068,
+    3.129,
+    -1.799
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/tvSpawn/GameObject (4)",
+   "pos": [
+    -0.857,
+    0.599,
+    -5.818
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/tvSpawn/GameObject (5)",
+   "pos": [
+    -2.539,
+    6.144,
+    -2.158
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/tvSpawn/GameObject (6)",
+   "pos": [
+    -1.872,
+    -0.257,
+    -4.631
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/tvSpawn/GameObject (7)",
+   "pos": [
+    2.062,
+    0.088,
+    -1.075
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/tvSpawn/GameObject (8)",
+   "pos": [
+    3.475,
+    0.198,
+    -0.525
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/tvSpawn/GameObject (9)",
+   "pos": [
+    -1.2097,
+    3.523,
+    1.7005
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/bigDoorSpawn",
+   "pos": [
+    0.352594376,
+    2.27,
+    6.8
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/bigDoorSpawn/fedelPos",
+   "pos": [
+    0.39,
+    -0.141,
+    -2.664
+   ],
+   "rot": [
+    -0.05391531,
+    0,
+    0,
+    0.9985456
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/bigDoorSpawn/fedelPos (1)",
+   "pos": [
+    0.388,
+    -0.163,
+    -3.162
+   ],
+   "rot": [
+    0.03314369,
+    0,
+    0,
+    0.9994506
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/bigDoorSpawn/fedelPos (2)",
+   "pos": [
+    4.968,
+    -1.371,
+    -9.542
+   ],
+   "rot": [
+    -0.02599769,
+    0,
+    0,
+    0.999662042
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/bigDoorSpawn/fedelPos (3)",
+   "pos": [
+    -1.646,
+    -1.167,
+    -12.554
+   ],
+   "rot": [
+    -0.0282331165,
+    0.706542969,
+    0.0282331165,
+    0.706542969
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/bigDoorSpawn/fedelPos (4)",
+   "pos": [
+    2.671,
+    -0.832,
+    -6.249
+   ],
+   "rot": [
+    -0.04231954,
+    0.397117257,
+    -0.0102461791,
+    0.9167344
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/bigDoorSpawn/fedelPos (5)",
+   "pos": [
+    -1.4,
+    2.89,
+    -5.53
+   ],
+   "rot": [
+    -0.240480587,
+    -0.6931406,
+    -0.3035649,
+    0.607925653
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/bigDoorSpawn/fedelPos (6)",
+   "pos": [
+    2.226,
+    1.85,
+    -8.548
+   ],
+   "rot": [
+    -0.2839085,
+    0.6476067,
+    0.283909321,
+    0.6476087
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/bigDoorSpawn/fedelPos (7)",
+   "pos": [
+    1.27,
+    1.87,
+    -11.59
+   ],
+   "rot": [
+    0.323208272,
+    0,
+    0,
+    0.9463279
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/bigDoorSpawn/fedelPos (8)",
+   "pos": [
+    0.14,
+    -0.56,
+    -1.9
+   ],
+   "rot": [
+    -0.4752691,
+    0.172096565,
+    0.09537806,
+    0.8575576
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/bigDoorSpawn/fedelPos (9)",
+   "pos": [
+    1.459,
+    -0.158,
+    -8.392
+   ],
+   "rot": [
+    0.0564259663,
+    0.704851866,
+    -0.0564259663,
+    0.704851866
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/bigfirearmSpawn",
+   "pos": [
+    1.18551779,
+    0.800510168,
+    -0.20678997
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/bigfirearmSpawn/GameObject",
+   "pos": [
+    -0.993,
+    3.519,
+    1.031
+   ],
+   "rot": [
+    0,
+    0,
+    0.662858963,
+    0.748744369
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/bigfirearmSpawn/GameObject (1)",
+   "pos": [
+    -1.708,
+    0.748,
+    -2.601
+   ],
+   "rot": [
+    0,
+    -0.707106769,
+    0,
+    0.7071068
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/bigfirearmSpawn/GameObject (2)",
+   "pos": [
+    5.154,
+    -0.204,
+    -2.511
+   ],
+   "rot": [
+    -0.283205926,
+    0.7219975,
+    0.5472194,
+    0.314745784
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/bigfirearmSpawn/GameObject (3)",
+   "pos": [
+    -0.104,
+    -0.627,
+    -3.457
+   ],
+   "rot": [
+    0.383280128,
+    -0.3638462,
+    -0.5810137,
+    0.618979335
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/bigfirearmSpawn/GameObject (4)",
+   "pos": [
+    -0.4244,
+    -0.685,
+    -5.565
+   ],
+   "rot": [
+    -0.183012366,
+    0.1830124,
+    -0.6830128,
+    0.683012843
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/bigfirearmSpawn/GameObject (5)",
+   "pos": [
+    -3.236,
+    2.632,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/bigfirearmSpawn/GameObject (6)",
+   "pos": [
+    -3.195,
+    2.512,
+    3.666
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/bigfirearmSpawn/GameObject (7)",
+   "pos": [
+    -2.948,
+    1.863,
+    -4.891
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/bigfirearmSpawn/GameObject (8)",
+   "pos": [
+    -1.894,
+    3.921,
+    -2.252
+   ],
+   "rot": [
+    0,
+    0,
+    -0.4482919,
+    0.8938872
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/bigfirearmSpawn/GameObject (9)",
+   "pos": [
+    1.165,
+    2.462,
+    -1.055
+   ],
+   "rot": [
+    0,
+    0,
+    -0.344281822,
+    0.9388664
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/SpawnFridge",
+   "pos": [
+    0.36,
+    2.86,
+    0.71
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/SpawnFridge/FridgePos",
+   "pos": [
+    0.45,
+    -0.712,
+    -1.005
+   ],
+   "rot": [
+    0,
+    0.707105756,
+    0,
+    0.707107842
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/SpawnFridge/FridgePos (1)",
+   "pos": [
+    0.366,
+    -0.084,
+    0.889
+   ],
+   "rot": [
+    0,
+    0.707105756,
+    0,
+    0.707107842
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/SpawnFridge/FridgePos (2)",
+   "pos": [
+    -0.894,
+    0,
+    0.74
+   ],
+   "rot": [
+    0,
+    0.7071099,
+    0,
+    -0.7071037
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/SpawnFridge/FridgePos (3)",
+   "pos": [
+    -0.157,
+    -0.637,
+    2.154
+   ],
+   "rot": [
+    0,
+    1,
+    0,
+    2.84612156e-06
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Spawn/SpawnFridge/FridgePos (4)",
+   "pos": [
+    -0.163,
+    1.607,
+    1.95
+   ],
+   "rot": [
+    0.707105756,
+    0,
+    0,
+    0.707107842
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cabin/Cylinder",
+   "pos": [
+    0,
+    2000,
+    0
+   ],
+   "rot": [
+    0,
+    -0.7071067,
+    0,
+    0.707106948
+   ],
+   "scale": [
+    500,
+    1000,
+    500
+   ],
+   "active": false,
+   "mesh": {
+    "builtin": "Cylinder"
+   },
+   "materials": [
+    "unity:Resources/unity_builtin_extra"
+   ],
+   "cast_shadows": "Off"
+  },
+  {
+   "path": "Cabin/ReflectionProbe",
+   "pos": [
+    0.220000088,
+    2.539,
+    0.32
+   ],
+   "rot": [
+    0,
+    -0.7071067,
+    0,
+    0.707106948
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "instance_of": "res://assets/items/reflection_probe/"
+  },
+  {
+   "path": "Cabin/Cube (2)",
+   "pos": [
+    -3.86330032,
+    2.2426,
+    1.47500086
+   ],
+   "rot": [
+    0,
+    -0.7071067,
+    0,
+    0.707106948
+   ],
+   "scale": [
+    0.858578146,
+    1.7628,
+    0.0115201287
+   ],
+   "mesh": {
+    "builtin": "Cube"
+   },
+   "materials": [
+    "res://assets/shared/materials/glass.tres"
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      1,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "path": "Cabin/Cube (1)",
+   "pos": [
+    -3.85684061,
+    2.2426,
+    -1.06899929
+   ],
+   "rot": [
+    0,
+    -0.7071067,
+    0,
+    0.707106948
+   ],
+   "scale": [
+    0.795284569,
+    1.7628,
+    0.015653858
+   ],
+   "mesh": {
+    "builtin": "Cube"
+   },
+   "materials": [
+    "res://assets/shared/materials/glass.tres"
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      1,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "path": "Cabin/Cube",
+   "pos": [
+    -0.486800432,
+    2.2426,
+    -1.67900014
+   ],
+   "rot": [
+    0,
+    -0.7071067,
+    0,
+    0.707106948
+   ],
+   "scale": [
+    0.008159072,
+    1.7628,
+    4.0645
+   ],
+   "mesh": {
+    "builtin": "Cube"
+   },
+   "materials": [
+    "res://assets/shared/materials/glass.tres"
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      1,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "path": "Cabin/HelpPos",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    1,
+    0,
+    -2.08616228e-07
+   ],
+   "scale": [
+    20,
+    0.099999994,
+    20
+   ],
+   "mesh": {
+    "builtin": "Sphere"
+   },
+   "materials": [
+    "unity:Resources/unity_builtin_extra"
+   ]
+  },
+  {
+   "path": "Cabin/RegiSparhelt",
+   "pos": [
+    2.15600014,
+    1.5075,
+    -0.452000618
+   ],
+   "rot": [
+    0,
+    -0.00159054971,
+    0,
+    0.9999988
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Metal",
+   "instance_of": "res://assets/items/buildings/_shared/sparhelt.glb",
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0.1603849,
+      0.07871926,
+      -0.03457394
+     ],
+     "size": [
+      0.771772,
+      0.779516935,
+      1.36152291
+     ]
+    }
+   ]
+  },
+  {
+   "path": "Cabin/RegiSparhelt/Black",
+   "pos": [
+    -0.2211569,
+    -0.0343904644,
+    -0.0509315953
+   ],
+   "rot": [
+    1,
+    0,
+    0,
+    -7.54979e-08
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "inside_instance": "Cabin/RegiSparhelt",
+   "mesh": {
+    "glb": "res://assets/items/buildings/_shared/sparhelt.glb",
+    "node": "Black",
+    "unity_name": "Black",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/darkmetal0_new.tres"
+   ]
+  },
+  {
+   "path": "Cabin/RegiSparhelt/Feher",
+   "pos": [
+    -0.2211569,
+    -0.0343904644,
+    -0.0509315953
+   ],
+   "rot": [
+    1,
+    0,
+    0,
+    -7.54979e-08
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "inside_instance": "Cabin/RegiSparhelt",
+   "mesh": {
+    "glb": "res://assets/items/buildings/_shared/sparhelt.glb",
+    "node": "Feher",
+    "unity_name": "Feher",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/items/buildings/_shared/feherwhite.tres"
+   ]
+  },
+  {
+   "path": "Cabin/RegiSparhelt/Metal",
+   "pos": [
+    -0.2211569,
+    -0.0343904644,
+    -0.0509315953
+   ],
+   "rot": [
+    1,
+    0,
+    0,
+    -7.54979e-08
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "inside_instance": "Cabin/RegiSparhelt",
+   "mesh": {
+    "glb": "res://assets/items/buildings/_shared/sparhelt.glb",
+    "node": "Metal",
+    "unity_name": "Metal",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/fem2.tres"
+   ]
+  },
+  {
+   "path": "Cabin/Cabin (1)",
+   "pos": [
+    -0.400000036,
+    1.939,
+    0.220000058
+   ],
+   "rot": [
+    0,
+    -0.7071067,
+    0,
+    0.707106948
+   ],
+   "scale": [
+    1.78,
+    1.5,
+    1.50000012
+   ],
+   "instance_of": "res://assets/items/buildings/_shared/cabin.glb"
+  },
+  {
+   "path": "Cabin/Cabin (1)/building3",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Wood",
+   "inside_instance": "Cabin/Cabin (1)",
+   "mesh": {
+    "glb": "res://assets/items/buildings/_shared/cabin.glb",
+    "node": "building3",
+    "unity_name": "building3",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/items/buildings/towers/cabin/wood_boards.tres"
+   ],
+   "colliders": [
+    {
+     "type": "MeshCollider",
+     "enabled": true,
+     "trigger": false,
+     "convex": false,
+     "mesh": {
+      "glb": "res://assets/items/buildings/_shared/cabin.glb",
+      "node": "building3",
+      "unity_name": "building3",
+      "match": "exact",
+      "submeshes": 1
+     }
+    }
+   ]
+  },
+  {
+   "path": "Cabin/Cabin (1)/eresz2.001",
+   "pos": [
+    -1.24408484,
+    0.1593393,
+    -2.12226248
+   ],
+   "rot": [
+    0,
+    0.701636255,
+    0,
+    0.7125353
+   ],
+   "scale": [
+    0.99999994,
+    1,
+    0.99999994
+   ],
+   "tag": "Metal",
+   "inside_instance": "Cabin/Cabin (1)",
+   "mesh": {
+    "glb": "res://assets/items/buildings/_shared/cabin.glb",
+    "node": "eresz2_001",
+    "unity_name": "eresz2.001",
+    "match": "normalized",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/metal2_middle.tres"
+   ],
+   "colliders": [
+    {
+     "type": "MeshCollider",
+     "enabled": true,
+     "trigger": false,
+     "convex": false,
+     "mesh": {
+      "glb": "res://assets/items/buildings/_shared/cabin.glb",
+      "node": "eresz2_001",
+      "unity_name": "eresz2.001",
+      "match": "normalized",
+      "submeshes": 1
+     }
+    }
+   ]
+  },
+  {
+   "path": "Cabin/Cabin (1)/kémény",
+   "pos": [
+    -0.66,
+    2.80371571,
+    -1.97
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Metal",
+   "inside_instance": "Cabin/Cabin (1)",
+   "mesh": {
+    "glb": "res://assets/items/buildings/_shared/cabin.glb",
+    "node": "kémény",
+    "unity_name": "kémény",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/fem2.tres"
+   ],
+   "colliders": [
+    {
+     "type": "MeshCollider",
+     "enabled": true,
+     "trigger": false,
+     "convex": false,
+     "mesh": {
+      "glb": "res://assets/items/buildings/_shared/cabin.glb",
+      "node": "kémény",
+      "unity_name": "kémény",
+      "match": "exact",
+      "submeshes": 1
+     }
+    }
+   ]
+  },
+  {
+   "path": "Cabin/Cabin (1)/roof1",
+   "pos": [
+    0,
+    0.03140156,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "inside_instance": "Cabin/Cabin (1)",
+   "mesh": {
+    "glb": "res://assets/items/buildings/_shared/cabin.glb",
+    "node": "roof1",
+    "unity_name": "roof1",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/items/buildings/_shared/house_roof.tres"
+   ],
+   "colliders": [
+    {
+     "type": "MeshCollider",
+     "enabled": true,
+     "trigger": false,
+     "convex": false,
+     "mesh": {
+      "glb": "res://assets/items/buildings/_shared/cabin.glb",
+      "node": "roof1",
+      "unity_name": "roof1",
+      "match": "exact",
+      "submeshes": 1
+     }
+    }
+   ]
+  },
+  {
+   "path": "Cabin/Cabin (1)/wood",
+   "pos": [
+    -1.06796122,
+    0.218758136,
+    -0.8153453
+   ],
+   "rot": [
+    0,
+    -0.707106769,
+    0,
+    0.7071068
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Wood",
+   "inside_instance": "Cabin/Cabin (1)",
+   "mesh": {
+    "glb": "res://assets/items/buildings/_shared/cabin.glb",
+    "node": "wood",
+    "unity_name": "wood",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/fawoodvillanyoszlop.tres"
+   ],
+   "colliders": [
+    {
+     "type": "MeshCollider",
+     "enabled": true,
+     "trigger": false,
+     "convex": false,
+     "mesh": {
+      "glb": "res://assets/items/buildings/_shared/cabin.glb",
+      "node": "wood",
+      "unity_name": "wood",
+      "match": "exact",
+      "submeshes": 1
+     }
+    }
+   ]
+  },
+  {
+   "path": "Cabin/ObjRemoveQuad",
+   "pos": [
+    1.3313,
+    0,
+    0.1161
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    585.6621,
+    100,
+    232.175186
+   ],
+   "active": false,
+   "instance_of": "res://assets/items/obj_remove_quad/",
+   "mesh": {
+    "glb": "res://assets/shared/meshes/luk.glb",
+    "node": "Plane",
+    "unity_name": "Plane",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "unity:Resources/unity_builtin_extra"
+   ]
+  },
+  {
+   "path": "Cabin/ObjRemoveQuad (1)",
+   "pos": [
+    1.265,
+    0,
+    4.51
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    181.1453,
+    100,
+    232.175186
+   ],
+   "active": false,
+   "instance_of": "res://assets/items/obj_remove_quad/",
+   "mesh": {
+    "glb": "res://assets/shared/meshes/luk.glb",
+    "node": "Plane",
+    "unity_name": "Plane",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "unity:Resources/unity_builtin_extra"
+   ]
+  },
+  {
+   "path": "Cabin/RandomBatSmall",
+   "pos": [
+    0,
+    10,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "instance_of": "res://assets/items/buildings/random_bat_small/"
+  }
+ ],
+ "script_fields": [
+  {
+   "node": "Cabin/Spawn/SpawnGasInOilCan/GameObject (36)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/oil_can/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/SpawnGasInOilCan/GameObject (20)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/oil_can/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/BoxSpawn",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/box/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/BoxSpawn",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/box/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/RaklapSpawn",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/raklap/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/RaklapSpawn",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/raklap/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/BucketSpawn",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/vodor/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/tvSpawn/GameObject",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/lights/ujtv/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/SpawnGasInOilCan/GameObject (8)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/oil_can/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/SpawnGasInOilCan/GameObject (45)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/oil_can/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/tvSpawn/GameObject (5)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/lights/ujtv/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/SpawnGasInOilCan/GameObject (30)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/oil_can/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/bigfirearmSpawn/GameObject (3)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/firearm/geppityu/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/SpawnFridge/FridgePos (3)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/bigger/fridge/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/BoxSpawn",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/box/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/BoxSpawn",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/box/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/SpawnGasInOilCan/GameObject (14)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/oil_can/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/SpawnGasInOilCan/GameObject (9)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/oil_can/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/SpawnFridge/FridgePos (2)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/bigger/fridge/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/RaklapSpawn",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/raklap/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/RaklapSpawn",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/raklap/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/SpawnGasInOilCan/GameObject (33)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/oil_can/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/SpawnGasInOilCan/GameObject (1)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/oil_can/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/DeszkaSpawn",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/deszka_hosszu/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/DeszkaSpawn",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/deszka_hosszu/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/DeszkaSpawn",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/deszka/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/DeszkaSpawn",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/deszka/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/SpawnGasInOilCan/GameObject (7)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/oil_can/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/DeszkaSpawn",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/deszka/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/DeszkaSpawn",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/deszka/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/BucketSpawn/GameObject (9)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/vodor/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/SpawnGasInOilCan/GameObject (46)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/oil_can/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/SpawnGasInOilCan/GameObject (51)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/oil_can/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/bigDoorSpawn/fedelPos (3)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/parts/bus02/rear_door/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/bigDoorSpawn/fedelPos (4)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/parts/bus02/rear_door/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/bigDoorSpawn/fedelPos (6)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/parts/bus02/rear_door/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/BoxSpawn",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/box/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/BoxSpawn",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/box/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/SpawnGasInOilCan/GameObject (38)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/oil_can/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/bigDoorSpawn/fedelPos",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/parts/bus02/rear_door/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/BucketSpawn/GameObject (5)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/vodor/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/BucketSpawn/GameObject (8)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/vodor/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/BedSpawn/GameObject (6)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/bigger/bed/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/bigfirearmSpawn/GameObject (5)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/firearm/geppityu/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/SpawnGasInOilCan/GameObject (19)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/oil_can/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/SpawnGasInOilCan/GameObject (27)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/oil_can/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/RaklapSpawn",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/raklap/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/RaklapSpawn",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/raklap/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/BucketSpawn/GameObject (3)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/vodor/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/BoxSpawn",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/box/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/BoxSpawn",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/box/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/tvSpawn",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/lights/ujtv/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/BedSpawn/GameObject (3)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/bigger/bed/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/BedSpawn/GameObject (1)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/bigger/bed/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/DeszkaSpawn",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/deszka/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/DeszkaSpawn",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/deszka/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/SpawnGasInOilCan",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/cans/oil_can/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/tvSpawn/GameObject (1)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/lights/ujtv/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/SpawnFridge/FridgePos",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/bigger/fridge/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/SpawnGasInOilCan/GameObject (16)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/oil_can/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/tvSpawn/GameObject (6)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/lights/ujtv/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/SpawnGasInOilCan/GameObject (54)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/oil_can/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/SpawnGasInOilCan/GameObject (32)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/oil_can/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/BucketSpawn/GameObject (1)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/vodor/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/SpawnGasInOilCan/GameObject (39)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/oil_can/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/bigfirearmSpawn/GameObject (6)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/firearm/geppityu/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/tvSpawn/GameObject (8)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/lights/ujtv/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/BoxSpawn",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/box/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/BoxSpawn",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/box/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/bigfirearmSpawn/GameObject (9)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/firearm/geppityu/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/BedSpawn",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/bigger/bed/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/bigfirearmSpawn/GameObject (1)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/firearm/geppityu/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/SpawnGasInOilCan/GameObject (10)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/oil_can/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/DeszkaSpawn",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/deszka/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/DeszkaSpawn",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/deszka/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/bigDoorSpawn/fedelPos (1)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/parts/bus02/rear_door/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/SpawnGasInOilCan/GameObject (15)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/oil_can/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/BedSpawn/GameObject (7)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/bigger/bed/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/BedSpawn/GameObject (2)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/bigger/bed/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/tvSpawn/GameObject (9)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/lights/ujtv/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/SpawnGasInOilCan/GameObject (47)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/oil_can/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/SpawnGasInOilCan/GameObject (6)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/oil_can/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/SpawnGasInOilCan/GameObject (26)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/oil_can/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/SpawnGasInOilCan/GameObject (43)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/oil_can/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/BoxSpawn",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/box/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/BoxSpawn",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/box/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/tvSpawn/GameObject (3)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/lights/ujtv/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/SpawnGasInOilCan/GameObject (35)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/oil_can/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/DeszkaSpawn",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/deszka/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/DeszkaSpawn",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/deszka/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/RaklapSpawn",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/raklap/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/RaklapSpawn",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/raklap/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/bigDoorSpawn/fedelPos (5)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/parts/bus02/rear_door/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/BoxSpawn",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/box/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/BoxSpawn",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/box/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/BucketSpawn/GameObject (6)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/vodor/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/BedSpawn/GameObject",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/bigger/bed/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/SpawnGasInOilCan/GameObject (31)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/oil_can/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/RaklapSpawn",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/raklap/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/RaklapSpawn",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/raklap/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/BucketSpawn/GameObject (7)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/vodor/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/SpawnGasInOilCan/GameObject (13)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/oil_can/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/bigDoorSpawn/fedelPos (8)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/parts/bus02/rear_door/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/SpawnGasInOilCan/GameObject (52)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/oil_can/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/BedSpawn/GameObject (8)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/bigger/bed/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/BucketSpawn/GameObject (4)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/vodor/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/BoxSpawn",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/box/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/BoxSpawn",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/box/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/tvSpawn/GameObject (7)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/lights/ujtv/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/SpawnGasInOilCan/GameObject (53)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/oil_can/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/SpawnGasInOilCan/GameObject (17)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/oil_can/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/SpawnGasInOilCan/GameObject (48)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/oil_can/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/SpawnGasInOilCan/GameObject (29)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/oil_can/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/BedSpawn/GameObject (4)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/bigger/bed/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/bigfirearmSpawn/GameObject (4)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/firearm/geppityu/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/DeszkaSpawn",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/deszka/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/DeszkaSpawn",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/deszka/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/BedSpawn/GameObject (9)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/bigger/bed/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/BucketSpawn/GameObject (2)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/vodor/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/DeszkaSpawn",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/deszka/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/DeszkaSpawn",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/deszka/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/bigfirearmSpawn/GameObject",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/firearm/geppityu/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/SpawnGasInOilCan/GameObject (18)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/oil_can/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/SpawnGasInOilCan/GameObject (24)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/oil_can/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/SpawnGasInOilCan/GameObject (34)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/oil_can/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/SpawnFridge",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/bigger/fridge/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/RaklapSpawn",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/raklap/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/RaklapSpawn",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/raklap/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/BedSpawn/GameObject (10)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/bigger/bed/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/SpawnGasInOilCan/GameObject (40)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/oil_can/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/SpawnFridge/FridgePos (1)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/bigger/fridge/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/tvSpawn/GameObject (4)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/lights/ujtv/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/SpawnGasInOilCan/GameObject (23)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/oil_can/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/SpawnGasInOilCan/GameObject (37)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/oil_can/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/BucketSpawn/GameObject",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/vodor/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/BoxSpawn",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/box/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/BoxSpawn",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/box/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/SpawnGasInOilCan/GameObject (3)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/oil_can/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/SpawnGasInOilCan/GameObject (12)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/oil_can/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/BoxSpawn",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/box/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/BoxSpawn",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/box/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/SpawnGasInOilCan/GameObject (22)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/oil_can/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/SpawnGasInOilCan/GameObject",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/oil_can/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/SpawnGasInOilCan/GameObject (41)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/oil_can/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/BoxSpawn",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/box/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/BoxSpawn",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/box/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/SpawnGasInOilCan/GameObject (21)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/oil_can/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/SpawnGasInOilCan/GameObject (25)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/oil_can/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/RaklapSpawn",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/raklap/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/RaklapSpawn",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/raklap/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/bigfirearmSpawn/GameObject (7)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/firearm/geppityu/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/bigfirearmSpawn/GameObject (8)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/firearm/geppityu/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/SpawnGasInOilCan/GameObject (44)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/oil_can/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/bigDoorSpawn/fedelPos (9)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/parts/bus02/rear_door/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/SpawnGasInOilCan/GameObject (11)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/oil_can/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/SpawnGasInOilCan/GameObject (4)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/oil_can/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/SpawnFridge/FridgePos (4)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/bigger/fridge/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/DeszkaSpawn",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/deszka_hosszu/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/DeszkaSpawn",
+   "script": "newRandomStuffSpawnScript.cs",
+   "field": "items",
+   "assets": [
+    "res://assets/items/pickupable/deszka_hosszu/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/bigDoorSpawn/fedelPos (2)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/parts/bus02/rear_door/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/bigfirearmSpawn/GameObject (2)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/firearm/geppityu/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/SpawnGasInOilCan/GameObject (2)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/oil_can/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/tvSpawn/GameObject (2)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/lights/ujtv/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/SpawnGasInOilCan/GameObject (5)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/oil_can/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/SpawnGasInOilCan/GameObject (49)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/oil_can/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/SpawnGasInOilCan/GameObject (42)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/oil_can/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/BedSpawn/GameObject (5)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/bigger/bed/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/SpawnGasInOilCan/GameObject (50)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/oil_can/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/bigDoorSpawn/fedelPos (7)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/parts/bus02/rear_door/"
+   ]
+  },
+  {
+   "node": "Cabin/Spawn/SpawnGasInOilCan/GameObject (28)",
+   "script": "spawnpointeditmodescript.cs",
+   "field": "prefab",
+   "assets": [
+    "res://assets/items/pickupable/cans/oil_can/"
+   ]
+  }
+ ],
+ "other_refs": [
+  {
+   "node": "Cabin",
+   "component": "AmplifyImpostor.cs",
+   "field": "m_data",
+   "assets": [
+    "unity:Assets/Impostors/Cabin_Impostor.asset"
+   ]
+  },
+  {
+   "node": "?",
+   "component": "MeshCollider",
+   "field": "m_Mesh",
+   "assets": [
+    "res://assets/items/buildings/_shared/cabin.glb"
+   ]
+  },
+  {
+   "node": "?",
+   "component": "MeshCollider",
+   "field": "m_Mesh",
+   "assets": [
+    "res://assets/items/buildings/_shared/cabin.glb"
+   ]
+  },
+  {
+   "node": "?",
+   "component": "MeshCollider",
+   "field": "m_Mesh",
+   "assets": [
+    "res://assets/items/buildings/_shared/cabin.glb"
+   ]
+  },
+  {
+   "node": "?",
+   "component": "MeshCollider",
+   "field": "m_Mesh",
+   "assets": [
+    "res://assets/items/buildings/_shared/cabin.glb"
+   ]
+  },
+  {
+   "node": "?",
+   "component": "MeshCollider",
+   "field": "m_Mesh",
+   "assets": [
+    "res://assets/items/buildings/_shared/cabin.glb"
+   ]
+  }
+ ]
+}

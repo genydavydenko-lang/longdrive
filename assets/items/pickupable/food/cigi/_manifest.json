@@ -1,0 +1,403 @@
+{
+ "unity_source": "Assets/prefabs/pickupable/food/Cigi.prefab",
+ "format": 2,
+ "note": "Resolved from Unity export. Nodes inside a nested prefab are listed only where they differ from it (\"override\"). Nodes inside a nested model (glb) are listed in full.",
+ "nodes": [
+  {
+   "path": "Cigi",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cigi/Collider",
+   "pos": [
+    0,
+    0,
+    -0.01
+   ],
+   "rot": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      0.015,
+      0.015,
+      0.085
+     ]
+    }
+   ]
+  },
+  {
+   "path": "Cigi/Cube",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "scale": [
+    0.1,
+    0.1,
+    0.4
+   ],
+   "active": false,
+   "mesh": {
+    "builtin": "Cube"
+   },
+   "materials": [
+    "unity:Resources/unity_builtin_extra"
+   ]
+  },
+  {
+   "path": "Cigi/Cube (1)",
+   "pos": [
+    0,
+    0,
+    0.0397
+   ],
+   "rot": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "scale": [
+    0.1,
+    0.1,
+    0.32052
+   ],
+   "active": false,
+   "mesh": {
+    "builtin": "Cube"
+   },
+   "materials": [
+    "unity:Resources/unity_builtin_extra"
+   ]
+  },
+  {
+   "path": "Cigi/Cube (2)",
+   "pos": [
+    0,
+    0,
+    0.0916
+   ],
+   "rot": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "scale": [
+    0.1,
+    0.1,
+    0.21676
+   ],
+   "active": false,
+   "mesh": {
+    "builtin": "Cube"
+   },
+   "materials": [
+    "unity:Resources/unity_builtin_extra"
+   ]
+  },
+  {
+   "path": "Cigi/Cube (3)",
+   "pos": [
+    0,
+    0,
+    0.157
+   ],
+   "rot": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "scale": [
+    0.1,
+    0.1,
+    0.08592
+   ],
+   "active": false,
+   "mesh": {
+    "builtin": "Cube"
+   },
+   "materials": [
+    "unity:Resources/unity_builtin_extra"
+   ]
+  },
+  {
+   "path": "Cigi/Csikk",
+   "pos": [
+    0,
+    0,
+    -0.04
+   ],
+   "rot": [
+    0,
+    0.7071068,
+    -0.7071068,
+    0
+   ],
+   "scale": [
+    0.008000006,
+    0.0100000072,
+    0.008000008
+   ],
+   "mesh": {
+    "builtin": "Cylinder"
+   },
+   "materials": [
+    "res://assets/shared/materials/piramis1.tres"
+   ]
+  },
+  {
+   "path": "Cigi/Capsule",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0.7071068,
+    -0.7071068,
+    0
+   ],
+   "scale": [
+    0.008000006,
+    0.0300000589,
+    0.008000015
+   ],
+   "mesh": {
+    "builtin": "Cylinder"
+   },
+   "materials": [
+    "res://assets/shared/materials/kapcsolo_feher.tres"
+   ]
+  },
+  {
+   "path": "Cigi/Capsule/Sphere",
+   "pos": [
+    0,
+    -1.00253,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    0.9,
+    0.15,
+    0.9
+   ],
+   "mesh": {
+    "builtin": "Cylinder"
+   },
+   "materials": [
+    "res://assets/items/pickupable/food/cigi/ember.tres"
+   ],
+   "cast_shadows": "Off"
+  },
+  {
+   "path": "Cigi/Full",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0.7071068,
+    -0.7071068,
+    0
+   ],
+   "scale": [
+    0.008000006,
+    0.030000044,
+    0.008000012
+   ]
+  },
+  {
+   "path": "Cigi/Empty",
+   "pos": [
+    0,
+    0,
+    -0.02931
+   ],
+   "rot": [
+    0,
+    0.7071068,
+    -0.7071068,
+    0
+   ],
+   "scale": [
+    0.008000006,
+    0.000689760665,
+    0.008000012
+   ]
+  },
+  {
+   "path": "Cigi/Point Light",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cigi/Particle System",
+   "pos": [
+    0,
+    0,
+    0.0512
+   ],
+   "rot": [
+    0,
+    0.7071068,
+    0.7071068,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cigi/StartSmoke",
+   "pos": [
+    0,
+    0,
+    0.03019
+   ],
+   "rot": [
+    0,
+    0.7071068,
+    0.7071068,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cigi/EndSmoke",
+   "pos": [
+    0,
+    0,
+    -0.02937
+   ],
+   "rot": [
+    0,
+    0.7071068,
+    0.7071068,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Cigi/CenterObj",
+   "pos": [
+    0.00531389425,
+    0.059309084,
+    -0.0444881059
+   ],
+   "rot": [
+    0.0456292219,
+    -0.0532388538,
+    -0.00243524858,
+    0.9975358
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  }
+ ],
+ "script_fields": [
+  {
+   "node": "Cigi",
+   "script": "pickupable.cs",
+   "field": "collideSound",
+   "assets": [
+    "res://assets/shared/sounds/blood01.ogg"
+   ]
+  },
+  {
+   "node": "Cigi",
+   "script": "emberScript.cs",
+   "field": "material",
+   "assets": [
+    "res://assets/items/pickupable/food/cigi/ember.tres"
+   ]
+  }
+ ],
+ "other_refs": [
+  {
+   "node": "Cigi/Particle System",
+   "component": "ParticleSystemRenderer",
+   "field": "m_Materials",
+   "assets": [
+    "res://assets/shared/materials/particle_steam.tres"
+   ]
+  }
+ ]
+}

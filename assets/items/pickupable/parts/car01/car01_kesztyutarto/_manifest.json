@@ -1,0 +1,177 @@
+{
+ "unity_source": "Assets/prefabs/pickupable/parts/Car01/Car01Kesztyutarto.prefab",
+ "format": 2,
+ "note": "Resolved from Unity export. Nodes inside a nested prefab are listed only where they differ from it (\"override\"). Nodes inside a nested model (glb) are listed in full.",
+ "nodes": [
+  {
+   "path": "Car01Kesztyutarto",
+   "pos": [
+    0.2686714,
+    0.1440816,
+    0.6154251
+   ],
+   "rot": [
+    2.18556941e-08,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    100,
+    100,
+    100
+   ]
+  },
+  {
+   "path": "Car01Kesztyutarto/KesztyutartoRot",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "Car01Kesztyutarto/KesztyutartoRot/glove store",
+   "pos": [
+    -0.00697835442,
+    -0.000442838558,
+    0.00265686028
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "mesh": {
+    "glb": "res://assets/shared/meshes/car01.glb",
+    "node": "glove store",
+    "unity_name": "glove store",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/darkrubber_2.tres"
+   ]
+  },
+  {
+   "path": "Car01Kesztyutarto/KesztyutartoRot/glove store.001",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "mesh": {
+    "glb": "res://assets/shared/meshes/car01.glb",
+    "node": "glove store_001",
+    "unity_name": "glove store.001",
+    "match": "normalized",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/darkrubber.tres"
+   ]
+  },
+  {
+   "path": "Car01Kesztyutarto/KesztyutartoRot/Kesztyutartoajto",
+   "pos": [
+    0,
+    0.000688,
+    5.3e-05
+   ],
+   "rot": [
+    0.7071068,
+    0,
+    0,
+    -0.7071068
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliders": [
+    {
+     "type": "BoxCollider",
+     "enabled": true,
+     "trigger": false,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      0.003,
+      0.00015,
+      0.0014
+     ]
+    }
+   ]
+  },
+  {
+   "path": "Car01Kesztyutarto/LeatherPartConditionChild",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  }
+ ],
+ "script_fields": [
+  {
+   "node": "Car01Kesztyutarto",
+   "script": "pickupable.cs",
+   "field": "invImg",
+   "assets": [
+    "res://assets/items/pickupable/parts/_shared/skoda_glove_box.png"
+   ]
+  },
+  {
+   "node": "Car01Kesztyutarto",
+   "script": "pickupable.cs",
+   "field": "collideSound",
+   "assets": [
+    "res://assets/shared/sounds/collide06.ogg"
+   ]
+  }
+ ],
+ "other_refs": []
+}

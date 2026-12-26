@@ -1,0 +1,242 @@
+{
+ "unity_source": "Assets/prefabs/buildings/towers/NagyAntenna.prefab",
+ "format": 2,
+ "note": "Resolved from Unity export. Nodes inside a nested prefab are listed only where they differ from it (\"override\"). Nodes inside a nested model (glb) are listed in full.",
+ "nodes": [
+  {
+   "path": "NagyAntenna",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "path": "NagyAntenna/nagyantenna",
+   "pos": [
+    0,
+    1.02,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "instance_of": "res://assets/items/buildings/towers/nagy_antenna/nagyantenna.glb"
+  },
+  {
+   "path": "NagyAntenna/nagyantenna/battery",
+   "pos": [
+    -0.9435348,
+    0.06651666,
+    0.486410946
+   ],
+   "rot": [
+    -0.256320924,
+    0.659014046,
+    0.256320864,
+    0.659014165
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "inside_instance": "NagyAntenna/nagyantenna",
+   "mesh": {
+    "glb": "res://assets/items/buildings/towers/nagy_antenna/nagyantenna.glb",
+    "node": "battery",
+    "unity_name": "battery",
+    "match": "exact",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/materials/house_concrete.tres"
+   ]
+  },
+  {
+   "path": "NagyAntenna/nagyantenna/Cube.001",
+   "pos": [
+    0,
+    0.331431359,
+    0.375797451
+   ],
+   "rot": [
+    -0.7071068,
+    0,
+    0,
+    0.7071067
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "tag": "Metal",
+   "inside_instance": "NagyAntenna/nagyantenna",
+   "mesh": {
+    "glb": "res://assets/items/buildings/towers/nagy_antenna/nagyantenna.glb",
+    "node": "Cube_001",
+    "unity_name": "Cube.001",
+    "match": "normalized",
+    "submeshes": 1
+   },
+   "materials": [
+    "res://assets/shared/surfaces/lesz03off/lesz03off.tres"
+   ],
+   "colliders": [
+    {
+     "type": "MeshCollider",
+     "enabled": true,
+     "trigger": false,
+     "convex": false,
+     "mesh": {
+      "glb": "res://assets/items/buildings/towers/nagy_antenna/nagyantenna.glb",
+      "node": "Cube_001",
+      "unity_name": "Cube.001",
+      "match": "normalized",
+      "submeshes": 1
+     }
+    }
+   ]
+  },
+  {
+   "path": "NagyAntenna/nagyantenna/Cube.008",
+   "pos": [
+    -0.7511456,
+    0.0288853459,
+    -0.178487629
+   ],
+   "rot": [
+    -1.54543152e-08,
+    -0.70710665,
+    -1.545431e-08,
+    0.7071069
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "inside_instance": "NagyAntenna/nagyantenna",
+   "mesh": {
+    "glb": "res://assets/items/buildings/towers/nagy_antenna/nagyantenna.glb",
+    "node": "Cube_008",
+    "unity_name": "Cube.008",
+    "match": "normalized",
+    "submeshes": 1
+   },
+   "materials": [
+    "unity:Resources/unity_builtin_extra"
+   ]
+  },
+  {
+   "path": "NagyAntenna/Light",
+   "pos": [
+    0,
+    37.1628,
+    0.3757019
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    0.4,
+    0.4,
+    0.4
+   ],
+   "mesh": {
+    "builtin": "Sphere"
+   },
+   "materials": [
+    "res://assets/shared/materials/light_red.tres"
+   ]
+  },
+  {
+   "path": "NagyAntenna/Impostor",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "mesh": {
+    "unity": "Assets/Impostors/NagyAntenna_Impostor.asset",
+    "unity_name": "NagyAntenna_Impostor"
+   },
+   "materials": [
+    "unity:Assets/Impostors/NagyAntenna_Impostor.asset"
+   ]
+  },
+  {
+   "path": "NagyAntenna/1Underground",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "instance_of": "res://assets/items/buildings/buildings_road_desert/1_underground/"
+  }
+ ],
+ "script_fields": [],
+ "other_refs": [
+  {
+   "node": "NagyAntenna",
+   "component": "AmplifyImpostor.cs",
+   "field": "m_data",
+   "assets": [
+    "unity:Assets/Impostors/NagyAntenna_Impostor.asset"
+   ]
+  },
+  {
+   "node": "?",
+   "component": "MeshCollider",
+   "field": "m_Mesh",
+   "assets": [
+    "res://assets/items/buildings/towers/nagy_antenna/nagyantenna.glb"
+   ]
+  }
+ ]
+}
